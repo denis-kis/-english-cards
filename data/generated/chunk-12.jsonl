@@ -1,0 +1,200 @@
+{"id":"w2201","en":"mysterious","sk":"záhadný, tajomný","pron":"mistíriös","exEn":"There is a mysterious island on the river.","exSk":"Na rieke je záhadný ostrov.","category":"core"}
+{"id":"w2202","en":"brave","sk":"statočný, odvážny","pron":"brejv","exEn":"The brave sailor saved the little boy.","exSk":"Statočný námorník zachránil malého chlapca.","category":"core"}
+{"id":"w2203","en":"awful","sk":"hrozný, strašný","pron":"ófl","exEn":"The weather was awful yesterday.","exSk":"Počasie bolo včera hrozné.","category":"core"}
+{"id":"w2204","en":"knock","sk":"klopanie, zaklopanie","pron":"nok","exEn":"I heard a knock at the cabin door.","exSk":"Počul som zaklopanie na dvere kajuty.","category":"ship"}
+{"id":"w2205","en":"inexpensive","sk":"lacný, lacno stojaci","pron":"inikspensiv","exEn":"This hotel is clean and inexpensive.","exSk":"Tento hotel je čistý a lacný.","category":"shopping"}
+{"id":"w2206","en":"creature","sk":"tvor, stvorenie","pron":"kríčr","exEn":"A strange creature lives in the lake.","exSk":"V jazere žije zvláštny tvor.","category":"core"}
+{"id":"w2207","en":"flour","sk":"múka","pron":"flauer","exEn":"We need flour to bake bread.","exSk":"Potrebujeme múku na pečenie chleba.","category":"restaurant"}
+{"id":"w2208","en":"bored","sk":"znudený","pron":"bórd","exEn":"The children were bored on the long trip.","exSk":"Deti sa na dlhom výlete nudili.","category":"core","note":"Bored = znudený; boring = nudný."}
+{"id":"w2209","en":"mug","sk":"hrnček","pron":"mag","exEn":"She gave me a mug of hot tea.","exSk":"Podala mi hrnček horúceho čaju.","category":"restaurant"}
+{"id":"w2210","en":"bother","sk":"obťažovať, trápiť","pron":"bodhr","exEn":"Sorry to bother you, but I need help.","exSk":"Prepáčte, že vás obťažujem, ale potrebujem pomoc.","category":"core"}
+{"id":"w2211","en":"continent","sk":"kontinent, svetadiel","pron":"kontinent","exEn":"Europe is a continent with many rivers.","exSk":"Európa je kontinent s mnohými riekami.","category":"travel"}
+{"id":"w2212","en":"countryside","sk":"vidiek, príroda","pron":"kantrisajd","exEn":"We walked through the beautiful countryside.","exSk":"Prešli sme sa krásnym vidiekom.","category":"travel"}
+{"id":"w2213","en":"underwater","sk":"podvodný, pod vodou","pron":"andrwótr","exEn":"He took an underwater photo of the fish.","exSk":"Urobil podvodnú fotku rýb.","category":"core"}
+{"id":"w2214","en":"skate","sk":"korčuľa","pron":"skejt","exEn":"I lost my skate on the ice.","exSk":"Stratil som korčuľu na ľade.","category":"core"}
+{"id":"w2215","en":"athlete","sk":"športovec, atlét","pron":"ethlít","exEn":"The athlete runs every morning.","exSk":"Športovec behá každé ráno.","category":"core"}
+{"id":"w2216","en":"colorful","sk":"farebný","pron":"kalerful","exEn":"The market has many colorful flowers.","exSk":"Trh má veľa farebných kvetov.","category":"core"}
+{"id":"w2217","en":"bulb","sk":"žiarovka, cibuľka","pron":"balb","exEn":"The bulb in my cabin is broken.","exSk":"Žiarovka v mojej kajute je pokazená.","category":"ship"}
+{"id":"w2218","en":"handbag","sk":"kabelka","pron":"hendbeg","exEn":"She left her handbag on the bus.","exSk":"Nechala kabelku v autobuse.","category":"shopping"}
+{"id":"w2219","en":"playground","sk":"ihrisko, detské ihrisko","pron":"plejgraund","exEn":"The children play in the playground.","exSk":"Deti sa hrajú na ihrisku.","category":"core"}
+{"id":"w2220","en":"drawer","sk":"zásuvka","pron":"dróer","exEn":"Your passport is in the top drawer.","exSk":"Váš pas je v hornej zásuvke.","category":"ship"}
+{"id":"w2221","en":"pile","sk":"kopa, hromada","pron":"pajl","exEn":"There is a pile of towels on the bed.","exSk":"Na posteli je kopa uterákov.","category":"core"}
+{"id":"w2222","en":"statue","sk":"socha","pron":"stečú","exEn":"We saw a big statue in the square.","exSk":"Videli sme veľkú sochu na námestí.","category":"travel"}
+{"id":"w2223","en":"glove","sk":"rukavica","pron":"glav","exEn":"I need a warm glove for my hand.","exSk":"Potrebujem teplú rukavicu na ruku.","category":"shopping"}
+{"id":"w2224","en":"dentist","sk":"zubár, zubná lekárka","pron":"dentist","exEn":"I have an appointment with the dentist today.","exSk":"Dnes mám stretnutie so zubárom.","category":"daily"}
+{"id":"w2225","en":"slice","sk":"plátok, krajec","pron":"slajs","exEn":"Can I have a slice of cake?","exSk":"Môžem dostať kúsok koláča?","category":"restaurant"}
+{"id":"w2226","en":"relaxed","sk":"uvoľnený, pokojný","pron":"rilekst","exEn":"I feel relaxed after the long walk.","exSk":"Po dlhej prechádzke sa cítim uvoľnene.","category":"core"}
+{"id":"w2227","en":"complain","sk":"sťažovať sa","pron":"komplejn","exEn":"The guest wants to complain about the room.","exSk":"Hosť sa chce sťažovať na izbu.","category":"ship"}
+{"id":"w2228","en":"unfair","sk":"nespravodlivý, nefér","pron":"anfér","exEn":"It is unfair to work without a break.","exSk":"Je nespravodlivé pracovať bez prestávky.","category":"core"}
+{"id":"w2229","en":"gram","sk":"gram (jednotka hmotnosti)","pron":"grem","exEn":"I need two hundred gram of flour.","exSk":"Potrebujem dvesto gramov múky.","category":"shopping"}
+{"id":"w2230","en":"insect","sk":"hmyz","pron":"insekt","exEn":"An insect is sitting on the window.","exSk":"Na okne sedí hmyz.","category":"core"}
+{"id":"w2231","en":"chili","sk":"čili paprička, čili","pron":"čili","exEn":"This soup has too much chili.","exSk":"Táto polievka má príliš veľa čili.","category":"restaurant"}
+{"id":"w2232","en":"sweat","sk":"potiť sa","pron":"swet","exEn":"I sweat a lot in the hot kitchen.","exSk":"V horúcej kuchyni sa veľa potím.","category":"ship"}
+{"id":"w2233","en":"cola","sk":"cola, kola","pron":"koula","exEn":"A cola with ice, please.","exSk":"Colu s ľadom, prosím.","category":"restaurant"}
+{"id":"w2234","en":"breeze","sk":"vánok, vetrík","pron":"bríz","exEn":"A cool breeze comes from the river.","exSk":"Od rieky ide chladný vánok.","category":"river"}
+{"id":"w2235","en":"fry","sk":"vyprážaný pokrm, hranolky","pron":"fraj","exEn":"The fish fry is on the menu tonight.","exSk":"Vyprážané ryby sú dnes večer v ponuke.","category":"restaurant","note":"Častejšie: french fries = hranolky."}
+{"id":"w2236","en":"wheelchair","sk":"invalidný vozík","pron":"wíléčer","exEn":"The ship has a ramp for the wheelchair.","exSk":"Loď má rampu pre invalidný vozík.","category":"ship"}
+{"id":"w2237","en":"steak","sk":"steak, bifteky","pron":"stejk","exEn":"I would like a steak with potatoes.","exSk":"Chcel by som steak so zemiakmi.","category":"restaurant"}
+{"id":"w2238","en":"dessert","sk":"dezert, zákusok","pron":"dizört","exEn":"What dessert do you have today?","exSk":"Aký dezert máte dnes?","category":"restaurant","note":"Pozor: desert = púšť, dessert = dezert."}
+{"id":"w2239","en":"marry","sk":"vziať si, oženiť sa","pron":"meri","exEn":"They want to marry next summer.","exSk":"Chcú sa vziať budúce leto.","category":"core"}
+{"id":"w2240","en":"fried","sk":"vyprážaný, smažený","pron":"frajd","exEn":"I would like fried fish and rice.","exSk":"Rád by som vyprážanú rybu a ryžu.","category":"restaurant"}
+{"id":"w2241","en":"pear","sk":"hruška","pron":"péer","exEn":"She eats a pear every day.","exSk":"Každý deň zje hrušku.","category":"restaurant"}
+{"id":"w2242","en":"clue","sk":"stopa, indícia","pron":"klú","exEn":"The police found a clue in the room.","exSk":"Polícia našla v miestnosti stopu.","category":"core"}
+{"id":"w2243","en":"scream","sk":"výkrik, krik","pron":"skríím","exEn":"We heard a loud scream from the deck.","exSk":"Počuli sme hlasný výkrik z paluby.","category":"ship"}
+{"id":"w2244","en":"daylight","sk":"denné svetlo","pron":"dejlajt","exEn":"We want to arrive in daylight.","exSk":"Chceme prísť za denného svetla.","category":"core"}
+{"id":"w2245","en":"balcony","sk":"balkón","pron":"belkoni","exEn":"Our cabin has a small balcony.","exSk":"Naša kajuta má malý balkón.","category":"ship"}
+{"id":"w2246","en":"barber","sk":"holič, pánsky kaderník","pron":"bárber","exEn":"My father goes to the barber monthly.","exSk":"Môj otec chodí k holičovi každý mesiac.","category":"daily"}
+{"id":"w2247","en":"elevator","sk":"výťah","pron":"elivejtr","exEn":"Take the elevator to the third deck.","exSk":"Choďte výťahom na tretiu palubu.","category":"ship","note":"Americky; britsky: lift."}
+{"id":"w2248","en":"snowboarding","sk":"snoubording","pron":"snoubórding","ipa":"/ˈsnəʊbɔːdɪŋ/","exEn":"Snowboarding is popular in the mountains.","exSk":"Snoubording je populárny v horách.","category":"core"}
+{"id":"w2249","en":"painter","sk":"maliar","pron":"pejntr","exEn":"The painter works on the old bridge.","exSk":"Maliar pracuje na starom moste.","category":"core"}
+{"id":"w2250","en":"cooker","sk":"sporák, varič","pron":"kukr","exEn":"Turn off the cooker, please.","exSk":"Vypnite sporák, prosím.","category":"ship"}
+{"id":"w2251","en":"ankle","sk":"členok","pron":"enkl","exEn":"I hurt my ankle on the stairs.","exSk":"Ublížil som si na členok na schodoch.","category":"daily"}
+{"id":"w2252","en":"dancer","sk":"tanečník, tanečnica","pron":"dánsr","exEn":"The dancer is very good.","exSk":"Tanečnica je veľmi dobrá.","category":"core"}
+{"id":"w2253","en":"splash","sk":"špliechať, striekať","pron":"splaš","exEn":"The children splash in the water.","exSk":"Deti špliechajú vo vode.","category":"core"}
+{"id":"w2254","en":"curry","sk":"kari","pron":"kari","exEn":"I like chicken curry with rice.","exSk":"Mám rád kuracie kari s ryžou.","category":"restaurant"}
+{"id":"w2255","en":"spoon","sk":"lyžica","pron":"spún","exEn":"I need a spoon for my soup.","exSk":"Potrebujem lyžicu na polievku.","category":"restaurant"}
+{"id":"w2256","en":"fortunately","sk":"našťastie, šťastnou náhodou","pron":"fórčnetli","exEn":"Fortunately, the ship was not late.","exSk":"Našťastie loď nemeškala.","category":"core"}
+{"id":"w2257","en":"bookshop","sk":"kníhkupectvo","pron":"bukšop","exEn":"There is a bookshop near the port.","exSk":"Neďaleko prístavu je kníhkupectvo.","category":"shopping"}
+{"id":"w2258","en":"chin","sk":"brada","pron":"čin","exEn":"He has a small scar on his chin.","exSk":"Má malú jazvu na brade.","category":"daily"}
+{"id":"w2259","en":"curse","sk":"kliatba, nadávka","pron":"körs","exEn":"The old story tells of a curse.","exSk":"Starý príbeh hovorí o kliatbe.","category":"core"}
+{"id":"w2260","en":"asleep","sk":"spiaci, v spánku","pron":"eslíp","exEn":"The baby is asleep in the cabin.","exSk":"Bábätko spí v kajute.","category":"core","note":"Len po slovese: He is asleep. Pred podst. menom: sleeping."}
+{"id":"w2261","en":"shout","sk":"výkrik, krik","pron":"šaut","exEn":"I heard a shout from the river.","exSk":"Počul som krik od rieky.","category":"core"}
+{"id":"w2262","en":"uncertain","sk":"neistý, nejasný","pron":"ansörtn","exEn":"The future is uncertain for the company.","exSk":"Budúcnosť firmy je neistá.","category":"core"}
+{"id":"w2263","en":"sightseeing","sk":"prehliadka pamiatok","pron":"sajtsíing","exEn":"We go sightseeing in every city.","exSk":"V každom meste chodíme na prehliadku pamiatok.","category":"travel"}
+{"id":"w2264","en":"soda","sk":"sóda, sýtený nápoj","pron":"souda","exEn":"Can I have a soda with ice?","exSk":"Môžem dostať sódu s ľadom?","category":"restaurant"}
+{"id":"w2265","en":"stove","sk":"sporák, kachle","pron":"stouv","exEn":"The soup is on the stove.","exSk":"Polievka je na sporáku.","category":"ship"}
+{"id":"w2266","en":"sadly","sk":"smutne, bohužiaľ","pron":"sedli","exEn":"Sadly, the trip is over.","exSk":"Bohužiaľ, výlet sa skončil.","category":"core"}
+{"id":"w2267","en":"spill","sk":"vyliať, rozliať","pron":"spil","exEn":"Please do not spill the coffee.","exSk":"Prosím, nevylejte kávu.","category":"restaurant"}
+{"id":"w2268","en":"crisp","sk":"čipsy","pron":"krisp","exEn":"I bought a packet of crisps.","exSk":"Kúpil som balíček čipsov.","category":"shopping","note":"Najmä v množnom čísle: crisps (britsky čipsy)."}
+{"id":"w2269","en":"snack","sk":"desiata, ľahké jedlo","pron":"snek","exEn":"I eat a snack at ten o'clock.","exSk":"O desiatej zjem desiatu.","category":"restaurant"}
+{"id":"w2270","en":"quietly","sk":"potichu, ticho","pron":"kwajetli","exEn":"Please walk quietly in the corridor.","exSk":"Prosím, choďte potichu po chodbe.","category":"ship"}
+{"id":"w2271","en":"scenery","sk":"scenéria, krajina","pron":"sínori","exEn":"The scenery on the Danube is beautiful.","exSk":"Scenéria na Dunaji je krásna.","category":"river"}
+{"id":"w2272","en":"noun","sk":"podstatné meno","pron":"naun","exEn":"A noun is a name of a thing.","exSk":"Podstatné meno je názov veci.","category":"grammar"}
+{"id":"w2273","en":"learner","sk":"žiak, učiaci sa","pron":"lörnr","exEn":"She is a quick learner of English.","exSk":"Je rýchla v učení angličtiny.","category":"core"}
+{"id":"w2274","en":"swallow","sk":"prehltnúť, prehĺtať","pron":"swolou","exEn":"It is hard to swallow this big pill.","exSk":"Je ťažké prehltnúť túto veľkú tabletu.","category":"daily"}
+{"id":"w2275","en":"hike","sk":"túra, pešia turistika","pron":"hajk","exEn":"We went on a long hike yesterday.","exSk":"Včera sme išli na dlhú túru.","category":"travel"}
+{"id":"w2276","en":"sweater","sk":"sveter","pron":"swetr","exEn":"Take a sweater because it is cold.","exSk":"Vezmi si sveter, lebo je zima.","category":"shopping"}
+{"id":"w2277","en":"bake","sk":"piecť","pron":"bejk","exEn":"The cook will bake bread tonight.","exSk":"Kuchár dnes večer upečie chlieb.","category":"restaurant"}
+{"id":"w2278","en":"sock","sk":"ponožka","pron":"sok","exEn":"I cannot find my other sock.","exSk":"Nemôžem nájsť druhú ponožku.","category":"shopping"}
+{"id":"w2279","en":"verb","sk":"sloveso","pron":"vörb","exEn":"\"Go\" is a very common verb.","exSk":"\"Ísť\" je veľmi bežné sloveso.","category":"grammar"}
+{"id":"w2280","en":"noisy","sk":"hlučný","pron":"nojzi","exEn":"The engine room is very noisy.","exSk":"Strojovňa je veľmi hlučná.","category":"ship"}
+{"id":"w2281","en":"regret","sk":"ľutovať, oľutovať","pron":"rigret","exEn":"I regret leaving my old job.","exSk":"Ľutujem, že som opustil starú prácu.","category":"core"}
+{"id":"w2282","en":"jelly","sk":"želé","pron":"dželi","exEn":"We had red jelly for dessert.","exSk":"Na dezert sme mali červené želé.","category":"restaurant"}
+{"id":"w2283","en":"petrol","sk":"benzín","pron":"petrol","exEn":"We need petrol for the car.","exSk":"Potrebujeme benzín do auta.","category":"travel","note":"Americky: gas, gasoline."}
+{"id":"w2284","en":"amusement","sk":"zábava, pobavenie","pron":"emjúzment","exEn":"The show gave great amusement to everyone.","exSk":"Predstavenie všetkých veľmi pobavilo.","category":"core"}
+{"id":"w2285","en":"oppose","sk":"byť proti, odporovať","pron":"epouz","exEn":"Many people oppose the new plan.","exSk":"Mnoho ľudí je proti novému plánu.","category":"core"}
+{"id":"w2286","en":"cheer","sk":"jasať, povzbudzovať","pron":"číer","exEn":"The guests cheer when the band plays.","exSk":"Hostia jasajú, keď kapela hrá.","category":"core"}
+{"id":"w2287","en":"lively","sk":"živý, čulý","pron":"lajvli","exEn":"The old town is lively at night.","exSk":"Staré mesto je v noci živé.","category":"travel"}
+{"id":"w2288","en":"alright","sk":"v poriadku, dobrý","pron":"ólrajt","exEn":"Are you alright after the fall?","exSk":"Si v poriadku po páde?","category":"daily"}
+{"id":"w2289","en":"alright","sk":"v poriadku, dobre","pron":"ólrajt","exEn":"The engine is working alright now.","exSk":"Motor teraz funguje v poriadku.","category":"daily"}
+{"id":"w2290","en":"weigh","sk":"vážiť","pron":"wej","exEn":"Please weigh your bag at the desk.","exSk":"Prosím, odvážte si tašku pri pulte.","category":"travel"}
+{"id":"w2291","en":"timetable","sk":"cestovný poriadok, rozvrh","pron":"tajmtejbl","exEn":"Check the timetable for the next train.","exSk":"Pozrite si cestovný poriadok pre ďalší vlak.","category":"travel"}
+{"id":"w2292","en":"disappear","sk":"zmiznúť, strácať sa","pron":"disapíer","exEn":"The fog will disappear in the morning.","exSk":"Hmla ráno zmizne.","category":"core"}
+{"id":"w2293","en":"hurry","sk":"ponáhľať sa, náhliť sa","pron":"hari","exEn":"We must hurry or we miss the boat.","exSk":"Musíme sa ponáhľať, inak nám ujde loď.","category":"travel"}
+{"id":"w2294","en":"retire","sk":"odísť do dôchodku","pron":"ritajer","exEn":"My uncle will retire next year.","exSk":"Môj strýko pôjde budúci rok do dôchodku.","category":"interview"}
+{"id":"w2295","en":"barbecue","sk":"grilovačka, gril","pron":"bárbikjú","exEn":"We have a barbecue on the deck tonight.","exSk":"Dnes večer máme grilovačku na palube.","category":"ship"}
+{"id":"w2296","en":"shampoo","sk":"šampón","pron":"šempú","exEn":"The cabin has soap and shampoo.","exSk":"V kajute je mydlo a šampón.","category":"daily"}
+{"id":"w2297","en":"sunlight","sk":"slnečné svetlo","pron":"sanlajt","exEn":"Bright sunlight comes through the window.","exSk":"Cez okno prichádza jasné slnečné svetlo.","category":"core"}
+{"id":"w2298","en":"feather","sk":"pero (vtáka)","pron":"fedhr","exEn":"I found a white feather on the deck.","exSk":"Na palube som našiel biele pierko.","category":"core"}
+{"id":"w2299","en":"kindly","sk":"láskavý, milý","pron":"kajndli","exEn":"She is a kindly old woman.","exSk":"Je to láskavá stará pani.","category":"core","note":"Ako príslovka: kindly = láskavo, prosím (Kindly wait)."}
+{"id":"w2300","en":"mushroom","sk":"huba, hríb","pron":"mašrúm","exEn":"I would like mushroom soup, please.","exSk":"Dal by som si hubovú polievku, prosím.","category":"restaurant"}
+{"id":"w2301","en":"toast","sk":"hrianka, toast","pron":"toust","exEn":"I have toast and jam for breakfast.","exSk":"Na raňajky mám hrianku s džemom.","category":"restaurant"}
+{"id":"w2302","en":"happily","sk":"šťastne, radostne","pron":"hepili","exEn":"The children play happily on the beach.","exSk":"Deti sa šťastne hrajú na pláži.","category":"core"}
+{"id":"w2303","en":"pretend","sk":"predstierať, robiť sa","pron":"pritend","exEn":"The boy likes to pretend to sleep.","exSk":"Chlapec rád predstiera, že spí.","category":"core"}
+{"id":"w2304","en":"crowded","sk":"preplnený, plný ľudí","pron":"kraudid","exEn":"The bus was very crowded this morning.","exSk":"Autobus bol dnes ráno veľmi preplnený.","category":"travel"}
+{"id":"w2305","en":"roast","sk":"piecť, opekať","pron":"roust","exEn":"We roast chicken in the oven.","exSk":"Kurča pečieme v rúre.","category":"restaurant"}
+{"id":"w2306","en":"dinosaur","sk":"dinosaurus","pron":"dajnosór","exEn":"My son loves every dinosaur in the book.","exSk":"Môj syn miluje každého dinosaura v knihe.","category":"core"}
+{"id":"w2307","en":"scarf","sk":"šál, šatka","pron":"skárf","exEn":"Wear a scarf because the wind is cold.","exSk":"Nasaď si šál, lebo vietor je studený.","category":"shopping"}
+{"id":"w2308","en":"singular","sk":"jednotného čísla","pron":"singjulr","exEn":"\"Book\" is a singular word.","exSk":"\"Book\" je slovo v jednotnom čísle.","category":"grammar"}
+{"id":"w2309","en":"singular","sk":"jednotné číslo","pron":"singjulr","exEn":"The singular of \"children\" is \"child\".","exSk":"Jednotné číslo od \"children\" je \"child\".","category":"grammar"}
+{"id":"w2310","en":"clown","sk":"klaun","pron":"klaun","exEn":"The clown made the children laugh.","exSk":"Klaun rozosmial deti.","category":"core"}
+{"id":"w2311","en":"someday","sk":"raz, niekedy v budúcnosti","pron":"samdej","exEn":"Someday I want to visit Egypt.","exSk":"Raz chcem navštíviť Egypt.","category":"core"}
+{"id":"w2312","en":"teenager","sk":"tínedžer, tínedžerka","pron":"tínejdžr","exEn":"My daughter is a teenager now.","exSk":"Moja dcéra je teraz tínedžerka.","category":"core"}
+{"id":"w2313","en":"uncomfortable","sk":"nepohodlný, nepríjemný","pron":"ankamftrbl","exEn":"This chair is very uncomfortable.","exSk":"Táto stolička je veľmi nepohodlná.","category":"core"}
+{"id":"w2314","en":"anxious","sk":"ustarostený, úzkostlivý","pron":"enkšes","exEn":"I am anxious about the job interview.","exSk":"Mám obavy z pracovného pohovoru.","category":"interview"}
+{"id":"w2315","en":"thief","sk":"zlodej","pron":"thíf","exEn":"A thief took my bag at the station.","exSk":"Zlodej mi na stanici vzal tašku.","category":"travel","note":"Množné číslo: thieves."}
+{"id":"w2316","en":"hug","sk":"objať, objímať","pron":"hag","exEn":"She wants to hug her sister.","exSk":"Chce objať svoju sestru.","category":"core"}
+{"id":"w2317","en":"smoothly","sk":"hladko, plynulo","pron":"smúdli","exEn":"The ship moved smoothly down the river.","exSk":"Loď sa hladko plavila po rieke.","category":"river"}
+{"id":"w2318","en":"bury","sk":"pochovať, zakopať","pron":"beri","exEn":"The dog likes to bury its bone.","exSk":"Pes rád zakopáva svoju kosť.","category":"core","note":"Výslovnosť: ako \"beri\", nie \"bjúri\"."}
+{"id":"w2319","en":"lend","sk":"požičať (niekomu)","pron":"lend","exEn":"Can you lend me your umbrella?","exSk":"Môžeš mi požičať dáždnik?","category":"core","note":"Lend = požičať niekomu; borrow = požičať si."}
+{"id":"w2320","en":"sausage","sk":"klobása, párok","pron":"sosidž","exEn":"I would like a sausage with mustard.","exSk":"Dal by som si klobásu s horčicou.","category":"restaurant"}
+{"id":"w2321","en":"ruin","sk":"zničiť, pokaziť","pron":"rúin","exEn":"The rain will ruin our picnic.","exSk":"Dážď nám zničí piknik.","category":"core"}
+{"id":"w2322","en":"cereal","sk":"cereálie, obilné vločky","pron":"síriel","exEn":"I eat cereal with milk for breakfast.","exSk":"Na raňajky jem cereálie s mliekom.","category":"restaurant"}
+{"id":"w2323","en":"energetic","sk":"energický, plný energie","pron":"enerdžetik","exEn":"The new guide is young and energetic.","exSk":"Nový sprievodca je mladý a energický.","category":"core"}
+{"id":"w2324","en":"flea","sk":"blcha","pron":"flí","exEn":"The cat has a flea.","exSk":"Mačka má blchu.","category":"core"}
+{"id":"w2325","en":"handicapped","sk":"zdravotne postihnutý","pron":"hendikept","exEn":"The ship has rooms for handicapped guests.","exSk":"Loď má izby pre zdravotne postihnutých hostí.","category":"ship","note":"Slušnejšie: disabled."}
+{"id":"w2326","en":"liter","sk":"liter (jednotka objemu)","pron":"lítr","exEn":"I drink a liter of water daily.","exSk":"Denne vypijem liter vody.","category":"shopping","note":"Americky; britsky: litre."}
+{"id":"w2327","en":"unhappy","sk":"nešťastný, nespokojný","pron":"anhepi","exEn":"The guest was unhappy with his cabin.","exSk":"Hosť bol nespokojný so svojou kajutou.","category":"core"}
+{"id":"w2328","en":"supper","sk":"večera","pron":"saper","exEn":"We eat supper at seven o'clock.","exSk":"Večeriame o siedmej hodine.","category":"restaurant"}
+{"id":"w2329","en":"headphone","sk":"slúchadlo","pron":"hedfoun","exEn":"I lost one headphone on the train.","exSk":"Stratil som jedno slúchadlo vo vlaku.","category":"shopping","note":"Zvyčajne v množnom čísle: headphones."}
+{"id":"w2330","en":"cheek","sk":"líce, lícna kosť","pron":"číík","exEn":"She kissed him on the cheek.","exSk":"Pobozkala ho na líce.","category":"daily"}
+{"id":"w2331","en":"psychologist","sk":"psychológ, psychologička","pron":"sajkolodžist","exEn":"My friend works as a psychologist.","exSk":"Môj priateľ pracuje ako psychológ.","category":"core"}
+{"id":"w2332","en":"grilled","sk":"grilovaný, opekaný","pron":"grild","exEn":"I would like grilled fish, please.","exSk":"Dal by som si grilovanú rybu, prosím.","category":"restaurant"}
+{"id":"w2333","en":"pity","sk":"škoda, lútosť","pron":"piti","exEn":"It is a pity that you cannot come.","exSk":"Je škoda, že nemôžeš prísť.","category":"core"}
+{"id":"w2334","en":"superstar","sk":"superstar, veľká hviezda","pron":"súperstár","exEn":"The singer is a real superstar.","exSk":"Speváčka je skutočná superstar.","category":"core"}
+{"id":"w2335","en":"beg","sk":"prosiť, žobrať","pron":"beg","exEn":"I beg you, please help me.","exSk":"Prosím ťa, pomôž mi.","category":"core"}
+{"id":"w2336","en":"ambition","sk":"ambícia, túžba","pron":"embišn","exEn":"Her ambition is to be a captain.","exSk":"Jej ambíciou je byť kapitánkou.","category":"interview"}
+{"id":"w2337","en":"apologize","sk":"ospravedlniť sa","pron":"epolodžajz","exEn":"I want to apologize for being late.","exSk":"Chcem sa ospravedlniť, že meškám.","category":"daily","note":"Britsky aj apologise."}
+{"id":"w2338","en":"recycle","sk":"recyklovať","pron":"risajkl","exEn":"We recycle paper and glass on the ship.","exSk":"Na lodi recyklujeme papier a sklo.","category":"ship"}
+{"id":"w2339","en":"upstairs","sk":"hore, na poschodí","pron":"apstéerz","exEn":"The restaurant is upstairs.","exSk":"Reštaurácia je hore na poschodí.","category":"ship"}
+{"id":"w2340","en":"nowadays","sk":"v dnešnej dobe, dnes","pron":"naudejz","exEn":"Nowadays many people travel by river cruise.","exSk":"V dnešnej dobe veľa ľudí cestuje riečnymi plavbami.","category":"core"}
+{"id":"w2341","en":"disadvantage","sk":"nevýhoda","pron":"disedvántidž","exEn":"One disadvantage is the small cabin.","exSk":"Jednou nevýhodou je malá kajuta.","category":"core"}
+{"id":"w2342","en":"seaside","sk":"pobrežie, more","pron":"sísajd","exEn":"We spent a week at the seaside.","exSk":"Strávili sme týždeň pri mori.","category":"travel"}
+{"id":"w2343","en":"scissors","sk":"nožnice","pron":"sizrz","exEn":"Can I borrow your scissors, please?","exSk":"Môžem si požičať vaše nožnice, prosím?","category":"core","note":"Vždy množné číslo: a pair of scissors."}
+{"id":"w2344","en":"fisherman","sk":"rybár","pron":"fišrmen","exEn":"The fisherman sits by the river.","exSk":"Rybár sedí pri rieke.","category":"river","note":"Množné číslo: fishermen."}
+{"id":"w2345","en":"envy","sk":"závisť","pron":"envi","exEn":"He looked at my new boat with envy.","exSk":"Pozeral na moju novú loď so závisťou.","category":"core"}
+{"id":"w2346","en":"rumor","sk":"zvesť, chýr, povesť","pron":"rúmr","exEn":"There is a rumor about a new captain.","exSk":"Šíri sa chýr o novom kapitánovi.","category":"core","note":"Americky; britsky: rumour."}
+{"id":"w2347","en":"robbery","sk":"lúpež, krádež","pron":"robri","exEn":"There was a robbery in the bank.","exSk":"V banke bola lúpež.","category":"core"}
+{"id":"w2348","en":"overweight","sk":"s nadváhou, príliš ťažký","pron":"ouvrwejt","exEn":"My suitcase is overweight.","exSk":"Môj kufor je príliš ťažký.","category":"travel"}
+{"id":"w2349","en":"boil","sk":"variť, vrieť","pron":"bojl","exEn":"Boil the water for the tea.","exSk":"Uvar vodu na čaj.","category":"restaurant"}
+{"id":"w2350","en":"guidebook","sk":"turistický sprievodca, príručka","pron":"gajdbuk","exEn":"I read the guidebook before the trip.","exSk":"Pred výletom som čítal turistického sprievodcu.","category":"travel"}
+{"id":"w2351","en":"disappointing","sk":"sklamávajúci, neuspokojivý","pron":"disepointing","exEn":"The food was disappointing last night.","exSk":"Jedlo bolo včera večer sklamaním.","category":"restaurant"}
+{"id":"w2352","en":"softly","sk":"jemne, potichu","pron":"softli","exEn":"She spoke softly to the baby.","exSk":"Hovorila jemne k bábätku.","category":"core"}
+{"id":"w2353","en":"bookshelf","sk":"knižnica, polica na knihy","pron":"bukšelf","exEn":"The bookshelf is next to the window.","exSk":"Knižnica je vedľa okna.","category":"core"}
+{"id":"w2354","en":"comb","sk":"hrebeň","pron":"koum","exEn":"I need a comb for my hair.","exSk":"Potrebujem hrebeň na vlasy.","category":"daily","note":"Písmeno b sa nevyslovuje."}
+{"id":"w2355","en":"sleepy","sk":"ospalý","pron":"slípi","exEn":"I feel sleepy after lunch.","exSk":"Po obede som ospalý.","category":"core"}
+{"id":"w2356","en":"impress","sk":"zapôsobiť, urobiť dojem","pron":"impres","exEn":"I want to impress the new manager.","exSk":"Chcem zapôsobiť na nového manažéra.","category":"interview"}
+{"id":"w2357","en":"pronunciation","sk":"výslovnosť","pron":"pronansiejšn","exEn":"Your English pronunciation is very good.","exSk":"Tvoja anglická výslovnosť je veľmi dobrá.","category":"core"}
+{"id":"w2358","en":"swimsuit","sk":"plavky","pron":"swimsút","exEn":"Do not forget your swimsuit.","exSk":"Nezabudni si plavky.","category":"shopping"}
+{"id":"w2359","en":"admire","sk":"obdivovať","pron":"edmajer","exEn":"We admire the old castle from the boat.","exSk":"Z lode obdivujeme starý hrad.","category":"travel"}
+{"id":"w2360","en":"polite","sk":"zdvorilý, slušný","pron":"polajt","exEn":"The waiter is always polite to guests.","exSk":"Čašník je k hosťom vždy zdvorilý.","category":"restaurant"}
+{"id":"w2361","en":"windy","sk":"veterný, veterno","pron":"windi","exEn":"It is cold and windy on the deck.","exSk":"Na palube je zima a veterno.","category":"ship"}
+{"id":"w2362","en":"spaghetti","sk":"špagety","pron":"spegeti","exEn":"I would like spaghetti with tomato sauce.","exSk":"Dal by som si špagety s paradajkovou omáčkou.","category":"restaurant"}
+{"id":"w2363","en":"earring","sk":"náušnica","pron":"íering","exEn":"She lost an earring in the cabin.","exSk":"Stratila náušnicu v kajute.","category":"shopping"}
+{"id":"w2364","en":"sunflower","sk":"slnečnica","pron":"sanflauer","exEn":"A big sunflower grows in the garden.","exSk":"V záhrade rastie veľká slnečnica.","category":"core"}
+{"id":"w2365","en":"pleasing","sk":"príjemný, potešujúci","pron":"plízing","exEn":"The hotel has a pleasing view.","exSk":"Hotel má príjemný výhľad.","category":"core"}
+{"id":"w2366","en":"badminton","sk":"bedminton","pron":"bedminton","exEn":"We play badminton on the beach.","exSk":"Hráme bedminton na pláži.","category":"core"}
+{"id":"w2367","en":"theirs","sk":"ich, ich vlastné","pron":"dhéerz","exEn":"This cabin is ours and that one is theirs.","exSk":"Táto kajuta je naša a tamtá je ich.","category":"grammar","note":"Privlastňovacie zámeno samostatne: it is theirs = je to ich."}
+{"id":"w2368","en":"pea","sk":"hrach, hrášok","pron":"pí","exEn":"I do not like pea soup.","exSk":"Nemám rád hrachovú polievku.","category":"restaurant"}
+{"id":"w2369","en":"blackboard","sk":"tabuľa","pron":"blekbórd","exEn":"The teacher writes on the blackboard.","exSk":"Učiteľ píše na tabuľu.","category":"core"}
+{"id":"w2370","en":"luckily","sk":"našťastie, šťastnou náhodou","pron":"lakili","exEn":"Luckily, we found our bags.","exSk":"Našťastie sme našli svoje tašky.","category":"core"}
+{"id":"w2371","en":"dislike","sk":"nechuť, nevôľa","pron":"dislajk","exEn":"He has a strong dislike of fish.","exSk":"Má silnú nechuť k rybám.","category":"core"}
+{"id":"w2372","en":"tights","sk":"pančuchové nohavice, legíny","pron":"tajts","exEn":"She wears warm tights in winter.","exSk":"V zime nosí teplé pančuchové nohavice.","category":"shopping","note":"Vždy množné číslo."}
+{"id":"w2373","en":"stair","sk":"schod","pron":"stéer","exEn":"Be careful, the last stair is broken.","exSk":"Pozor, posledný schod je pokazený.","category":"ship","note":"Častejšie: stairs = schody."}
+{"id":"w2374","en":"wander","sk":"túlať sa, blúdiť","pron":"wondr","exEn":"We like to wander through old towns.","exSk":"Radi sa túlame po starých mestách.","category":"travel"}
+{"id":"w2375","en":"ancestor","sk":"predok","pron":"ensestr","exEn":"My ancestor was a river captain.","exSk":"Môj predok bol riečny kapitán.","category":"core"}
+{"id":"w2376","en":"mosque","sk":"mešita","pron":"mosk","exEn":"We visited a beautiful mosque in Istanbul.","exSk":"Navštívili sme krásnu mešitu v Istanbule.","category":"travel"}
+{"id":"w2377","en":"skateboarding","sk":"skateboarding, jazda na skateboarde","pron":"skejtbóding","exEn":"Skateboarding is popular with young people.","exSk":"Skateboarding je obľúbený medzi mladými.","category":"core"}
+{"id":"w2378","en":"pilgrim","sk":"pútnik","pron":"pilgrim","exEn":"The pilgrim walked to the old church.","exSk":"Pútnik išiel pešo k starému kostolu.","category":"travel"}
+{"id":"w2379","en":"carrot","sk":"mrkva","pron":"kerot","exEn":"I would like a carrot salad.","exSk":"Dal by som si mrkvový šalát.","category":"restaurant"}
+{"id":"w2380","en":"cafeteria","sk":"jedáleň, samoobslužná reštaurácia","pron":"kefetíeria","exEn":"The crew eats lunch in the cafeteria.","exSk":"Posádka obeduje v jedálni.","category":"ship"}
+{"id":"w2381","en":"aisle","sk":"ulička, prechod","pron":"ajl","exEn":"Please do not block the aisle.","exSk":"Prosím, neblokujte uličku.","category":"travel","note":"Písmeno s sa nevyslovuje."}
+{"id":"w2382","en":"unforgettable","sk":"nezabudnuteľný","pron":"anforgetabl","exEn":"The cruise was an unforgettable experience.","exSk":"Plavba bola nezabudnuteľný zážitok.","category":"travel"}
+{"id":"w2383","en":"boiled","sk":"varený","pron":"bojld","exEn":"I would like a boiled egg.","exSk":"Dal by som si varené vajce.","category":"restaurant"}
+{"id":"w2384","en":"plural","sk":"množné číslo","pron":"plúrl","exEn":"The plural of \"man\" is \"men\".","exSk":"Množné číslo od \"man\" je \"men\".","category":"grammar"}
+{"id":"w2385","en":"unpleasant","sk":"nepríjemný","pron":"anplezent","exEn":"There is an unpleasant smell in the room.","exSk":"V izbe je nepríjemný zápach.","category":"core"}
+{"id":"w2386","en":"greedy","sk":"chamtivý, žravý","pron":"grídi","exEn":"Do not be greedy with the cake.","exSk":"Nebuď chamtivý pri koláči.","category":"core"}
+{"id":"w2387","en":"playful","sk":"hravý","pron":"plejful","exEn":"The puppy is very playful.","exSk":"Šteňa je veľmi hravé.","category":"core"}
+{"id":"w2388","en":"weekday","sk":"pracovný deň","pron":"wíkdej","exEn":"The museum is open every weekday.","exSk":"Múzeum je otvorené každý pracovný deň.","category":"daily"}
+{"id":"w2389","en":"tidy","sk":"uprataný, čistý","pron":"tajdi","exEn":"Please keep your cabin tidy.","exSk":"Prosím, udržiavajte kajutu upratanú.","category":"ship"}
+{"id":"w2390","en":"tidy","sk":"upratať, poupratovať","pron":"tajdi","exEn":"I must tidy my room before lunch.","exSk":"Pred obedom musím upratať izbu.","category":"ship"}
+{"id":"w2391","en":"sweetheart","sk":"miláčik, láska","pron":"swíthárt","exEn":"Goodnight, sweetheart, see you tomorrow.","exSk":"Dobrú noc, miláčik, vidíme sa zajtra.","category":"daily"}
+{"id":"w2392","en":"businessman","sk":"podnikateľ, obchodník","pron":"biznismen","exEn":"The businessman stays in cabin ten.","exSk":"Podnikateľ býva v kajute číslo desať.","category":"core","note":"Množné číslo: businessmen."}
+{"id":"w2393","en":"sew","sk":"šiť","pron":"sou","exEn":"She can sew a button on my shirt.","exSk":"Vie mi prišiť gombík na košeľu.","category":"core","note":"Výslovnosť: sou (nie sjú); minulý čas: sewed, sewn."}
+{"id":"w2394","en":"marvelous","sk":"úžasný, nádherný","pron":"márvelas","exEn":"The view from the top deck is marvelous.","exSk":"Výhľad z hornej paluby je úžasný.","category":"core","note":"Britsky: marvellous."}
+{"id":"w2395","en":"downstairs","sk":"dole, na nižšom poschodí","pron":"daunstéerz","exEn":"The bar is downstairs.","exSk":"Bar je dole.","category":"ship"}
+{"id":"w2396","en":"embarrassing","sk":"trápny, zahanbujúci","pron":"imbersing","exEn":"It was an embarrassing mistake.","exSk":"Bola to trápna chyba.","category":"core"}
+{"id":"w2397","en":"silently","sk":"mlčky, ticho","pron":"sajlentli","exEn":"The boat moved silently through the fog.","exSk":"Loď sa ticho pohybovala hmlou.","category":"river"}
+{"id":"w2398","en":"punctuation","sk":"interpunkcia","pron":"panktjuejšn","exEn":"Good punctuation makes your writing clear.","exSk":"Dobrá interpunkcia robí tvoj text prehľadným.","category":"grammar"}
+{"id":"w2399","en":"orphan","sk":"sirota","pron":"órfn","exEn":"The orphan lives with his aunt now.","exSk":"Sirota teraz býva s tetou.","category":"core"}
+{"id":"w2400","en":"adjective","sk":"prídavné meno","pron":"edžiktiv","exEn":"\"Big\" is an adjective.","exSk":"\"Big\" je prídavné meno.","category":"grammar"}

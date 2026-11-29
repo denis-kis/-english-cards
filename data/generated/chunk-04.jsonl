@@ -1,0 +1,200 @@
+{"id":"w0601","en":"interested","sk":"zainteresovaný","pron":"intrestid","exEn":"I am interested in your job offer.","exSk":"Zaujíma ma vaša pracovná ponuka.","category":"core"}
+{"id":"w0602","en":"break","sk":"zlomiť, rozbiť","pron":"brejk","exEn":"Please do not break the glass.","exSk":"Prosím, nerozbi to sklo.","category":"core","note":"Nepravidelné: break – broke – broken."}
+{"id":"w0603","en":"dance","sk":"tanec","pron":"káns","exEn":"There is a dance on the deck tonight.","exSk":"Dnes večer je na palube tanec.","category":"daily"}
+{"id":"w0604","en":"dance","sk":"tancovať","pron":"káns","exEn":"They dance together every Saturday.","exSk":"Tancujú spolu každú sobotu.","category":"daily"}
+{"id":"w0605","en":"reader","sk":"čitateľ","pron":"rídr","exEn":"She is a big reader of crime novels.","exSk":"Je veľká čitateľka detektívok.","category":"core"}
+{"id":"w0606","en":"dark","sk":"tmavý, tmavo","pron":"dárk","exEn":"It is dark outside at six o'clock.","exSk":"O šiestej je vonku tma.","category":"core"}
+{"id":"w0607","en":"apple","sk":"jablko","pron":"ápl","exEn":"I eat an apple every morning.","exSk":"Každé ráno zjem jablko.","category":"restaurant"}
+{"id":"w0608","en":"enjoy","sk":"užívať si, baviť sa","pron":"indžoj","exEn":"I enjoy my work on the ship.","exSk":"Moja práca na lodi ma baví.","category":"core"}
+{"id":"w0609","en":"block","sk":"blok, kváder","pron":"blok","exEn":"The hotel is two blocks from the river.","exSk":"Hotel je dva bloky od rieky.","category":"core"}
+{"id":"w0610","en":"fair","sk":"spravodlivý, svetlý","pron":"fér","exEn":"The captain is always fair to the crew.","exSk":"Kapitán je k posádke vždy spravodlivý.","category":"core"}
+{"id":"w0611","en":"wrong","sk":"nesprávny, zlý","pron":"rong","exEn":"I took the wrong bus this morning.","exSk":"Dnes ráno som nastúpil do zlého autobusu.","category":"core"}
+{"id":"w0612","en":"fat","sk":"tučný, tlstý","pron":"fät","exEn":"The cat is very fat.","exSk":"Mačka je veľmi tučná.","category":"core","note":"O človeku môže znieť nezdvorilo; radšej použi „overweight“."}
+{"id":"w0613","en":"father","sk":"otec","pron":"fádhr","exEn":"My father works on a big boat.","exSk":"Môj otec pracuje na veľkej lodi.","category":"daily"}
+{"id":"w0614","en":"saw","sk":"píla","pron":"só","exEn":"I need a saw to cut this wood.","exSk":"Potrebujem pílu na rezanie tohto dreva.","category":"core","note":"Pozor: „saw“ je aj minulý čas od „see“ (videl)."}
+{"id":"w0615","en":"officer","sk":"dôstojník, úradník","pron":"ofiser","exEn":"The officer checks our passports.","exSk":"Úradník kontroluje naše pasy.","category":"ship"}
+{"id":"w0616","en":"driver","sk":"vodič, šofér","pron":"drajvr","exEn":"The bus driver is very friendly.","exSk":"Vodič autobusu je veľmi priateľský.","category":"travel"}
+{"id":"w0617","en":"restaurant","sk":"reštaurácia","pron":"restront","exEn":"We eat dinner in the ship restaurant.","exSk":"Večeriame v lodnej reštaurácii.","category":"restaurant"}
+{"id":"w0618","en":"trip","sk":"výlet, cesta","pron":"trip","exEn":"We are going on a trip to Vienna.","exSk":"Ideme na výlet do Viedne.","category":"travel"}
+{"id":"w0619","en":"poor","sk":"chudobný, úbohý","pron":"púr","exEn":"The family was very poor.","exSk":"Rodina bola veľmi chudobná.","category":"core"}
+{"id":"w0620","en":"teacher","sk":"učiteľ","pron":"tíčr","exEn":"My English teacher is very kind.","exSk":"Moja učiteľka angličtiny je veľmi milá.","category":"core"}
+{"id":"w0621","en":"farm","sk":"farma, statok","pron":"fárm","exEn":"His grandparents live on a farm.","exSk":"Jeho starí rodičia bývajú na farme.","category":"core"}
+{"id":"w0622","en":"peace","sk":"mier, pokoj","pron":"píís","exEn":"I like the peace of the river.","exSk":"Páči sa mi pokoj na rieke.","category":"core"}
+{"id":"w0623","en":"agree","sk":"súhlasiť","pron":"egrí","exEn":"I agree with you about the plan.","exSk":"S tebou o pláne súhlasím.","category":"core"}
+{"id":"w0624","en":"hear","sk":"počuť","pron":"híer","exEn":"I can't hear you in this noise.","exSk":"V tomto hluku ťa nepočujem.","category":"core","note":"Nepravidelné: hear – heard – heard."}
+{"id":"w0625","en":"fan","sk":"fanúšik, ventilátor","pron":"fän","exEn":"He is a big fan of football.","exSk":"Je veľký fanúšik futbalu.","category":"core"}
+{"id":"w0626","en":"interesting","sk":"zaujímavý","pron":"intrestin","exEn":"This is an interesting book.","exSk":"Toto je zaujímavá kniha.","category":"core"}
+{"id":"w0627","en":"wife","sk":"manželka, žena","pron":"wajf","exEn":"My wife is waiting for me at home.","exSk":"Moja manželka na mňa čaká doma.","category":"daily","note":"Množné číslo: wives."}
+{"id":"w0628","en":"ten","sk":"desať","pron":"ten","exEn":"The ship leaves in ten minutes.","exSk":"Loď odchádza o desať minút.","category":"core"}
+{"id":"w0629","en":"cat","sk":"mačka","pron":"kät","exEn":"The cat is sleeping on the chair.","exSk":"Mačka spí na stoličke.","category":"core"}
+{"id":"w0630","en":"flat","sk":"byt","pron":"flät","exEn":"We live in a small flat in Bratislava.","exSk":"Bývame v malom byte v Bratislave.","category":"daily","note":"V britskej angličtine byt; v americkej „apartment“."}
+{"id":"w0631","en":"parent","sk":"rodič","pron":"pérent","exEn":"Each parent must sign the form.","exSk":"Každý rodič musí podpísať formulár.","category":"daily"}
+{"id":"w0632","en":"stand","sk":"stánok, stojan","pron":"ständ","exEn":"I bought a map at the stand.","exSk":"Kúpil som mapu v stánku.","category":"core","note":"Ako sloveso: stáť (stand – stood – stood)."}
+{"id":"w0633","en":"bottom","sk":"spodok, dno","pron":"botem","exEn":"The key is at the bottom of the bag.","exSk":"Kľúč je na dne tašky.","category":"core"}
+{"id":"w0634","en":"pet","sk":"domáce zvieratko","pron":"pet","exEn":"Do you have a pet at home?","exSk":"Máš doma domáce zvieratko?","category":"daily"}
+{"id":"w0635","en":"begin","sk":"začať, začínať","pron":"bigin","exEn":"The show begins at eight o'clock.","exSk":"Predstavenie začína o ôsmej.","category":"core","note":"Nepravidelné: begin – began – begun."}
+{"id":"w0636","en":"clean","sk":"čistý","pron":"klíín","exEn":"The cabin is clean and bright.","exSk":"Kajuta je čistá a svetlá.","category":"ship"}
+{"id":"w0637","en":"clean","sk":"čistiť, upratovať","pron":"klíín","exEn":"I clean the cabins every morning.","exSk":"Každé ráno upratujem kajuty.","category":"ship"}
+{"id":"w0638","en":"guy","sk":"chlap, týpek","pron":"gaj","exEn":"He is a nice guy.","exSk":"Je to milý chlap.","category":"daily","note":"Neformálne; množné „guys“ aj pre skupinu ľudí."}
+{"id":"w0639","en":"cup","sk":"šálka, pohár","pron":"kap","exEn":"Would you like a cup of tea?","exSk":"Dáš si šálku čaju?","category":"restaurant"}
+{"id":"w0640","en":"difference","sk":"rozdiel","pron":"difrens","exEn":"What is the difference between these two words?","exSk":"Aký je rozdiel medzi týmito dvoma slovami?","category":"core"}
+{"id":"w0641","en":"correct","sk":"správny, presný","pron":"kerekt","exEn":"Your answer is correct.","exSk":"Tvoja odpoveď je správna.","category":"core"}
+{"id":"w0642","en":"piece","sk":"kus, kúsok","pron":"píís","exEn":"Can I have a piece of cake?","exSk":"Môžem dostať kúsok koláča?","category":"restaurant"}
+{"id":"w0643","en":"seven","sk":"sedem","pron":"sevn","exEn":"I get up at seven o'clock.","exSk":"Vstávam o siedmej hodine.","category":"core"}
+{"id":"w0644","en":"jump","sk":"skákať, skočiť","pron":"džamp","exEn":"The children jump into the water.","exSk":"Deti skáču do vody.","category":"core"}
+{"id":"w0645","en":"whose","sk":"čí, čia, čie","pron":"húz","exEn":"Whose bag is this?","exSk":"Čia je to taška?","category":"grammar"}
+{"id":"w0646","en":"whose","sk":"čí, čia, čie","pron":"húz","exEn":"Whose is this jacket?","exSk":"Čia je táto bunda?","category":"grammar"}
+{"id":"w0647","en":"ball","sk":"lopta","pron":"ból","exEn":"The boy kicks the ball.","exSk":"Chlapec kopne do lopty.","category":"core"}
+{"id":"w0648","en":"listen","sk":"počúvať","pron":"lisn","exEn":"I listen to music in my cabin.","exSk":"V kajute počúvam hudbu.","category":"core","note":"Hovorí sa „listen to“ + niečo."}
+{"id":"w0649","en":"discuss","sk":"diskutovať, rokovať o","pron":"diskas","exEn":"We discuss the plan every morning.","exSk":"O pláne diskutujeme každé ráno.","category":"core","note":"Bez predložky: discuss something (nie „discuss about“)."}
+{"id":"w0650","en":"goal","sk":"cieľ, gól","pron":"goul","exEn":"My goal is to speak good English.","exSk":"Mojím cieľom je dobre hovoriť po anglicky.","category":"core"}
+{"id":"w0651","en":"successful","sk":"úspešný","pron":"sekseful","exEn":"She is a successful businesswoman.","exSk":"Je úspešná podnikateľka.","category":"core"}
+{"id":"w0652","en":"wind","sk":"vietor","pron":"wind","exEn":"The wind is strong on the river today.","exSk":"Dnes je na rieke silný vietor.","category":"river","note":"Sloveso „wind“ (/wajnd/) znamená točiť, vinúť sa."}
+{"id":"w0653","en":"stone","sk":"kameň","pron":"stoun","exEn":"The old bridge is made of stone.","exSk":"Starý most je z kameňa.","category":"core"}
+{"id":"w0654","en":"difficult","sk":"ťažký, náročný","pron":"difikelt","exEn":"English spelling is difficult for me.","exSk":"Anglický pravopis je pre mňa ťažký.","category":"core"}
+{"id":"w0655","en":"coffee","sk":"káva","pron":"kofi","exEn":"I would like a coffee with milk, please.","exSk":"Dal by som si kávu s mliekom, prosím.","category":"restaurant"}
+{"id":"w0656","en":"poster","sk":"plagát","pron":"poustr","exEn":"There is a poster on the wall.","exSk":"Na stene je plagát.","category":"core"}
+{"id":"w0657","en":"closed","sk":"zatvorený","pron":"klouzd","exEn":"The shop is closed on Sunday.","exSk":"Obchod je v nedeľu zatvorený.","category":"shopping"}
+{"id":"w0658","en":"ice","sk":"ľad","pron":"ajs","exEn":"Can I have some ice in my water?","exSk":"Môžem dostať do vody trochu ľadu?","category":"restaurant"}
+{"id":"w0659","en":"pink","sk":"ružový","pron":"pink","exEn":"She is wearing a pink dress.","exSk":"Má na sebe ružové šaty.","category":"core"}
+{"id":"w0660","en":"minute","sk":"minúta","pron":"minit","exEn":"Wait a minute, please.","exSk":"Počkajte chvíľu, prosím.","category":"core"}
+{"id":"w0661","en":"bus","sk":"autobus","pron":"bas","exEn":"The bus to the port leaves at nine.","exSk":"Autobus do prístavu odchádza o deviatej.","category":"travel"}
+{"id":"w0662","en":"dictionary","sk":"slovník","pron":"dikšenri","exEn":"I look up new words in my dictionary.","exSk":"Nové slová hľadám vo svojom slovníku.","category":"core"}
+{"id":"w0663","en":"cold","sk":"studený, chladný","pron":"kould","exEn":"The water in the river is very cold.","exSk":"Voda v rieke je veľmi studená.","category":"core"}
+{"id":"w0664","en":"cold","sk":"nachladnutie, chlad","pron":"kould","exEn":"I have a bad cold this week.","exSk":"Tento týždeň som poriadne nachladnutý.","category":"core"}
+{"id":"w0665","en":"chair","sk":"stolička, kreslo","pron":"čér","exEn":"Please sit on this chair.","exSk":"Prosím, sadnite si na túto stoličku.","category":"core"}
+{"id":"w0666","en":"fishing","sk":"rybárčenie, lov rýb","pron":"fišin","exEn":"My uncle likes fishing on the Danube.","exSk":"Môj strýko rád rybári na Dunaji.","category":"river"}
+{"id":"w0667","en":"bag","sk":"taška, vrece","pron":"bäg","exEn":"Please put your bag on the bed.","exSk":"Prosím, polož si tašku na posteľ.","category":"travel"}
+{"id":"w0668","en":"shirt","sk":"košeľa","pron":"šört","exEn":"He wears a white shirt at work.","exSk":"V práci nosí bielu košeľu.","category":"shopping"}
+{"id":"w0669","en":"quickly","sk":"rýchlo","pron":"kwikli","exEn":"Please walk quickly to the bus.","exSk":"Prosím, choďte rýchlo k autobusu.","category":"core"}
+{"id":"w0670","en":"miss","sk":"zmeškať, chýbať","pron":"mis","exEn":"Hurry, or you will miss the bus.","exSk":"Ponáhľaj sa, inak zmeškáš autobus.","category":"travel","note":"I miss you = chýbaš mi."}
+{"id":"w0671","en":"doctor","sk":"lekár, doktor","pron":"doktr","exEn":"I need to see a doctor.","exSk":"Musím ísť k lekárovi.","category":"core"}
+{"id":"w0672","en":"exercise","sk":"cvičiť","pron":"eksersajz","exEn":"I exercise in the gym every morning.","exSk":"Každé ráno cvičím v posilňovni.","category":"daily"}
+{"id":"w0673","en":"leader","sk":"vodca, líder","pron":"lídr","exEn":"The tour leader speaks four languages.","exSk":"Vedúci zájazdu hovorí štyrmi jazykmi.","category":"core"}
+{"id":"w0674","en":"alone","sk":"sám, osamote","pron":"eloun","exEn":"I like to walk alone by the river.","exSk":"Rád sa prechádzam sám popri rieke.","category":"core"}
+{"id":"w0675","en":"walk","sk":"prechádzka, chôdza","pron":"wók","exEn":"Let's go for a walk in the town.","exSk":"Poďme na prechádzku po meste.","category":"travel"}
+{"id":"w0676","en":"walk","sk":"chodiť, kráčať","pron":"wók","exEn":"I walk to the port every day.","exSk":"Každý deň chodím do prístavu pešo.","category":"travel"}
+{"id":"w0677","en":"wait","sk":"čakať","pron":"wejt","exEn":"Please wait here for the guide.","exSk":"Prosím, počkajte tu na sprievodcu.","category":"core","note":"Hovorí sa „wait for“ + niekto/niečo."}
+{"id":"w0678","en":"pocket","sk":"vrecko, vačok","pron":"pokit","exEn":"My phone is in my pocket.","exSk":"Môj telefón je vo vrecku.","category":"core"}
+{"id":"w0679","en":"rose","sk":"ruža","pron":"rouz","exEn":"He gave her a red rose.","exSk":"Dal jej červenú ružu.","category":"core","note":"Pozor: „rose“ je aj minulý čas od „rise“ (vstal, vystúpil)."}
+{"id":"w0680","en":"pick","sk":"vybrať si, trhať","pron":"pik","exEn":"Pick a card from the table.","exSk":"Vyber si kartu zo stola.","category":"core"}
+{"id":"w0681","en":"heavy","sk":"ťažký","pron":"hevi","exEn":"This suitcase is very heavy.","exSk":"Tento kufor je veľmi ťažký.","category":"travel"}
+{"id":"w0682","en":"drop","sk":"pustiť, nechať spadnúť","pron":"drop","exEn":"Be careful, do not drop the plate.","exSk":"Pozor, nepusti ten tanier.","category":"core"}
+{"id":"w0683","en":"orange","sk":"oranžový","pron":"orindž","exEn":"She has an orange bag.","exSk":"Má oranžovú tašku.","category":"core"}
+{"id":"w0684","en":"orange","sk":"pomaranč","pron":"orindž","exEn":"I drink orange juice for breakfast.","exSk":"K raňajkám pijem pomarančový džús.","category":"restaurant"}
+{"id":"w0685","en":"rich","sk":"bohatý","pron":"rič","exEn":"The rich man owns three boats.","exSk":"Bohatý muž vlastní tri lode.","category":"core"}
+{"id":"w0686","en":"guitar","sk":"gitara","pron":"gitár","exEn":"He plays the guitar in the evening.","exSk":"Večer hrá na gitare.","category":"core"}
+{"id":"w0687","en":"touch","sk":"dotyk, dotknutie","pron":"tač","exEn":"I felt a soft touch on my arm.","exSk":"Ucítil som jemný dotyk na ruke.","category":"core","note":"Ako sloveso: dotknúť sa. „Keep in touch“ = zostať v kontakte."}
+{"id":"w0688","en":"smart","sk":"múdry, šikovný","pron":"smárt","exEn":"She is a smart student.","exSk":"Je šikovná študentka.","category":"core","note":"Pozor: nie „elegantný“ (to je „elegant“ alebo „well-dressed“)."}
+{"id":"w0689","en":"corner","sk":"roh, kút","pron":"kórnr","exEn":"The cafe is on the corner.","exSk":"Kaviareň je na rohu.","category":"travel"}
+{"id":"w0690","en":"birth","sk":"narodenie, pôrod","pron":"börth","exEn":"Please write your date of birth here.","exSk":"Prosím, napíšte sem svoj dátum narodenia.","category":"core"}
+{"id":"w0691","en":"quarter","sk":"štvrtina, štvrť","pron":"kwótr","exEn":"It is a quarter past nine.","exSk":"Je štvrť na desať.","category":"core"}
+{"id":"w0692","en":"breakfast","sk":"raňajky","pron":"brekfest","exEn":"Breakfast is served from seven to ten.","exSk":"Raňajky sa podávajú od siedmej do desiatej.","category":"restaurant"}
+{"id":"w0693","en":"moment","sk":"chvíľa, okamih","pron":"moument","exEn":"Just a moment, please.","exSk":"Len chvíľku, prosím.","category":"core"}
+{"id":"w0694","en":"sorry","sk":"ľutujem, je mi ľúto","pron":"sori","exEn":"I am sorry, I am late.","exSk":"Ospravedlňujem sa, meškám.","category":"daily","note":"„Sorry“ použi aj pri ospravedlnení: Sorry! = Prepáč!"}
+{"id":"w0695","en":"snow","sk":"sneh","pron":"snou","exEn":"There is a lot of snow in winter.","exSk":"V zime je veľa snehu.","category":"core"}
+{"id":"w0696","en":"weekend","sk":"víkend","pron":"wíkend","exEn":"We have a day off at the weekend.","exSk":"Cez víkend máme voľný deň.","category":"daily"}
+{"id":"w0697","en":"dollar","sk":"dolár","pron":"dolr","exEn":"This coffee costs two dollars.","exSk":"Táto káva stojí dva doláre.","category":"shopping"}
+{"id":"w0698","en":"camp","sk":"tábor","pron":"kämp","exEn":"The children are at summer camp.","exSk":"Deti sú na letnom tábore.","category":"core"}
+{"id":"w0699","en":"bridge","sk":"most","pron":"bridž","exEn":"Our ship goes under the bridge.","exSk":"Naša loď ide pod mostom.","category":"river","note":"Na lodi aj „kapitánsky mostík“."}
+{"id":"w0700","en":"fill","sk":"naplniť, vyplniť","pron":"fil","exEn":"Please fill the glass with water.","exSk":"Prosím, naplň pohár vodou.","category":"core","note":"Fill in a form = vyplniť formulár."}
+{"id":"w0701","en":"baseball","sk":"bejzbal","pron":"bejzból","exEn":"Baseball is very popular in America.","exSk":"Bejzbal je v Amerike veľmi obľúbený.","category":"core"}
+{"id":"w0702","en":"yesterday","sk":"včera","pron":"jestrdej","exEn":"Yesterday we visited Budapest.","exSk":"Včera sme navštívili Budapešť.","category":"daily"}
+{"id":"w0703","en":"funny","sk":"zábavný, smiešny","pron":"fani","exEn":"The captain tells funny stories.","exSk":"Kapitán rozpráva zábavné príbehy.","category":"core"}
+{"id":"w0704","en":"brother","sk":"brat","pron":"bradhr","exEn":"My brother lives in Germany.","exSk":"Môj brat býva v Nemecku.","category":"daily"}
+{"id":"w0705","en":"boat","sk":"čln, loď","pron":"bout","exEn":"We take a small boat across the river.","exSk":"Malým člnom prechádzame cez rieku.","category":"ship"}
+{"id":"w0706","en":"basketball","sk":"basketbal","pron":"báskitból","exEn":"He plays basketball with his friends.","exSk":"Hrá basketbal s priateľmi.","category":"core"}
+{"id":"w0707","en":"evening","sk":"večer","pron":"ívnin","exEn":"Good evening, welcome on board.","exSk":"Dobrý večer, vitajte na palube.","category":"daily"}
+{"id":"w0708","en":"mouse","sk":"myš","pron":"maus","exEn":"There is a mouse in the kitchen.","exSk":"V kuchyni je myš.","category":"core","note":"Množné číslo: mice."}
+{"id":"w0709","en":"brain","sk":"mozog","pron":"brejn","exEn":"The brain needs sleep and food.","exSk":"Mozog potrebuje spánok a jedlo.","category":"core"}
+{"id":"w0710","en":"dream","sk":"sen","pron":"dríím","exEn":"I had a strange dream last night.","exSk":"Minulú noc sa mi snívalo čudné.","category":"core"}
+{"id":"w0711","en":"false","sk":"nepravdivý, falošný","pron":"fóls","exEn":"The answer is false.","exSk":"Odpoveď je nepravdivá.","category":"core"}
+{"id":"w0712","en":"flower","sk":"kvet","pron":"flaur","exEn":"She puts a flower on the table.","exSk":"Položí kvet na stôl.","category":"core"}
+{"id":"w0713","en":"carry","sk":"niesť, nosiť","pron":"kári","exEn":"Can you carry this bag for me?","exSk":"Môžeš mi odniesť túto tašku?","category":"travel"}
+{"id":"w0714","en":"flag","sk":"vlajka","pron":"fläg","exEn":"The ship has a Swiss flag.","exSk":"Loď má švajčiarsku vlajku.","category":"ship"}
+{"id":"w0715","en":"hello","sk":"ahoj, dobrý deň","pron":"helou","exEn":"Hello, my name is Peter.","exSk":"Dobrý deň, volám sa Peter.","category":"daily"}
+{"id":"w0716","en":"eight","sk":"osem","pron":"ejt","exEn":"Dinner starts at eight o'clock.","exSk":"Večera sa začína o ôsmej.","category":"core"}
+{"id":"w0717","en":"straight","sk":"rovno, priamo","pron":"strejt","exEn":"Go straight and turn left at the bridge.","exSk":"Choďte rovno a pri moste odbočte doľava.","category":"travel"}
+{"id":"w0718","en":"interview","sk":"pohovor, rozhovor","pron":"intervjú","exEn":"I have a job interview tomorrow.","exSk":"Zajtra mám pracovný pohovor.","category":"interview"}
+{"id":"w0719","en":"sweet","sk":"sladký, milý","pron":"swíít","exEn":"This tea is too sweet for me.","exSk":"Tento čaj je pre mňa príliš sladký.","category":"restaurant"}
+{"id":"w0720","en":"desk","sk":"písací stôl, pult","pron":"desk","exEn":"The reception desk is on the first deck.","exSk":"Recepcia je na prvej palube.","category":"core"}
+{"id":"w0721","en":"truck","sk":"nákladné auto","pron":"trak","exEn":"A big truck brings food to the port.","exSk":"Veľké nákladné auto privezie jedlo do prístavu.","category":"core"}
+{"id":"w0722","en":"bear","sk":"medveď","pron":"bér","exEn":"We saw a bear in the forest.","exSk":"V lese sme videli medveďa.","category":"core","note":"Sloveso „bear“ = znášať, uniesť (bear – bore – borne)."}
+{"id":"w0723","en":"festival","sk":"festival, slávnosť","pron":"festivl","exEn":"There is a music festival in the town.","exSk":"V meste je hudobný festival.","category":"core"}
+{"id":"w0724","en":"train","sk":"vlak","pron":"trejn","exEn":"The train to Prague leaves at noon.","exSk":"Vlak do Prahy odchádza napoludnie.","category":"travel"}
+{"id":"w0725","en":"dry","sk":"suchý","pron":"draj","exEn":"Put the dry towels in the cabin.","exSk":"Polož suché uteráky do kajuty.","category":"core"}
+{"id":"w0726","en":"broken","sk":"rozbitý, pokazený","pron":"brouken","exEn":"The lift is broken today.","exSk":"Výťah je dnes pokazený.","category":"core"}
+{"id":"w0727","en":"blow","sk":"fúkať, duť","pron":"blou","exEn":"The wind blows from the north.","exSk":"Vietor fúka zo severu.","category":"core","note":"Nepravidelné: blow – blew – blown."}
+{"id":"w0728","en":"speak","sk":"hovoriť, rozprávať","pron":"spíík","exEn":"Do you speak English?","exSk":"Hovoríš po anglicky?","category":"core","note":"Nepravidelné: speak – spoke – spoken."}
+{"id":"w0729","en":"speech","sk":"prejav, reč","pron":"spíč","exEn":"The captain gives a short speech.","exSk":"Kapitán predniesol krátky prejav.","category":"core"}
+{"id":"w0730","en":"judge","sk":"posudzovať, súdiť","pron":"džadž","exEn":"Do not judge people too quickly.","exSk":"Neposudzuj ľudí príliš rýchlo.","category":"core"}
+{"id":"w0731","en":"fight","sk":"bitka, hádka","pron":"fajt","exEn":"The two boys had a fight.","exSk":"Tí dvaja chlapci sa pobili.","category":"core"}
+{"id":"w0732","en":"bath","sk":"kúpeľ, vaňa","pron":"báth","exEn":"I take a hot bath after work.","exSk":"Po práci sa zrelaxujem v horúcom kúpeli.","category":"daily"}
+{"id":"w0733","en":"theater","sk":"divadlo","pron":"thíetr","exEn":"We go to the theater on Friday.","exSk":"V piatok ideme do divadla.","category":"core","note":"Britsky: theatre."}
+{"id":"w0734","en":"healthy","sk":"zdravý","pron":"helthi","exEn":"Fruit and vegetables are healthy food.","exSk":"Ovocie a zelenina sú zdravé jedlo.","category":"core"}
+{"id":"w0735","en":"birthday","sk":"narodeniny","pron":"börthdej","exEn":"Today is my birthday.","exSk":"Dnes mám narodeniny.","category":"daily"}
+{"id":"w0736","en":"wear","sk":"nosiť, mať na sebe","pron":"wér","exEn":"Our crew wears a blue uniform.","exSk":"Naša posádka nosí modrú uniformu.","category":"shopping","note":"Nepravidelné: wear – wore – worn."}
+{"id":"w0737","en":"finish","sk":"koniec, cieľ","pron":"finiš","exEn":"The finish of the race is by the river.","exSk":"Cieľ pretekov je pri rieke.","category":"core"}
+{"id":"w0738","en":"finish","sk":"skončiť, dokončiť","pron":"finiš","exEn":"I finish work at six o'clock.","exSk":"Prácu končím o šiestej.","category":"core"}
+{"id":"w0739","en":"mom","sk":"mama, mamka","pron":"mom","exEn":"My mom calls me every Sunday.","exSk":"Moja mama mi volá každú nedeľu.","category":"daily","note":"Britsky: mum."}
+{"id":"w0740","en":"row","sk":"rad","pron":"rou","exEn":"Our seats are in the third row.","exSk":"Naše miesta sú v treťom rade.","category":"core","note":"Sloveso „row“ = veslovať (loď)."}
+{"id":"w0741","en":"sleep","sk":"spať","pron":"slíp","exEn":"I sleep eight hours every night.","exSk":"Spím osem hodín každú noc.","category":"daily","note":"Nepravidelné: sleep – slept – slept."}
+{"id":"w0742","en":"bird","sk":"vták","pron":"börd","exEn":"A white bird sits on the boat.","exSk":"Na lodi sedí biely vták.","category":"core"}
+{"id":"w0743","en":"lady","sk":"dáma, pani","pron":"lejdi","exEn":"The old lady needs help with her bag.","exSk":"Staršia pani potrebuje pomoc s taškou.","category":"core","note":"Množné číslo: ladies."}
+{"id":"w0744","en":"famous","sk":"slávny, známy","pron":"fejmes","exEn":"Vienna is famous for its music.","exSk":"Viedeň je slávna svojou hudbou.","category":"travel"}
+{"id":"w0745","en":"writer","sk":"spisovateľ, pisateľ","pron":"rajtr","exEn":"My uncle is a famous writer.","exSk":"Môj strýko je slávny spisovateľ.","category":"core"}
+{"id":"w0746","en":"drink","sk":"nápoj, pitie","pron":"drink","exEn":"Would you like a drink?","exSk":"Dáš si niečo na pitie?","category":"restaurant"}
+{"id":"w0747","en":"drink","sk":"piť","pron":"drink","exEn":"I drink water with every meal.","exSk":"K každému jedlu pijem vodu.","category":"restaurant","note":"Nepravidelné: drink – drank – drunk."}
+{"id":"w0748","en":"eat","sk":"jesť","pron":"íít","exEn":"We eat breakfast at eight.","exSk":"Raňajkujeme o ôsmej.","category":"restaurant","note":"Nepravidelné: eat – ate – eaten."}
+{"id":"w0749","en":"seat","sk":"sedadlo, miesto","pron":"síít","exEn":"Is this seat free?","exSk":"Je toto miesto voľné?","category":"travel"}
+{"id":"w0750","en":"wonderful","sk":"úžasný, nádherný","pron":"wanderful","exEn":"The view from the deck is wonderful.","exSk":"Výhľad z paluby je nádherný.","category":"core"}
+{"id":"w0751","en":"mine","sk":"môj, moja, moje","pron":"majn","exEn":"This bag is mine.","exSk":"Táto taška je moja.","category":"grammar","note":"Používa sa samostatne, bez podstatného mena (nie „mine bag“)."}
+{"id":"w0752","en":"ticket","sk":"lístok, vstupenka","pron":"tikit","exEn":"I have a ticket for the evening show.","exSk":"Mám lístok na večerné predstavenie.","category":"travel"}
+{"id":"w0753","en":"guess","sk":"hádať, tipovať","pron":"ges","exEn":"Can you guess my age?","exSk":"Dokážeš uhádnuť môj vek?","category":"core"}
+{"id":"w0754","en":"soccer","sk":"futbal","pron":"sokr","exEn":"The boys play soccer after school.","exSk":"Chlapci hrajú futbal po škole.","category":"core","note":"Americky soccer, britsky football."}
+{"id":"w0755","en":"math","sk":"matematika","pron":"mäth","exEn":"Math is my favourite subject.","exSk":"Matematika je môj obľúbený predmet.","category":"core","note":"Britsky: maths."}
+{"id":"w0756","en":"moon","sk":"mesiac","pron":"múún","exEn":"The moon is bright tonight.","exSk":"Dnes večer je mesiac jasný.","category":"core"}
+{"id":"w0757","en":"fly","sk":"mucha","pron":"flaj","exEn":"There is a fly in my soup.","exSk":"V mojej polievke je mucha.","category":"core"}
+{"id":"w0758","en":"fly","sk":"lietať, letieť","pron":"flaj","exEn":"We fly to London tomorrow.","exSk":"Zajtra letíme do Londýna.","category":"travel","note":"Nepravidelné: fly – flew – flown."}
+{"id":"w0759","en":"turkey","sk":"morka, moriak","pron":"törki","exEn":"We eat turkey at Christmas.","exSk":"Na Vianoce jeme morku.","category":"restaurant","note":"S veľkým T je to Turecko (Turkey)."}
+{"id":"w0760","en":"daughter","sk":"dcéra","pron":"dótr","exEn":"My daughter is five years old.","exSk":"Moja dcéra má päť rokov.","category":"daily"}
+{"id":"w0761","en":"smoking","sk":"fajčenie","pron":"smoukin","exEn":"Smoking is not allowed on the ship.","exSk":"Fajčenie na lodi nie je dovolené.","category":"ship"}
+{"id":"w0762","en":"tea","sk":"čaj","pron":"tíí","exEn":"I drink tea with lemon.","exSk":"Pijem čaj s citrónom.","category":"restaurant"}
+{"id":"w0763","en":"dress","sk":"šaty","pron":"dres","exEn":"She wears a long red dress.","exSk":"Má na sebe dlhé červené šaty.","category":"shopping","note":"V jednotnom čísle „a dress“ = jedny šaty."}
+{"id":"w0764","en":"sky","sk":"obloha, nebo","pron":"skaj","exEn":"The sky is blue today.","exSk":"Dnes je obloha modrá.","category":"core"}
+{"id":"w0765","en":"happen","sk":"stať sa, diať sa","pron":"häpen","exEn":"What happened at the port?","exSk":"Čo sa stalo v prístave?","category":"core"}
+{"id":"w0766","en":"hide","sk":"schovať, skrývať sa","pron":"hajd","exEn":"The children hide behind the door.","exSk":"Deti sa schovávajú za dverami.","category":"core","note":"Nepravidelné: hide – hid – hidden."}
+{"id":"w0767","en":"clothes","sk":"oblečenie, šaty","pron":"klouz","exEn":"I need to wash my clothes.","exSk":"Musím si oprať oblečenie.","category":"shopping","note":"Len množné číslo; jeden kus = a piece of clothing."}
+{"id":"w0768","en":"newspaper","sk":"noviny","pron":"njúspejpr","exEn":"He reads the newspaper at breakfast.","exSk":"Pri raňajkách číta noviny.","category":"core"}
+{"id":"w0769","en":"toy","sk":"hračka","pron":"toj","exEn":"The baby has a new toy.","exSk":"Bábätko má novú hračku.","category":"core"}
+{"id":"w0770","en":"slow","sk":"pomalý","pron":"slou","exEn":"The ship is slow but comfortable.","exSk":"Loď je pomalá, ale pohodlná.","category":"core"}
+{"id":"w0771","en":"nine","sk":"deväť","pron":"najn","exEn":"The shop opens at nine.","exSk":"Obchod otvára o deviatej.","category":"core"}
+{"id":"w0772","en":"spot","sk":"miesto, škvrna","pron":"spot","exEn":"This is a quiet spot for lunch.","exSk":"Toto je pokojné miesto na obed.","category":"core"}
+{"id":"w0773","en":"spend","sk":"minúť, tráviť","pron":"spend","exEn":"I spend my free time reading.","exSk":"Voľný čas trávim čítaním.","category":"core","note":"Spend = minúť peniaze aj tráviť čas. Spend – spent – spent."}
+{"id":"w0774","en":"factory","sk":"továreň","pron":"fäktri","exEn":"My brother works in a car factory.","exSk":"Môj brat pracuje v továrni na autá.","category":"core"}
+{"id":"w0775","en":"grow","sk":"rásť, pestovať","pron":"grou","exEn":"Flowers grow well in the sun.","exSk":"Kvety dobre rastú na slnku.","category":"core","note":"Nepravidelné: grow – grew – grown."}
+{"id":"w0776","en":"clock","sk":"hodiny","pron":"klok","exEn":"The clock on the wall is wrong.","exSk":"Hodiny na stene idú zle.","category":"core","note":"Nástenné/stolové hodiny; náramkové sú „watch“."}
+{"id":"w0777","en":"feeling","sk":"pocit, cit","pron":"fíílin","exEn":"I have a good feeling about this job.","exSk":"Mám z tejto práce dobrý pocit.","category":"core"}
+{"id":"w0778","en":"rain","sk":"dážď","pron":"rejn","exEn":"The rain stops in the afternoon.","exSk":"Dážď prestane popoludní.","category":"core"}
+{"id":"w0779","en":"rain","sk":"pršať","pron":"rejn","exEn":"It rains a lot in spring.","exSk":"Na jar veľa prší.","category":"core"}
+{"id":"w0780","en":"tennis","sk":"tenis","pron":"tenis","exEn":"We play tennis on Sunday.","exSk":"V nedeľu hráme tenis.","category":"core"}
+{"id":"w0781","en":"bedroom","sk":"spálňa","pron":"bedrúm","exEn":"The bedroom is on the second floor.","exSk":"Spálňa je na druhom poschodí.","category":"daily"}
+{"id":"w0782","en":"hole","sk":"diera, jama","pron":"houl","exEn":"There is a hole in my sock.","exSk":"Na mojej ponožke je diera.","category":"core","note":"Nepliesť s „whole“ (celý) – vyslovuje sa rovnako."}
+{"id":"w0783","en":"ride","sk":"jazda, vyjažďka","pron":"rajd","exEn":"We had a nice bike ride along the river.","exSk":"Mali sme príjemnú jazdu na bicykli popri rieke.","category":"core"}
+{"id":"w0784","en":"ride","sk":"jazdiť, ísť na (koni, bicykli)","pron":"rajd","exEn":"I ride my bike to work.","exSk":"Do práce chodím na bicykli.","category":"core","note":"Nepravidelné: ride – rode – ridden."}
+{"id":"w0785","en":"pair","sk":"pár, dvojica","pron":"pér","exEn":"I need a new pair of shoes.","exSk":"Potrebujem nový pár topánok.","category":"shopping"}
+{"id":"w0786","en":"ideal","sk":"ideálny, vynikajúci","pron":"ajdíel","exEn":"This is an ideal place for a holiday.","exSk":"Toto je ideálne miesto na dovolenku.","category":"core"}
+{"id":"w0787","en":"dinner","sk":"večera","pron":"diner","exEn":"Dinner is at seven in the restaurant.","exSk":"Večera je o siedmej v reštaurácii.","category":"restaurant"}
+{"id":"w0788","en":"cream","sk":"smotana, krém","pron":"kríím","exEn":"Do you want cream in your coffee?","exSk":"Chceš do kávy smotanu?","category":"restaurant"}
+{"id":"w0789","en":"cap","sk":"čiapka","pron":"käp","exEn":"The captain wears a white cap.","exSk":"Kapitán nosí bielu čiapku.","category":"shopping"}
+{"id":"w0790","en":"wheel","sk":"koleso, volant","pron":"wíl","exEn":"The car has a flat wheel.","exSk":"Auto má prázdne koleso.","category":"core","note":"Na lodi aj „kormidlo“ (ship's wheel)."}
+{"id":"w0791","en":"bell","sk":"zvon, zvonček","pron":"bel","exEn":"The ship's bell rings at noon.","exSk":"Lodný zvon zazvoní napoludnie.","category":"ship"}
+{"id":"w0792","en":"noise","sk":"hluk","pron":"nojz","exEn":"I hear a strange noise in the engine room.","exSk":"V strojovni počujem čudný hluk.","category":"core"}
+{"id":"w0793","en":"forget","sk":"zabudnúť","pron":"foget","exEn":"Do not forget your passport.","exSk":"Nezabudni si pas.","category":"travel","note":"Nepravidelné: forget – forgot – forgotten."}
+{"id":"w0794","en":"sister","sk":"sestra","pron":"sistr","exEn":"My sister works in a hotel.","exSk":"Moja sestra pracuje v hoteli.","category":"daily"}
+{"id":"w0795","en":"paragraph","sk":"odsek","pron":"päregráf","exEn":"Please read the first paragraph.","exSk":"Prosím, prečítajte si prvý odsek.","category":"core"}
+{"id":"w0796","en":"kill","sk":"zabiť","pron":"kil","exEn":"The cold weather can kill the flowers.","exSk":"Chladné počasie môže zabiť kvety.","category":"core"}
+{"id":"w0797","en":"describe","sk":"opísať, popísať","pron":"diskrajb","exEn":"Can you describe your last job?","exSk":"Môžeš opísať svoju poslednú prácu?","category":"interview"}
+{"id":"w0798","en":"coach","sk":"tréner, autokar","pron":"kouč","exEn":"The football coach is very strict.","exSk":"Futbalový tréner je veľmi prísny.","category":"core"}
+{"id":"w0799","en":"cook","sk":"kuchár, kuchárka","pron":"kuk","exEn":"My uncle is a cook on a ship.","exSk":"Môj strýko je kuchár na lodi.","category":"ship"}
+{"id":"w0800","en":"cook","sk":"variť, piecť","pron":"kuk","exEn":"I cook dinner for the crew.","exSk":"Varím večeru pre posádku.","category":"restaurant"}

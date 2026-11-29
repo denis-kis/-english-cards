@@ -1,0 +1,200 @@
+{"id":"w1201","en":"down","sk":"dole, dolu, nadol","pron":"daun","exEn":"The passengers walk down the stairs to the deck.","exSk":"Cestujúci schádzajú po schodoch na palubu.","category":"core"}
+{"id":"w1202","en":"end","sk":"skončiť, ukončiť","pron":"end","exEn":"The cruise ends on Sunday morning.","exSk":"Plavba sa končí v nedeľu ráno.","category":"core"}
+{"id":"w1203","en":"download","sk":"stiahnuť (súbor)","pron":"daunloud","exEn":"You can download the map on your phone.","exSk":"Mapu si môžeš stiahnuť do telefónu.","category":"core"}
+{"id":"w1204","en":"without","sk":"bez","pron":"widhaut","exEn":"I cannot work without my coffee.","exSk":"Bez kávy nemôžem pracovať.","category":"core"}
+{"id":"w1205","en":"north","sk":"severný","pron":"nórth","exEn":"The north side of the ship is very cold.","exSk":"Severná strana lode je veľmi studená.","category":"travel"}
+{"id":"w1206","en":"north","sk":"na sever, severne","pron":"nórth","exEn":"The river flows north to the sea.","exSk":"Rieka tečie na sever k moru.","category":"travel"}
+{"id":"w1207","en":"law","sk":"zákon, právo","pron":"ló","exEn":"It is against the law to smoke here.","exSk":"Fajčiť tu je v rozpore so zákonom.","category":"core"}
+{"id":"w1208","en":"control","sk":"kontrola, riadenie, ovládanie","pron":"kentroul","exEn":"The captain has control of the ship.","exSk":"Kapitán má loď pod kontrolou.","category":"ship"}
+{"id":"w1209","en":"since","sk":"od (určitého času)","pron":"sins","exEn":"I have worked here since January.","exSk":"Pracujem tu od januára.","category":"grammar","note":"Používa sa s present perfect: I have lived here since 2020."}
+{"id":"w1210","en":"text","sk":"text, textová správa","pron":"tekst","exEn":"Please read the text on the board.","exSk":"Prečítajte si, prosím, text na tabuli.","category":"core"}
+{"id":"w1211","en":"text","sk":"poslať textovú správu, písať SMS","pron":"tekst","exEn":"I will text you when we arrive.","exSk":"Napíšem ti správu, keď dorazíme.","category":"daily"}
+{"id":"w1212","en":"rating","sk":"hodnotenie","pron":"rejting","exEn":"The hotel has a high rating online.","exSk":"Hotel má na internete vysoké hodnotenie.","category":"travel"}
+{"id":"w1213","en":"rate","sk":"sadzba, cena, tempo","pron":"rejt","exEn":"The hotel has a good rate for two nights.","exSk":"Hotel má dobrú cenu za dve noci.","category":"shopping"}
+{"id":"w1214","en":"government","sk":"vláda","pron":"gavnment","exEn":"The government wants to clean the river.","exSk":"Vláda chce vyčistiť rieku.","category":"core"}
+{"id":"w1215","en":"during","sk":"počas","pron":"djúring","exEn":"We eat lunch during the cruise.","exSk":"Obed jeme počas plavby.","category":"core"}
+{"id":"w1216","en":"return","sk":"návrat, spiatočná cesta","pron":"ritörn","exEn":"I bought a return ticket to Vienna.","exSk":"Kúpil som si spiatočný lístok do Viedne.","category":"travel"}
+{"id":"w1217","en":"return","sk":"vrátiť sa, vrátiť","pron":"ritörn","exEn":"The ship returns to Budapest on Friday.","exSk":"Loď sa vráti do Budapešti v piatok.","category":"travel"}
+{"id":"w1218","en":"account","sk":"účet (bankový, na internete)","pron":"ekaunt","exEn":"I have a bank account in Slovakia.","exSk":"Mám bankový účet na Slovensku.","category":"core","note":"Účet v reštaurácii je bill, nie account."}
+{"id":"w1219","en":"level","sk":"úroveň, stupeň","pron":"levl","exEn":"My English is at a good level now.","exSk":"Moja angličtina je teraz na dobrej úrovni.","category":"core"}
+{"id":"w1220","en":"call","sk":"volať, zavolať, telefonovať","pron":"kól","exEn":"Please call me when you arrive.","exSk":"Prosím, zavolaj mi, keď prídeš.","category":"daily"}
+{"id":"w1221","en":"image","sk":"obraz, obrázok, podoba","pron":"imidž","exEn":"This image shows the ship on the river.","exSk":"Tento obrázok ukazuje loď na rieke.","category":"core"}
+{"id":"w1222","en":"title","sk":"názov, nadpis, titul","pron":"tajtl","exEn":"What is the title of this book?","exSk":"Aký je názov tejto knihy?","category":"core"}
+{"id":"w1223","en":"description","sk":"opis, popis","pron":"diskripšn","exEn":"Please give a short description of the room.","exSk":"Prosím, dajte krátky opis izby.","category":"core"}
+{"id":"w1224","en":"another","sk":"ďalší, iný, ešte jeden","pron":"enadhr","exEn":"Can I have another cup of tea?","exSk":"Môžem dostať ešte jednu šálku čaju?","category":"core"}
+{"id":"w1225","en":"shall","sk":"mám (ponuka, návrh)","pron":"šäl","exEn":"Shall I carry your bag?","exSk":"Mám vám odniesť tašku?","category":"grammar","note":"Shall I...? / Shall we...? = ponuka alebo návrh."}
+{"id":"w1226","en":"still","sk":"stále, ešte, pokojne","pron":"stil","exEn":"It is still raining on the deck.","exSk":"Na palube stále prší.","category":"core"}
+{"id":"w1227","en":"quality","sk":"kvalita","pron":"kwoliti","exEn":"The quality of the food is very good.","exSk":"Kvalita jedla je veľmi dobrá.","category":"core"}
+{"id":"w1228","en":"country","sk":"krajina, štát, vidiek","pron":"kantri","exEn":"Slovakia is a small country in Europe.","exSk":"Slovensko je malá krajina v Európe.","category":"travel"}
+{"id":"w1229","en":"private","sk":"súkromný","pron":"prajvit","exEn":"This is a private cabin for the crew.","exSk":"Toto je súkromná kajuta pre posádku.","category":"core"}
+{"id":"w1230","en":"low","sk":"nízky","pron":"lou","exEn":"The bridge is very low here.","exSk":"Most je tu veľmi nízky.","category":"river"}
+{"id":"w1231","en":"low","sk":"nízko","pron":"lou","exEn":"The sun is low in the sky.","exSk":"Slnko je nízko na oblohe.","category":"core"}
+{"id":"w1232","en":"reply","sk":"odpoveď","pron":"riplaj","exEn":"I am waiting for your reply.","exSk":"Čakám na tvoju odpoveď.","category":"core"}
+{"id":"w1233","en":"customer","sk":"zákazník","pron":"kastme","exEn":"The customer wants a table by the window.","exSk":"Zákazník chce stôl pri okne.","category":"shopping"}
+{"id":"w1234","en":"compare","sk":"porovnať, porovnávať","pron":"kempér","exEn":"Let us compare the two prices.","exSk":"Porovnajme tie dve ceny.","category":"shopping"}
+{"id":"w1235","en":"include","sk":"zahŕňať, obsahovať","pron":"inklúd","exEn":"The price includes breakfast and dinner.","exSk":"Cena zahŕňa raňajky a večeru.","category":"travel"}
+{"id":"w1236","en":"value","sk":"hodnota","pron":"välju","exEn":"This watch has a high value.","exSk":"Tieto hodinky majú vysokú hodnotu.","category":"shopping"}
+{"id":"w1237","en":"provide","sk":"poskytnúť, zabezpečiť","pron":"provajd","exEn":"The ship provides towels for all guests.","exSk":"Loď zabezpečuje uteráky pre všetkých hostí.","category":"ship"}
+{"id":"w1238","en":"source","sk":"zdroj, prameň","pron":"sórs","exEn":"This river has its source in the mountains.","exSk":"Táto rieka má prameň v horách.","category":"river"}
+{"id":"w1239","en":"author","sk":"autor, spisovateľ","pron":"óthr","exEn":"The author of this book lives in Prague.","exSk":"Autor tejto knihy býva v Prahe.","category":"core"}
+{"id":"w1240","en":"around","sk":"okolo, naokolo, približne","pron":"eraund","exEn":"We walked around the old town.","exSk":"Prechádzali sme sa po starom meste.","category":"travel"}
+{"id":"w1241","en":"print","sk":"tlačiť, vytlačiť","pron":"print","exEn":"Please print my boarding pass.","exSk":"Prosím, vytlačte mi palubný lístok.","category":"travel"}
+{"id":"w1242","en":"training","sk":"školenie, tréning, výcvik","pron":"trejning","exEn":"All new crew members have safety training.","exSk":"Všetci noví členovia posádky majú školenie o bezpečnosti.","category":"ship"}
+{"id":"w1243","en":"credit","sk":"kredit, úver, uznanie","pron":"kredit","exEn":"I pay with my credit card.","exSk":"Platím kreditnou kartou.","category":"shopping"}
+{"id":"w1244","en":"point","sk":"ukazovať, namieriť","pron":"point","exEn":"He points to the castle on the hill.","exSk":"Ukazuje na hrad na kopci.","category":"core"}
+{"id":"w1245","en":"advanced","sk":"pokročilý","pron":"edvánst","exEn":"She is in the advanced English class.","exSk":"Je v triede pokročilej angličtiny.","category":"core"}
+{"id":"w1246","en":"west","sk":"západný","pron":"west","exEn":"The west bank of the river is quiet.","exSk":"Západný breh rieky je pokojný.","category":"river"}
+{"id":"w1247","en":"west","sk":"na západ, západne","pron":"west","exEn":"The ship sails west after the lock.","exSk":"Loď pláva na západ po plavebnej komore.","category":"river"}
+{"id":"w1248","en":"left","sk":"vľavo, doľava","pron":"left","exEn":"Turn left at the end of the corridor.","exSk":"Na konci chodby odbočte vľavo.","category":"travel"}
+{"id":"w1249","en":"gallery","sk":"galéria","pron":"gäleri","exEn":"We visited an art gallery in Vienna.","exSk":"Navštívili sme umeleckú galériu vo Viedni.","category":"travel"}
+{"id":"w1250","en":"however","sk":"však, avšak, no","pron":"hauewr","exEn":"The room is small. However, it is clean.","exSk":"Izba je malá. Je však čistá.","category":"grammar"}
+{"id":"w1251","en":"market","sk":"trh","pron":"márkit","exEn":"We buy fresh fruit at the market.","exSk":"Čerstvé ovocie kupujeme na trhu.","category":"shopping"}
+{"id":"w1252","en":"model","sk":"model, vzor, modelka","pron":"modl","exEn":"This is a model of our ship.","exSk":"Toto je model našej lode.","category":"core"}
+{"id":"w1253","en":"air","sk":"vzduch","pron":"er","exEn":"The air on the river is fresh.","exSk":"Vzduch na rieke je čerstvý.","category":"core"}
+{"id":"w1254","en":"human","sk":"ľudský","pron":"hjúmen","exEn":"Everyone makes a human mistake sometimes.","exSk":"Každý občas urobí ľudskú chybu.","category":"core"}
+{"id":"w1255","en":"second","sk":"sekunda","pron":"sekend","exEn":"Please wait one second.","exSk":"Počkajte, prosím, chvíľku.","category":"core","note":"Ako číslovka second = druhý."}
+{"id":"w1256","en":"cost","sk":"cena, náklady","pron":"kost","exEn":"The cost of the trip is high.","exSk":"Cena výletu je vysoká.","category":"shopping"}
+{"id":"w1257","en":"cost","sk":"stáť (o cene)","pron":"kost","exEn":"How much does this ticket cost?","exSk":"Koľko stojí tento lístok?","category":"shopping","note":"Nepravidelné sloveso: cost, cost, cost."}
+{"id":"w1258","en":"better","sk":"lepšie","pron":"betr","exEn":"I speak English better now.","exSk":"Teraz hovorím anglicky lepšie.","category":"core"}
+{"id":"w1259","en":"medical","sk":"lekársky, zdravotný","pron":"medikl","exEn":"The ship has a medical room.","exSk":"Loď má zdravotnícku miestnosť.","category":"ship"}
+{"id":"w1260","en":"PC","sk":"osobný počítač, PC","pron":"písí","exEn":"I use a PC in the office.","exSk":"V kancelárii používam počítač.","category":"core"}
+{"id":"w1261","en":"study","sk":"štúdium, štúdia","pron":"stadi","exEn":"Her study of English takes two hours a day.","exSk":"Jej štúdium angličtiny trvá dve hodiny denne.","category":"core"}
+{"id":"w1262","en":"staff","sk":"personál, zamestnanci","pron":"stáf","exEn":"The hotel staff are very friendly.","exSk":"Personál hotela je veľmi priateľský.","category":"ship","note":"Staff je nepočítateľné; nepoužíva sa množné číslo staffs."}
+{"id":"w1263","en":"complete","sk":"úplný, celý, dokončený","pron":"kemplít","exEn":"The list is complete now.","exSk":"Zoznam je teraz úplný.","category":"core"}
+{"id":"w1264","en":"against","sk":"proti","pron":"egenst","exEn":"The boat is going against the wind.","exSk":"Loď ide proti vetru.","category":"core"}
+{"id":"w1265","en":"mobile","sk":"mobilný, pohyblivý","pron":"moubajl","exEn":"I have a mobile phone with me.","exSk":"Mám so sebou mobilný telefón.","category":"daily"}
+{"id":"w1266","en":"less","sk":"menej","pron":"les","exEn":"I sleep less on the ship.","exSk":"Na lodi spím menej.","category":"core"}
+{"id":"w1267","en":"less","sk":"menej (s nepočítateľným)","pron":"les","exEn":"We have less time today.","exSk":"Dnes máme menej času.","category":"grammar","note":"Less + nepočítateľné (less time); fewer + počítateľné (fewer people)."}
+{"id":"w1268","en":"recent","sk":"nedávny, posledný","pron":"rísnt","exEn":"This is a recent photo of the ship.","exSk":"Toto je nedávna fotka lode.","category":"core"}
+{"id":"w1269","en":"park","sk":"parkovať","pron":"párk","exEn":"You can park your car near the port.","exSk":"Auto môžete zaparkovať blízko prístavu.","category":"travel"}
+{"id":"w1270","en":"act","sk":"čin, skutok, dejstvo","pron":"äkt","exEn":"Saving the child was a brave act.","exSk":"Záchrana dieťaťa bola odvážny čin.","category":"core"}
+{"id":"w1271","en":"red","sk":"červená (farba)","pron":"red","exEn":"Red is my favourite colour.","exSk":"Červená je moja obľúbená farba.","category":"core"}
+{"id":"w1272","en":"performance","sk":"predstavenie, výkon","pron":"peformns","exEn":"The evening performance starts at eight.","exSk":"Večerné predstavenie začína o ôsmej.","category":"travel"}
+{"id":"w1273","en":"experience","sk":"skúsenosť, zážitok","pron":"ikspírijens","exEn":"I have two years of work experience.","exSk":"Mám dva roky pracovných skúseností.","category":"interview"}
+{"id":"w1274","en":"create","sk":"vytvoriť, vytvárať","pron":"kriejt","exEn":"I want to create a new email account.","exSk":"Chcem si vytvoriť nový e-mailový účet.","category":"core"}
+{"id":"w1275","en":"few","sk":"málo, niekoľko","pron":"fjú","exEn":"Only a few guests are on the deck.","exSk":"Na palube je len niekoľko hostí.","category":"core","note":"a few = niekoľko; few = málo (skoro žiadni)."}
+{"id":"w1276","en":"east","sk":"východný","pron":"íst","exEn":"The east door leads to the garden.","exSk":"Východné dvere vedú do záhrady.","category":"travel"}
+{"id":"w1277","en":"east","sk":"na východ, východne","pron":"íst","exEn":"We sail east along the river.","exSk":"Plavíme sa na východ pozdĺž rieky.","category":"river"}
+{"id":"w1278","en":"single","sk":"jediný, jednolôžkový, slobodný","pron":"singl","exEn":"I would like a single room, please.","exSk":"Chcel by som jednolôžkovú izbu, prosím.","category":"travel"}
+{"id":"w1279","en":"additional","sk":"ďalší, dodatočný","pron":"edišnl","exEn":"There is an additional fee for the tour.","exSk":"Za túto prehliadku sa platí dodatočný poplatok.","category":"shopping"}
+{"id":"w1280","en":"latest","sk":"najnovší, posledný","pron":"lejtist","exEn":"This is the latest news from the port.","exSk":"Toto sú najnovšie správy z prístavu.","category":"core"}
+{"id":"w1281","en":"road","sk":"cesta, ulica","pron":"roud","exEn":"The road along the river is very beautiful.","exSk":"Cesta pozdĺž rieky je veľmi krásna.","category":"travel"}
+{"id":"w1282","en":"issue","sk":"problém, otázka, téma","pron":"išú","exEn":"We have an issue with the engine.","exSk":"Máme problém s motorom.","category":"ship"}
+{"id":"w1283","en":"range","sk":"rozsah, výber, škála","pron":"rejndž","exEn":"The shop has a wide range of gifts.","exSk":"Obchod má široký výber darčekov.","category":"shopping"}
+{"id":"w1284","en":"court","sk":"súd, kurt, nádvorie","pron":"kórt","exEn":"The man must go to court on Monday.","exSk":"Ten muž musí v pondelok ísť na súd.","category":"core"}
+{"id":"w1285","en":"audio","sk":"zvukový, audio","pron":"ódiou","exEn":"The museum has an audio guide in Slovak.","exSk":"Múzeum má zvukového sprievodcu po slovensky.","category":"travel"}
+{"id":"w1286","en":"offer","sk":"ponuka","pron":"ofr","exEn":"This is a special offer for guests.","exSk":"Toto je špeciálna ponuka pre hostí.","category":"shopping"}
+{"id":"w1287","en":"offer","sk":"ponúknuť, ponúkať","pron":"ofr","exEn":"The waiter offers us a glass of wine.","exSk":"Čašník nám ponúka pohár vína.","category":"restaurant"}
+{"id":"w1288","en":"given","sk":"daný, určený","pron":"givn","exEn":"Please arrive at the given time.","exSk":"Prosím, príďte v určenom čase.","category":"core","note":"Given je aj tvar slovesa give (give, gave, given)."}
+{"id":"w1289","en":"release","sk":"uvoľnenie, vydanie, prepustenie","pron":"rilís","exEn":"The release of the new film is in May.","exSk":"Vydanie nového filmu je v máji.","category":"core"}
+{"id":"w1290","en":"request","sk":"žiadosť, prosba","pron":"rikwest","exEn":"I made a request for a day off.","exSk":"Podal som žiadosť o voľno.","category":"core"}
+{"id":"w1291","en":"possible","sk":"možný","pron":"posibl","exEn":"Is it possible to change my cabin?","exSk":"Je možné zmeniť mi kajutu?","category":"core"}
+{"id":"w1292","en":"might","sk":"možno, mohol by (nejistota)","pron":"majt","exEn":"It might rain this afternoon.","exSk":"Dnes popoludní možno bude pršať.","category":"grammar","note":"Modálne sloveso; za ním ide infinitív bez to."}
+{"id":"w1293","en":"professional","sk":"profesionálny, odborný","pron":"prefešnl","exEn":"The crew gives professional service.","exSk":"Posádka poskytuje profesionálne služby.","category":"interview"}
+{"id":"w1294","en":"major","sk":"hlavný, významný, veľký","pron":"mejdžr","exEn":"This is a major problem for the ship.","exSk":"Toto je veľký problém pre loď.","category":"core"}
+{"id":"w1295","en":"space","sk":"priestor, miesto, vesmír","pron":"spejs","exEn":"There is not much space in my cabin.","exSk":"V mojej kajute nie je veľa miesta.","category":"ship"}
+{"id":"w1296","en":"committee","sk":"výbor, komisia","pron":"kemiti","exEn":"The committee meets every Monday.","exSk":"Výbor sa schádza každý pondelok.","category":"core"}
+{"id":"w1297","en":"hand","sk":"podať, odovzdať","pron":"händ","exEn":"Please hand me the passport.","exSk":"Prosím, podajte mi pas.","category":"core"}
+{"id":"w1298","en":"interest","sk":"záujem","pron":"intrest","exEn":"She has a big interest in history.","exSk":"Má veľký záujem o históriu.","category":"core"}
+{"id":"w1299","en":"enter","sk":"vstúpiť, zadať","pron":"entr","exEn":"Please enter your room number here.","exSk":"Tu, prosím, zadajte číslo svojej izby.","category":"core"}
+{"id":"w1300","en":"share","sk":"podiel, časť","pron":"šer","exEn":"Everyone gets a share of the tips.","exSk":"Každý dostane podiel z prepitného.","category":"core"}
+{"id":"w1301","en":"similar","sk":"podobný","pron":"similr","exEn":"The two cabins are very similar.","exSk":"Tie dve kajuty sú veľmi podobné.","category":"core"}
+{"id":"w1302","en":"million","sk":"milión","pron":"milien","exEn":"Over a million people visit this city.","exSk":"Toto mesto navštívi viac než milión ľudí.","category":"core"}
+{"id":"w1303","en":"net","sk":"čistý (po odpočítaní)","pron":"net","exEn":"My net pay is lower than the total.","exSk":"Moja čistá mzda je nižšia ako celková.","category":"shopping","note":"Net = čistý (po zrážkach); gross = hrubý."}
+{"id":"w1304","en":"popular","sk":"obľúbený, populárny","pron":"popjulr","exEn":"This restaurant is very popular with tourists.","exSk":"Táto reštaurácia je medzi turistami veľmi obľúbená.","category":"core"}
+{"id":"w1305","en":"film","sk":"film","pron":"film","exEn":"We watch a film in the lounge tonight.","exSk":"Dnes večer pozeráme film v salóne.","category":"core"}
+{"id":"w1306","en":"try","sk":"skúsiť, snažiť sa","pron":"traj","exEn":"Please try the local soup.","exSk":"Skúste, prosím, miestnu polievku.","category":"core"}
+{"id":"w1307","en":"notice","sk":"oznam, upozornenie","pron":"noutis","exEn":"There is a notice on the door.","exSk":"Na dverách je oznam.","category":"core"}
+{"id":"w1308","en":"original","sk":"pôvodný, originálny","pron":"eridžinl","exEn":"This is the original ticket, not a copy.","exSk":"Toto je pôvodný lístok, nie kópia.","category":"core"}
+{"id":"w1309","en":"head","sk":"smerovať, mieriť","pron":"hed","exEn":"The ship heads north tomorrow.","exSk":"Loď zajtra smeruje na sever.","category":"travel"}
+{"id":"w1310","en":"track","sk":"stopa, trať, skladba","pron":"träk","exEn":"The train leaves from track five.","exSk":"Vlak odchádza z nástupišťa päť.","category":"travel","note":"Track = aj nástupište, trať, pieseň na albume."}
+{"id":"w1311","en":"discussion","sk":"diskusia, rozhovor","pron":"diskašn","exEn":"We had a long discussion about the plan.","exSk":"Mali sme dlhú diskusiu o pláne.","category":"core"}
+{"id":"w1312","en":"entertainment","sk":"zábava","pron":"entertejnment","exEn":"The ship has live entertainment every evening.","exSk":"Na lodi je každý večer živá zábava.","category":"ship"}
+{"id":"w1313","en":"least","sk":"najmenej, aspoň","pron":"líst","exEn":"I need at least two hours to finish.","exSk":"Potrebujem aspoň dve hodiny, aby som skončil.","category":"core","note":"at least = aspoň; the least = najmenej."}
+{"id":"w1314","en":"society","sk":"spoločnosť","pron":"sesajeti","exEn":"Society changes very fast today.","exSk":"Spoločnosť sa dnes mení veľmi rýchlo.","category":"core"}
+{"id":"w1315","en":"sure","sk":"isteže, samozrejme","pron":"šór","exEn":"Can you help me? Sure!","exSk":"Môžeš mi pomôcť? Isteže!","category":"daily","note":"Neformálne; sure ako prídavné meno = istý."}
+{"id":"w1316","en":"trade","sk":"obchod, obchodovanie","pron":"trejd","exEn":"The river is important for trade.","exSk":"Rieka je dôležitá pre obchod.","category":"core"}
+{"id":"w1317","en":"further","sk":"ďalší, vzdialenejší","pron":"fördhr","exEn":"Do you need further information?","exSk":"Potrebujete ďalšie informácie?","category":"core"}
+{"id":"w1318","en":"association","sk":"združenie, asociácia","pron":"esousieišn","exEn":"He works for a tourist association.","exSk":"Pracuje pre turistické združenie.","category":"core"}
+{"id":"w1319","en":"green","sk":"zelená (farba)","pron":"grín","exEn":"Green is the colour of the river.","exSk":"Zelená je farba rieky.","category":"core"}
+{"id":"w1320","en":"common","sk":"bežný, častý, spoločný","pron":"komen","exEn":"This is a common name in England.","exSk":"Toto je bežné meno v Anglicku.","category":"core"}
+{"id":"w1321","en":"drive","sk":"šoférovať, riadiť (auto)","pron":"drajv","exEn":"I drive to the port every morning.","exSk":"Každé ráno šoférujem do prístavu.","category":"travel","note":"Nepravidelné: drive, drove, driven."}
+{"id":"w1322","en":"specific","sk":"konkrétny, určitý","pron":"spesifik","exEn":"Do you have a specific question?","exSk":"Máte konkrétnu otázku?","category":"core"}
+{"id":"w1323","en":"several","sk":"niekoľko, viacero","pron":"sevrel","exEn":"We stayed in several cities on the trip.","exSk":"Počas cesty sme boli v niekoľkých mestách.","category":"core"}
+{"id":"w1324","en":"several","sk":"niekoľkí, viacerí","pron":"sevrel","exEn":"Several of the guests are late.","exSk":"Niekoľko hostí mešká.","category":"core"}
+{"id":"w1325","en":"gold","sk":"zlato","pron":"gould","exEn":"She wears a gold ring.","exSk":"Nosí zlatý prsteň.","category":"core"}
+{"id":"w1326","en":"display","sk":"displej, vystavenie","pron":"displej","exEn":"The display shows the time of departure.","exSk":"Displej ukazuje čas odchodu.","category":"core"}
+{"id":"w1327","en":"director","sk":"riaditeľ, režisér","pron":"dajrektr","exEn":"The director of the hotel is very kind.","exSk":"Riaditeľ hotela je veľmi milý.","category":"interview"}
+{"id":"w1328","en":"daily","sk":"denný, každodenný","pron":"dejli","exEn":"The daily program is on the notice board.","exSk":"Denný program je na nástenke.","category":"daily"}
+{"id":"w1329","en":"daily","sk":"denne, každý deň","pron":"dejli","exEn":"The ship leaves daily at nine.","exSk":"Loď odchádza denne o deviatej.","category":"daily"}
+{"id":"w1330","en":"natural","sk":"prírodný, prirodzený","pron":"näčrl","exEn":"The park has a beautiful natural lake.","exSk":"V parku je krásne prírodné jazero.","category":"core"}
+{"id":"w1331","en":"upon","sk":"na, po (formálne)","pron":"epon","exEn":"Please show your ticket upon arrival.","exSk":"Po príchode ukážte svoj lístok.","category":"grammar","note":"Formálnejšie než on; upon arrival = po príchode."}
+{"id":"w1332","en":"official","sk":"oficiálny, úradný","pron":"efišl","exEn":"This is the official website of the ship.","exSk":"Toto je oficiálna webová stránka lode.","category":"core"}
+{"id":"w1333","en":"land","sk":"pristáť, vystúpiť na breh","pron":"länd","exEn":"The plane lands at ten o'clock.","exSk":"Lietadlo pristane o desiatej.","category":"travel"}
+{"id":"w1334","en":"average","sk":"priemerný","pron":"äveridž","exEn":"The average temperature is twenty degrees.","exSk":"Priemerná teplota je dvadsať stupňov.","category":"core"}
+{"id":"w1335","en":"average","sk":"priemer","pron":"äveridž","exEn":"On average, I sleep seven hours.","exSk":"V priemere spím sedem hodín.","category":"core"}
+{"id":"w1336","en":"done","sk":"hotový, urobený (od slovesa do)","pron":"dan","exEn":"My work is done for today.","exSk":"Moja práca je na dnes hotová.","category":"grammar","note":"Done = 3. tvar slovesa do (do, did, done)."}
+{"id":"w1337","en":"pro","sk":"profesionál, odborník","pron":"prou","exEn":"He plays golf like a pro.","exSk":"Hrá golf ako profesionál.","category":"core","note":"Hovorové; pros and cons = výhody a nevýhody."}
+{"id":"w1338","en":"record","sk":"nahrať, zaznamenať","pron":"rikórd","exEn":"I record the guide on my phone.","exSk":"Sprievodcu nahrávam na telefón.","category":"core","note":"Sloveso: rikórd; podstatné meno: rekord (iný prízvuk)."}
+{"id":"w1339","en":"direct","sk":"priamy","pron":"dajrekt","exEn":"There is a direct train to Vienna.","exSk":"Do Viedne ide priamy vlak.","category":"travel"}
+{"id":"w1340","en":"calendar","sk":"kalendár","pron":"kälindr","exEn":"I write the date in my calendar.","exSk":"Dátum si píšem do kalendára.","category":"daily"}
+{"id":"w1341","en":"style","sk":"štýl, spôsob","pron":"stajl","exEn":"I like the style of this hotel.","exSk":"Páči sa mi štýl tohto hotela.","category":"core"}
+{"id":"w1342","en":"front","sk":"predná strana, predok","pron":"frant","exEn":"The captain stands at the front of the ship.","exSk":"Kapitán stojí na prednej časti lode.","category":"ship","note":"in front of = pred (niečím)."}
+{"id":"w1343","en":"statement","sk":"vyhlásenie, výpis (z účtu)","pron":"stejtment","exEn":"I need my bank statement for the visa.","exSk":"Pre víza potrebujem výpis z účtu.","category":"core"}
+{"id":"w1344","en":"ever","sk":"niekedy, kedykoľvek","pron":"evr","exEn":"Have you ever been on a river cruise?","exSk":"Bol si niekedy na riečnej plavbe?","category":"grammar","note":"Používa sa v otázkach a s present perfect."}
+{"id":"w1345","en":"early","sk":"skorý, včasný","pron":"örli","exEn":"I take the early train to the port.","exSk":"Do prístavu idem skorým vlakom.","category":"daily"}
+{"id":"w1346","en":"sound","sk":"zvuk","pron":"saund","exEn":"I hear a strange sound in the engine room.","exSk":"V strojovni počujem zvláštny zvuk.","category":"core"}
+{"id":"w1347","en":"sound","sk":"znieť, zdať sa","pron":"saund","exEn":"That sounds like a good idea.","exSk":"To znie ako dobrý nápad.","category":"core","note":"Sound + prídavné meno: It sounds good."}
+{"id":"w1348","en":"either","sk":"buď, ani (v zápore)","pron":"ajdhr","exEn":"You can have either tea or coffee.","exSk":"Môžete mať buď čaj, alebo kávu.","category":"grammar","note":"either...or = buď...alebo; v zápore: I don't like it either."}
+{"id":"w1349","en":"material","sk":"materiál, látka","pron":"metírial","exEn":"This bag is made of strong material.","exSk":"Táto taška je vyrobená z pevného materiálu.","category":"core"}
+{"id":"w1350","en":"bill","sk":"účet (v reštaurácii), faktúra","pron":"bil","exEn":"Can we have the bill, please?","exSk":"Môžeme dostať účet, prosím?","category":"restaurant"}
+{"id":"w1351","en":"final","sk":"posledný, konečný","pron":"fajnl","exEn":"This is the final day of our trip.","exSk":"Toto je posledný deň nášho výletu.","category":"core"}
+{"id":"w1352","en":"final","sk":"finále","pron":"fajnl","exEn":"We watched the final on TV.","exSk":"Pozerali sme finále v televízii.","category":"core"}
+{"id":"w1353","en":"adult","sk":"dospelý","pron":"ädalt","exEn":"This film is only for adult viewers.","exSk":"Tento film je len pre dospelých divákov.","category":"core"}
+{"id":"w1354","en":"adult","sk":"dospelý (človek)","pron":"edalt","exEn":"The ticket costs ten euros for an adult.","exSk":"Lístok pre dospelého stojí desať eur.","category":"travel"}
+{"id":"w1355","en":"cheap","sk":"lacný, lacno","pron":"číp","exEn":"This hotel is cheap and clean.","exSk":"Tento hotel je lacný a čistý.","category":"shopping"}
+{"id":"w1356","en":"mark","sk":"značka, škvrna, známka","pron":"márk","exEn":"There is a dirty mark on the table.","exSk":"Na stole je špinavá škvrna.","category":"core"}
+{"id":"w1357","en":"mark","sk":"označiť, poznačiť","pron":"márk","exEn":"Please mark the answer with a pen.","exSk":"Označte, prosím, odpoveď perom.","category":"core"}
+{"id":"w1358","en":"third","sk":"tretí","pron":"thörd","exEn":"My cabin is on the third deck.","exSk":"Moja kajuta je na tretej palube.","category":"ship"}
+{"id":"w1359","en":"rock","sk":"skala, kameň","pron":"rok","exEn":"The ship must avoid the rock in the river.","exSk":"Loď sa musí vyhnúť skale v rieke.","category":"river","note":"Rock je aj hudobný štýl (rock music)."}
+{"id":"w1360","en":"plus","sk":"plus, a ešte","pron":"plas","exEn":"The room costs fifty euros plus tax.","exSk":"Izba stojí päťdesiat eur plus daň.","category":"core"}
+{"id":"w1361","en":"cover","sk":"zakryť, pokryť","pron":"kavr","exEn":"Please cover the food with a lid.","exSk":"Prikryte, prosím, jedlo pokrievkou.","category":"core"}
+{"id":"w1362","en":"function","sk":"fungovať, pracovať","pron":"fankšn","exEn":"The old engine does not function well.","exSk":"Starý motor nefunguje dobre.","category":"core"}
+{"id":"w1363","en":"fact","sk":"fakt, skutočnosť","pron":"fäkt","exEn":"It is a fact that the river is long.","exSk":"Je faktom, že rieka je dlhá.","category":"core"}
+{"id":"w1364","en":"unit","sk":"jednotka, oddiel","pron":"júnit","exEn":"Each unit of the book has ten words.","exSk":"Každá lekcia knihy má desať slov.","category":"core"}
+{"id":"w1365","en":"far","sk":"ďaleko","pron":"fár","exEn":"The port is not far from here.","exSk":"Prístav nie je odtiaľto ďaleko.","category":"travel"}
+{"id":"w1366","en":"feel","sk":"pocit, nahmatanie","pron":"fíl","exEn":"I like the feel of this soft towel.","exSk":"Páči sa mi pocit z tohto mäkkého uteráka.","category":"core","note":"Ako sloveso feel = cítiť sa (feel, felt, felt)."}
+{"id":"w1367","en":"though","sk":"hoci, aj keď","pron":"dhou","exEn":"I like the job, though it is hard.","exSk":"Tú prácu mám rád, hoci je ťažká.","category":"grammar"}
+{"id":"w1368","en":"bank","sk":"mať účet v banke, uložiť v banke","pron":"bänk","exEn":"I bank with a Slovak bank.","exSk":"Mám účet v slovenskej banke.","category":"shopping","note":"Sloveso je zriedkavé; bežnejšie je podstatné meno bank = banka, breh."}
+{"id":"w1369","en":"production","sk":"výroba, produkcia","pron":"prodakšn","exEn":"The production of wine takes many months.","exSk":"Výroba vína trvá mnoho mesiacov.","category":"core"}
+{"id":"w1370","en":"weight","sk":"váha, hmotnosť","pron":"wejt","exEn":"The weight of my bag is ten kilos.","exSk":"Hmotnosť mojej tašky je desať kíl.","category":"travel"}
+{"id":"w1371","en":"advertising","sk":"reklama, inzercia","pron":"ädvertajzing","exEn":"Advertising on TV is very expensive.","exSk":"Reklama v televízii je veľmi drahá.","category":"core"}
+{"id":"w1372","en":"knowledge","sk":"vedomosti, znalosť","pron":"nolidž","exEn":"She has good knowledge of German.","exSk":"Má dobrú znalosť nemčiny.","category":"interview","note":"Písmeno k na začiatku sa nevyslovuje."}
+{"id":"w1373","en":"error","sk":"chyba, omyl","pron":"erer","exEn":"The screen shows an error message.","exSk":"Obrazovka ukazuje chybové hlásenie.","category":"core"}
+{"id":"w1374","en":"clear","sk":"jasný, zrozumiteľný, čistý","pron":"klír","exEn":"Your English is very clear.","exSk":"Tvoja angličtina je veľmi zrozumiteľná.","category":"core"}
+{"id":"w1375","en":"golf","sk":"golf","pron":"golf","exEn":"Some guests play golf on the shore.","exSk":"Niektorí hostia hrajú golf na brehu.","category":"core"}
+{"id":"w1376","en":"receive","sk":"dostať, prijať","pron":"risív","exEn":"I received your email this morning.","exSk":"Tvoj e-mail som dostal dnes ráno.","category":"core","note":"Pravidlo: i pred e okrem c (receive)."}
+{"id":"w1377","en":"chapter","sk":"kapitola","pron":"čäptr","exEn":"I read one chapter every night.","exSk":"Každý večer prečítam jednu kapitolu.","category":"core"}
+{"id":"w1378","en":"wide","sk":"široký","pron":"wajd","exEn":"The river is very wide here.","exSk":"Rieka je tu veľmi široká.","category":"river"}
+{"id":"w1379","en":"wide","sk":"široko, dokorán","pron":"wajd","exEn":"Please open the door wide.","exSk":"Otvorte, prosím, dvere dokorán.","category":"core"}
+{"id":"w1380","en":"beauty","sk":"krása","pron":"bjúti","exEn":"I love the beauty of the old town.","exSk":"Milujem krásu starého mesta.","category":"core"}
+{"id":"w1381","en":"manager","sk":"manažér, vedúci, riaditeľ","pron":"mänidžr","exEn":"I need to speak to the hotel manager.","exSk":"Potrebujem hovoriť s riaditeľom hotela.","category":"interview"}
+{"id":"w1382","en":"position","sk":"pozícia, poloha, miesto","pron":"pezišn","exEn":"I want to apply for this position.","exSk":"Chcem sa uchádzať o túto pozíciu.","category":"interview"}
+{"id":"w1383","en":"half","sk":"polovica, polovičný","pron":"háf","exEn":"We wait for half an hour.","exSk":"Čakáme pol hodiny.","category":"core","note":"Písmeno l sa nevyslovuje."}
+{"id":"w1384","en":"step","sk":"krok, schod","pron":"step","exEn":"Be careful on the last step.","exSk":"Dávaj pozor na posledný schod.","category":"core"}
+{"id":"w1385","en":"simple","sk":"jednoduchý","pron":"simpl","exEn":"The menu is short and simple.","exSk":"Jedálny lístok je krátky a jednoduchý.","category":"core"}
+{"id":"w1386","en":"quick","sk":"rýchly","pron":"kwik","exEn":"I need a quick lunch before work.","exSk":"Pred prácou potrebujem rýchly obed.","category":"core"}
+{"id":"w1387","en":"license","sk":"udeliť licenciu, povoliť","pron":"lajsns","exEn":"The city licenses all river boats.","exSk":"Mesto udeľuje licenciu všetkým riečnym lodiam.","category":"core","note":"Sloveso je zriedkavé; bežné je podstatné meno license/licence = povolenie."}
+{"id":"w1388","en":"lake","sk":"jazero","pron":"lejk","exEn":"We swim in the lake in summer.","exSk":"V lete plávame v jazere.","category":"river"}
+{"id":"w1389","en":"whole","sk":"celý","pron":"houl","exEn":"We stayed there the whole week.","exSk":"Zostali sme tam celý týždeň.","category":"core"}
+{"id":"w1390","en":"basic","sk":"základný","pron":"bejsik","exEn":"I have a basic knowledge of German.","exSk":"Mám základnú znalosť nemčiny.","category":"core"}
+{"id":"w1391","en":"method","sk":"metóda, spôsob","pron":"methed","exEn":"This is a good method to learn words.","exSk":"Toto je dobrá metóda na učenie slov.","category":"core"}
+{"id":"w1392","en":"response","sk":"odpoveď, reakcia","pron":"rispons","exEn":"I am waiting for a response from the hotel.","exSk":"Čakám na odpoveď od hotela.","category":"core"}
+{"id":"w1393","en":"figure","sk":"číslo, číslica, postava","pron":"figr","exEn":"Please check the figures in the table.","exSk":"Skontrolujte, prosím, čísla v tabuľke.","category":"core"}
+{"id":"w1394","en":"figure","sk":"prísť na to, vypočítať","pron":"figr","exEn":"I cannot figure out this machine.","exSk":"Neviem prísť na to, ako funguje tento stroj.","category":"core","note":"Zvyčajne figure out = prísť na niečo, vyriešiť."}
+{"id":"w1395","en":"chat","sk":"klebetiť, rozprávať sa, četovať","pron":"čät","exEn":"I like to chat with the guests.","exSk":"Rád sa rozprávam s hosťami.","category":"daily"}
+{"id":"w1396","en":"enough","sk":"dosť, dostatočne","pron":"inaf","exEn":"The cabin is big enough for two.","exSk":"Kajuta je dosť veľká pre dvoch.","category":"core","note":"Enough stojí za prídavným menom: big enough."}
+{"id":"w1397","en":"enough","sk":"dosť, dostatok","pron":"inaf","exEn":"We have enough food for everyone.","exSk":"Máme dosť jedla pre všetkých.","category":"core","note":"Pred podstatným menom: enough food."}
+{"id":"w1398","en":"along","sk":"pozdĺž, popri","pron":"elong","exEn":"We walk along the river every evening.","exSk":"Každý večer sa prechádzame popri rieke.","category":"river"}
+{"id":"w1399","en":"among","sk":"medzi (viacerými)","pron":"emang","exEn":"She is the best among the new staff.","exSk":"Je najlepšia spomedzi nového personálu.","category":"core","note":"Among = medzi viacerými; between = medzi dvoma."}
+{"id":"w1400","en":"death","sk":"smrť","pron":"deth","exEn":"The death of the old captain made everyone sad.","exSk":"Smrť starého kapitána všetkých zarmútila.","category":"core"}

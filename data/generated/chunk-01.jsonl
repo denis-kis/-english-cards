@@ -1,0 +1,200 @@
+{"id":"w0001","en":"the","sk":"ten, tá, to (určitý člen)","pron":"dö","exEn":"The ship leaves at nine o'clock.","exSk":"Loď odchádza o deviatej.","category":"grammar"}
+{"id":"w0002","en":"of","sk":"z, od (patrenie, súčasť)","pron":"ov","exEn":"This is a picture of my family.","exSk":"Toto je fotka mojej rodiny.","category":"grammar"}
+{"id":"w0003","en":"and","sk":"a, i","pron":"änd","exEn":"I like tea and coffee.","exSk":"Mám rád čaj a kávu.","category":"grammar"}
+{"id":"w0004","en":"to","sk":"(neurčitok: to go = ísť)","pron":"tú","exEn":"I want to learn English.","exSk":"Chcem sa učiť po anglicky.","category":"grammar"}
+{"id":"w0005","en":"to","sk":"do, k, na","pron":"tú","exEn":"We go to the port every morning.","exSk":"Každé ráno chodíme do prístavu.","category":"grammar"}
+{"id":"w0006","en":"a","sk":"jeden, nejaký (neurčitý člen)","pron":"e","exEn":"She has a small cabin on the ship.","exSk":"Má malú kajutu na lodi.","category":"grammar","note":"Pred samohláskou sa používa an."}
+{"id":"w0007","en":"in","sk":"v, vo","pron":"in","exEn":"The guests are in the restaurant.","exSk":"Hostia sú v reštaurácii.","category":"grammar"}
+{"id":"w0008","en":"for","sk":"pre, na, za","pron":"fór","exEn":"This table is for four people.","exSk":"Tento stôl je pre štyroch ľudí.","category":"grammar"}
+{"id":"w0009","en":"is","sk":"je","pron":"iz","exEn":"The river is very long.","exSk":"Rieka je veľmi dlhá.","category":"grammar"}
+{"id":"w0010","en":"on","sk":"na, o","pron":"on","exEn":"The keys are on the table.","exSk":"Kľúče sú na stole.","category":"grammar"}
+{"id":"w0011","en":"that","sk":"že, ktorý","pron":"dät","exEn":"I think that the hotel is nice.","exSk":"Myslím, že hotel je pekný.","category":"grammar"}
+{"id":"w0012","en":"that","sk":"ten, tá, to (tam)","pron":"dät","exEn":"That bridge is very old.","exSk":"Ten most je veľmi starý.","category":"grammar"}
+{"id":"w0013","en":"by","sk":"pri, vedľa, od, pomocou","pron":"baj","exEn":"We travel by boat.","exSk":"Cestujeme loďou.","category":"grammar"}
+{"id":"w0014","en":"this","sk":"tento, táto, toto","pron":"dis","exEn":"This cabin is clean and warm.","exSk":"Táto kajuta je čistá a teplá.","category":"grammar"}
+{"id":"w0015","en":"this","sk":"toto","pron":"dis","exEn":"This is my friend Peter.","exSk":"Toto je môj kamarát Peter.","category":"grammar"}
+{"id":"w0016","en":"with","sk":"s, so","pron":"wid","exEn":"I work with a good team.","exSk":"Pracujem s dobrým tímom.","category":"grammar"}
+{"id":"w0017","en":"I","sk":"ja","pron":"aj","exEn":"I work on a river ship.","exSk":"Pracujem na riečnej lodi.","category":"grammar","note":"Vždy sa píše veľkým písmenom."}
+{"id":"w0018","en":"you","sk":"ty, vy","pron":"jú","exEn":"Can you help me, please?","exSk":"Môžete mi, prosím, pomôcť?","category":"grammar"}
+{"id":"w0019","en":"it","sk":"to, ono","pron":"it","exEn":"It is a beautiful day.","exSk":"Je krásny deň.","category":"grammar"}
+{"id":"w0020","en":"not","sk":"nie, ne-","pron":"not","exEn":"I am not tired today.","exSk":"Dnes nie som unavený.","category":"grammar"}
+{"id":"w0021","en":"or","sk":"alebo","pron":"ór","exEn":"Do you want tea or coffee?","exSk":"Chceš čaj alebo kávu?","category":"grammar"}
+{"id":"w0022","en":"be","sk":"byť","pron":"bí","exEn":"I want to be a good waiter.","exSk":"Chcem byť dobrý čašník.","category":"grammar"}
+{"id":"w0023","en":"are","sk":"sú, ste, sme","pron":"ár","exEn":"We are in the dining room.","exSk":"Sme v jedálni.","category":"grammar"}
+{"id":"w0024","en":"from","sk":"z, od","pron":"from","exEn":"I am from Slovakia.","exSk":"Som zo Slovenska.","category":"grammar"}
+{"id":"w0025","en":"at","sk":"v, pri, na","pron":"ät","exEn":"We meet at the reception.","exSk":"Stretneme sa na recepcii.","category":"grammar"}
+{"id":"w0026","en":"as","sk":"ako, keď","pron":"äz","exEn":"He works as a cook on the ship.","exSk":"Pracuje ako kuchár na lodi.","category":"grammar"}
+{"id":"w0027","en":"your","sk":"tvoj, váš","pron":"jór","exEn":"Is this your bag?","exSk":"Je to tvoja taška?","category":"grammar"}
+{"id":"w0028","en":"all","sk":"všetok, všetky, celý","pron":"ól","exEn":"All the guests are on board.","exSk":"Všetci hostia sú na palube.","category":"grammar"}
+{"id":"w0029","en":"all","sk":"všetko, všetci","pron":"ól","exEn":"All of them speak English.","exSk":"Všetci z nich hovoria po anglicky.","category":"grammar"}
+{"id":"w0030","en":"have","sk":"mať","pron":"häv","exEn":"I have two brothers.","exSk":"Mám dvoch bratov.","category":"grammar"}
+{"id":"w0031","en":"new","sk":"nový","pron":"njú","exEn":"I have a new job on the ship.","exSk":"Mám novú prácu na lodi.","category":"core"}
+{"id":"w0032","en":"more","sk":"viac, ešte","pron":"mór","exEn":"Can I have more water, please?","exSk":"Môžem dostať ešte vodu, prosím?","category":"grammar"}
+{"id":"w0033","en":"more","sk":"viac","pron":"mór","exEn":"I need more to finish this work.","exSk":"Potrebujem viac, aby som dokončil túto prácu.","category":"grammar"}
+{"id":"w0034","en":"an","sk":"jeden, nejaký (člen pred samohláskou)","pron":"en","exEn":"She eats an apple every day.","exSk":"Každý deň zje jablko.","category":"grammar","note":"Používa sa pred samohláskovým zvukom: an apple, an hour."}
+{"id":"w0035","en":"was","sk":"bol, bola, bolo","pron":"woz","exEn":"The weather was very nice yesterday.","exSk":"Včera bolo veľmi pekné počasie.","category":"grammar"}
+{"id":"w0036","en":"we","sk":"my","pron":"wí","exEn":"We work on a river ship.","exSk":"Pracujeme na riečnej lodi.","category":"grammar"}
+{"id":"w0037","en":"will","sk":"budúci čas (budem, budeš...)","pron":"wil","exEn":"I will call you tomorrow.","exSk":"Zajtra ti zavolám.","category":"grammar"}
+{"id":"w0038","en":"home","sk":"domov, doma","pron":"houm","exEn":"I go home in December.","exSk":"V decembri idem domov.","category":"daily"}
+{"id":"w0039","en":"can","sk":"môcť, vedieť","pron":"kän","exEn":"I can speak a little English.","exSk":"Viem trochu po anglicky.","category":"grammar"}
+{"id":"w0040","en":"us","sk":"nás, nám","pron":"as","exEn":"Please help us with the bags.","exSk":"Prosím, pomôžte nám s taškami.","category":"grammar"}
+{"id":"w0041","en":"about","sk":"približne, asi","pron":"ebaut","exEn":"The trip takes about two hours.","exSk":"Cesta trvá približne dve hodiny.","category":"grammar"}
+{"id":"w0042","en":"about","sk":"o, ohľadom","pron":"ebaut","exEn":"We talk about the weather.","exSk":"Rozprávame sa o počasí.","category":"grammar"}
+{"id":"w0043","en":"if","sk":"ak, keby, či","pron":"if","exEn":"Call me if you need help.","exSk":"Zavolaj mi, ak potrebuješ pomoc.","category":"grammar"}
+{"id":"w0044","en":"page","sk":"stránka","pron":"pejdž","exEn":"Open your book at page ten.","exSk":"Otvor knihu na desiatej strane.","category":"core"}
+{"id":"w0045","en":"my","sk":"môj, moja, moje","pron":"maj","exEn":"My cabin is on the second deck.","exSk":"Moja kajuta je na druhej palube.","category":"grammar"}
+{"id":"w0046","en":"has","sk":"má","pron":"häz","exEn":"She has a room near the kitchen.","exSk":"Má izbu pri kuchyni.","category":"grammar"}
+{"id":"w0047","en":"free","sk":"voľný, zadarmo, slobodný","pron":"frí","exEn":"Breakfast is free for all guests.","exSk":"Raňajky sú zadarmo pre všetkých hostí.","category":"core"}
+{"id":"w0048","en":"but","sk":"ale, no","pron":"bat","exEn":"I like cold weather, but not rain.","exSk":"Mám rád chladné počasie, ale nie dážď.","category":"grammar"}
+{"id":"w0049","en":"our","sk":"náš, naša, naše","pron":"aur","exEn":"Our ship is very big.","exSk":"Naša loď je veľmi veľká.","category":"grammar"}
+{"id":"w0050","en":"one","sk":"jeden, nejaký","pron":"wan","exEn":"I need one more towel, please.","exSk":"Potrebujem ešte jednu osušku, prosím.","category":"grammar"}
+{"id":"w0051","en":"one","sk":"jeden, jedna, jedno (číslo 1)","pron":"wan","exEn":"There is one bed in this room.","exSk":"V tejto izbe je jedna posteľ.","category":"core"}
+{"id":"w0052","en":"other","sk":"iný, druhý","pron":"adr","exEn":"The other guests are in the bar.","exSk":"Ostatní hostia sú v bare.","category":"grammar"}
+{"id":"w0053","en":"do","sk":"robiť (pomocné sloveso)","pron":"dú","exEn":"What do you do on the ship?","exSk":"Čo robíš na lodi?","category":"grammar","note":"Používa sa aj v otázkach a zápore: Do you...? I do not..."}
+{"id":"w0054","en":"no","sk":"nie","pron":"nou","exEn":"No, thank you. I am fine.","exSk":"Nie, ďakujem. Som v poriadku.","category":"daily"}
+{"id":"w0055","en":"no","sk":"žiadny, žiadna, žiadne","pron":"nou","exEn":"There is no time to wait.","exSk":"Nie je čas čakať.","category":"grammar"}
+{"id":"w0056","en":"information","sk":"informácia, informácie","pron":"infemejšn","exEn":"I need more information about the trip.","exSk":"Potrebujem viac informácií o výlete.","category":"travel","note":"Nepočítateľné: nepíše sa informations."}
+{"id":"w0057","en":"time","sk":"čas, raz","pron":"tajm","exEn":"What time is breakfast?","exSk":"O koľkej sú raňajky?","category":"daily"}
+{"id":"w0058","en":"they","sk":"oni, ony","pron":"dej","exEn":"They are new on the ship.","exSk":"Sú na lodi noví.","category":"grammar"}
+{"id":"w0059","en":"site","sk":"miesto, lokalita, stránka","pron":"sajt","exEn":"This is a famous site in Vienna.","exSk":"Toto je slávne miesto vo Viedni.","category":"core"}
+{"id":"w0060","en":"he","sk":"on","pron":"hí","exEn":"He works in the engine room.","exSk":"Pracuje v strojovni.","category":"grammar"}
+{"id":"w0061","en":"up","sk":"hore, nahor","pron":"ap","exEn":"The guests go up the stairs.","exSk":"Hostia idú hore po schodoch.","category":"core"}
+{"id":"w0062","en":"may","sk":"môcť, smieť (dovolenie), možno","pron":"mej","exEn":"May I sit here, please?","exSk":"Môžem si tu sadnúť, prosím?","category":"grammar"}
+{"id":"w0063","en":"what","sk":"aký, aká, aké","pron":"wot","exEn":"What time is it now?","exSk":"Koľko je teraz hodín?","category":"grammar"}
+{"id":"w0064","en":"what","sk":"čo","pron":"wot","exEn":"What do you want to drink?","exSk":"Čo si chceš dať na pitie?","category":"grammar"}
+{"id":"w0065","en":"which","sk":"ktorý, ktorá, ktoré","pron":"wič","exEn":"Which room is yours?","exSk":"Ktorá izba je vaša?","category":"grammar"}
+{"id":"w0066","en":"which","sk":"ktorý, čo (vzťažné)","pron":"wič","exEn":"This is the ship which we use.","exSk":"Toto je loď, ktorú používame.","category":"grammar"}
+{"id":"w0067","en":"their","sk":"ich","pron":"deer","exEn":"Their cabin is on the top deck.","exSk":"Ich kajuta je na hornej palube.","category":"grammar"}
+{"id":"w0068","en":"news","sk":"správy, novinky","pron":"njúz","exEn":"I read the news every morning.","exSk":"Každé ráno čítam správy.","category":"core","note":"Nepočítateľné: the news is good."}
+{"id":"w0069","en":"out","sk":"von, vonku","pron":"aut","exEn":"The guests go out after dinner.","exSk":"Hostia idú po večeri von.","category":"core"}
+{"id":"w0070","en":"use","sk":"používať, použiť","pron":"júz","exEn":"We use this door for the luggage.","exSk":"Tieto dvere používame na batožinu.","category":"core"}
+{"id":"w0071","en":"any","sk":"nejaký, žiadny, akýkoľvek","pron":"eni","exEn":"Do you have any questions?","exSk":"Máte nejaké otázky?","category":"grammar"}
+{"id":"w0072","en":"any","sk":"niektorý, žiadny (v otázke a zápore)","pron":"eni","exEn":"I do not need any, thank you.","exSk":"Nepotrebujem žiadne, ďakujem.","category":"grammar"}
+{"id":"w0073","en":"there","sk":"tam","pron":"deer","exEn":"The bar is over there.","exSk":"Bar je tamto.","category":"core"}
+{"id":"w0074","en":"see","sk":"vidieť, pozrieť sa","pron":"sí","exEn":"I can see the bridge from my window.","exSk":"Z okna vidím most.","category":"core"}
+{"id":"w0075","en":"only","sk":"jediný","pron":"ounli","exEn":"She is the only cook on the ship.","exSk":"Je jedinou kuchárkou na lodi.","category":"core"}
+{"id":"w0076","en":"only","sk":"iba, len","pron":"ounli","exEn":"I only drink water at work.","exSk":"V práci pijem iba vodu.","category":"core"}
+{"id":"w0077","en":"so","sk":"takže, tak","pron":"sou","exEn":"It is late, so I go to bed.","exSk":"Je neskoro, takže idem spať.","category":"grammar"}
+{"id":"w0078","en":"his","sk":"jeho","pron":"hiz","exEn":"His cabin is next to the kitchen.","exSk":"Jeho kajuta je vedľa kuchyne.","category":"grammar"}
+{"id":"w0079","en":"his","sk":"jeho (ten jeho)","pron":"hiz","exEn":"This bag is his, not mine.","exSk":"Táto taška je jeho, nie moja.","category":"grammar"}
+{"id":"w0080","en":"when","sk":"kedy","pron":"wen","exEn":"When does the ship leave?","exSk":"Kedy loď odchádza?","category":"grammar"}
+{"id":"w0081","en":"when","sk":"keď","pron":"wen","exEn":"Call me when you arrive.","exSk":"Zavolaj mi, keď prídeš.","category":"grammar"}
+{"id":"w0082","en":"here","sk":"tu, sem","pron":"hír","exEn":"Please wait here for a moment.","exSk":"Počkajte tu, prosím, chvíľu.","category":"core"}
+{"id":"w0083","en":"business","sk":"podnikanie, firma, obchod","pron":"biznis","exEn":"He has a small business in Bratislava.","exSk":"Má malú firmu v Bratislave.","category":"core"}
+{"id":"w0084","en":"who","sk":"kto, ktorý","pron":"hú","exEn":"Who is your manager?","exSk":"Kto je váš manažér?","category":"grammar"}
+{"id":"w0085","en":"also","sk":"tiež, aj","pron":"ólsou","exEn":"I also speak a little German.","exSk":"Tiež hovorím trochu po nemecky.","category":"core"}
+{"id":"w0086","en":"now","sk":"teraz","pron":"nau","exEn":"I am working now.","exSk":"Teraz pracujem.","category":"core"}
+{"id":"w0087","en":"help","sk":"pomáhať, pomôcť","pron":"help","exEn":"Can you help me with this bag?","exSk":"Môžeš mi pomôcť s touto taškou?","category":"daily"}
+{"id":"w0088","en":"get","sk":"dostať, získať, kúpiť","pron":"get","exEn":"I get my tips every Friday.","exSk":"Sprepitné dostávam každý piatok.","category":"core"}
+{"id":"w0089","en":"first","sk":"prvý","pron":"först","exEn":"This is my first job on a ship.","exSk":"Toto je moja prvá práca na lodi.","category":"core"}
+{"id":"w0090","en":"first","sk":"najprv, po prvé","pron":"först","exEn":"First, we clean the tables.","exSk":"Najprv upraceme stoly.","category":"core"}
+{"id":"w0091","en":"am","sk":"som","pron":"äm","exEn":"I am a waiter on a river ship.","exSk":"Som čašník na riečnej lodi.","category":"grammar"}
+{"id":"w0092","en":"would","sk":"by (podmieňovací spôsob), chcel by som","pron":"wud","exEn":"I would like a cup of tea.","exSk":"Dal by som si šálku čaju.","category":"grammar","note":"Zdvorilá žiadosť: I would like... = Chcel by som..."}
+{"id":"w0093","en":"how","sk":"ako, akým spôsobom","pron":"hau","exEn":"How are you today?","exSk":"Ako sa dnes máš?","category":"grammar"}
+{"id":"w0094","en":"were","sk":"boli, bol si, boli ste","pron":"wör","exEn":"We were in Budapest last week.","exSk":"Minulý týždeň sme boli v Budapešti.","category":"grammar"}
+{"id":"w0095","en":"me","sk":"mňa, mi, mne","pron":"mí","exEn":"Please give me the key.","exSk":"Prosím, daj mi kľúč.","category":"grammar"}
+{"id":"w0096","en":"some","sk":"nejaký, niekoľko, trochu","pron":"sam","exEn":"I would like some water, please.","exSk":"Dal by som si trochu vody, prosím.","category":"grammar"}
+{"id":"w0097","en":"some","sk":"niektorí, niečo, trochu","pron":"sam","exEn":"Some are in the bar, some are on deck.","exSk":"Niektorí sú v bare, niektorí na palube.","category":"grammar"}
+{"id":"w0098","en":"these","sk":"tieto","pron":"dís","exEn":"These bags are very heavy.","exSk":"Tieto tašky sú veľmi ťažké.","category":"grammar"}
+{"id":"w0099","en":"these","sk":"tieto","pron":"dís","exEn":"These are my new shoes.","exSk":"Toto sú moje nové topánky.","category":"grammar"}
+{"id":"w0100","en":"its","sk":"jeho, jej (o veciach a zvieratách)","pron":"its","exEn":"The ship has its own restaurant.","exSk":"Loď má vlastnú reštauráciu.","category":"grammar","note":"its = jeho/jej; it's = it is."}
+{"id":"w0101","en":"its","sk":"jeho, jej (o veciach)","pron":"its","exEn":"The dog is hungry, and this bowl is its.","exSk":"Pes je hladný a táto miska je jeho.","category":"grammar","note":"Ako samostatné zámeno sa používa zriedkavo."}
+{"id":"w0102","en":"like","sk":"ako, podobný","pron":"lajk","exEn":"She sings like a bird.","exSk":"Spieva ako vták.","category":"grammar"}
+{"id":"w0103","en":"like","sk":"mať rád, páčiť sa","pron":"lajk","exEn":"I like my job on the river.","exSk":"Mám rád svoju prácu na rieke.","category":"daily"}
+{"id":"w0104","en":"than","sk":"ako (pri porovnaní)","pron":"dän","exEn":"This ship is bigger than that one.","exSk":"Táto loď je väčšia ako tamtá.","category":"grammar"}
+{"id":"w0105","en":"than","sk":"ako (pri porovnaní)","pron":"dän","exEn":"He is taller than me.","exSk":"Je vyšší ako ja.","category":"grammar"}
+{"id":"w0106","en":"find","sk":"nájsť, zistiť","pron":"fajnd","exEn":"I cannot find my keys.","exSk":"Nemôžem nájsť svoje kľúče.","category":"core"}
+{"id":"w0107","en":"price","sk":"cena","pron":"prajs","exEn":"What is the price of this ticket?","exSk":"Aká je cena tohto lístka?","category":"shopping"}
+{"id":"w0108","en":"date","sk":"dátum, rande","pron":"dejt","exEn":"What is the date today?","exSk":"Aký je dnes dátum?","category":"daily","note":"Aj datľa (ovocie) sa píše date."}
+{"id":"w0109","en":"back","sk":"späť, naspäť","pron":"bäk","exEn":"I will be back in ten minutes.","exSk":"Budem späť o desať minút.","category":"core"}
+{"id":"w0110","en":"back","sk":"chrbát, zadná časť","pron":"bäk","exEn":"My back hurts after work.","exSk":"Po práci ma bolí chrbát.","category":"core"}
+{"id":"w0111","en":"top","sk":"vrch, vrchol, horná časť","pron":"top","exEn":"The bar is on the top deck.","exSk":"Bar je na hornej palube.","category":"core"}
+{"id":"w0112","en":"people","sk":"ľudia","pron":"pípl","exEn":"Many people travel on the river in summer.","exSk":"V lete cestuje po rieke veľa ľudí.","category":"core","note":"Množné číslo: people are... (nie peoples)."}
+{"id":"w0113","en":"had","sk":"mal, mala, mali (minulý čas slovesa have)","pron":"häd","exEn":"We had dinner at seven.","exSk":"Večerali sme o siedmej.","category":"grammar"}
+{"id":"w0114","en":"list","sk":"zoznam","pron":"list","exEn":"I have a list of all the guests.","exSk":"Mám zoznam všetkých hostí.","category":"core"}
+{"id":"w0115","en":"name","sk":"meno, názov","pron":"nejm","exEn":"What is your name?","exSk":"Ako sa voláš?","category":"daily"}
+{"id":"w0116","en":"just","sk":"práve, len, iba","pron":"džast","exEn":"I just arrived at the port.","exSk":"Práve som prišiel do prístavu.","category":"core"}
+{"id":"w0117","en":"over","sk":"cez, nad, cez (na druhú stranu)","pron":"ouvr","exEn":"The bridge goes over the river.","exSk":"Most vedie cez rieku.","category":"core"}
+{"id":"w0118","en":"year","sk":"rok","pron":"jír","exEn":"I work on the ship for nine months a year.","exSk":"Na lodi pracujem deväť mesiacov v roku.","category":"daily"}
+{"id":"w0119","en":"day","sk":"deň","pron":"dej","exEn":"We work every day in the summer.","exSk":"V lete pracujeme každý deň.","category":"daily"}
+{"id":"w0120","en":"into","sk":"do, dovnútra","pron":"intu","exEn":"The guests walk into the restaurant.","exSk":"Hostia vchádzajú do reštaurácie.","category":"grammar"}
+{"id":"w0121","en":"email","sk":"e-mail, elektronická pošta","pron":"ímejl","exEn":"I send an email to my manager.","exSk":"Posielam e-mail svojmu manažérovi.","category":"daily"}
+{"id":"w0122","en":"two","sk":"dva, dve (číslo 2)","pron":"tú","exEn":"We have two days in Vienna.","exSk":"Máme dva dni vo Viedni.","category":"core"}
+{"id":"w0123","en":"health","sk":"zdravie","pron":"helth","exEn":"Good health is important for this job.","exSk":"Dobré zdravie je pre túto prácu dôležité.","category":"core"}
+{"id":"w0124","en":"world","sk":"svet","pron":"wörld","exEn":"People from all over the world visit the ship.","exSk":"Loď navštevujú ľudia z celého sveta.","category":"core"}
+{"id":"w0125","en":"go","sk":"ísť, chodiť, ísť (dopravným prostriedkom)","pron":"gou","exEn":"We go to the port at eight.","exSk":"Ideme do prístavu o ôsmej.","category":"core","note":"Nepravidelné: go - went - gone."}
+{"id":"w0126","en":"work","sk":"práca","pron":"wörk","exEn":"My work starts at six in the morning.","exSk":"Moja práca začína o šiestej ráno.","category":"core"}
+{"id":"w0127","en":"work","sk":"pracovať, fungovať","pron":"wörk","exEn":"I work on a river cruise ship.","exSk":"Pracujem na riečnej výletnej lodi.","category":"core"}
+{"id":"w0128","en":"most","sk":"najviac, väčšina","pron":"moust","exEn":"Most guests eat breakfast at eight.","exSk":"Väčšina hostí raňajkuje o ôsmej.","category":"grammar"}
+{"id":"w0129","en":"music","sk":"hudba","pron":"mjúzik","exEn":"There is live music in the bar tonight.","exSk":"Dnes večer je v bare živá hudba.","category":"core"}
+{"id":"w0130","en":"buy","sk":"kúpiť, kupovať","pron":"baj","exEn":"I want to buy a gift for my mother.","exSk":"Chcem kúpiť darček pre mamu.","category":"shopping","note":"Nepravidelné: buy - bought - bought."}
+{"id":"w0131","en":"make","sk":"robiť, vyrábať, pripraviť","pron":"mejk","exEn":"I make coffee for the guests.","exSk":"Pripravujem kávu pre hostí.","category":"core","note":"Nepravidelné: make - made - made."}
+{"id":"w0132","en":"them","sk":"ich, im","pron":"dem","exEn":"Please give them the keys.","exSk":"Prosím, dajte im kľúče.","category":"grammar"}
+{"id":"w0133","en":"should","sk":"mal by, mala by (rada)","pron":"šud","exEn":"You should drink more water.","exSk":"Mal by si piť viac vody.","category":"grammar"}
+{"id":"w0134","en":"post","sk":"pošta, príspevok, stĺpik","pron":"poust","exEn":"I read a post about the new ship.","exSk":"Čítal som príspevok o novej lodi.","category":"core"}
+{"id":"w0135","en":"her","sk":"jej","pron":"hör","exEn":"Her cabin is on the first deck.","exSk":"Jej kajuta je na prvej palube.","category":"grammar"}
+{"id":"w0136","en":"her","sk":"ju, jej","pron":"hör","exEn":"I see her every morning at breakfast.","exSk":"Vídam ju každé ráno na raňajkách.","category":"grammar"}
+{"id":"w0137","en":"city","sk":"mesto","pron":"siti","exEn":"Vienna is a beautiful city.","exSk":"Viedeň je krásne mesto.","category":"travel"}
+{"id":"w0138","en":"add","sk":"pridať, pripočítať","pron":"äd","exEn":"Please add sugar to my coffee.","exSk":"Prosím, pridajte mi do kávy cukor.","category":"core"}
+{"id":"w0139","en":"number","sk":"číslo","pron":"nambr","exEn":"What is your cabin number?","exSk":"Aké je číslo vašej kajuty?","category":"core"}
+{"id":"w0140","en":"please","sk":"prosím","pron":"plíz","exEn":"Two coffees, please.","exSk":"Dve kávy, prosím.","category":"daily"}
+{"id":"w0141","en":"message","sk":"správa, odkaz","pron":"mesidž","exEn":"I got a message from my boss.","exSk":"Dostal som správu od šéfa.","category":"daily"}
+{"id":"w0142","en":"after","sk":"po, potom","pron":"áftr","exEn":"We clean the tables after dinner.","exSk":"Po večeri upratujeme stoly.","category":"core"}
+{"id":"w0143","en":"best","sk":"najlepší","pron":"best","exEn":"This is the best hotel in the city.","exSk":"Toto je najlepší hotel v meste.","category":"core"}
+{"id":"w0144","en":"best","sk":"najlepšie","pron":"best","exEn":"She sings best of all the staff.","exSk":"Spieva najlepšie zo všetkých zamestnancov.","category":"core"}
+{"id":"w0145","en":"then","sk":"potom, vtedy","pron":"den","exEn":"First we eat, then we go out.","exSk":"Najprv jeme, potom ideme von.","category":"core"}
+{"id":"w0146","en":"good","sk":"dobrý","pron":"gud","exEn":"The food on this ship is very good.","exSk":"Jedlo na tejto lodi je veľmi dobré.","category":"core"}
+{"id":"w0147","en":"video","sk":"video","pron":"vidiou","exEn":"I watch a video about the Danube.","exSk":"Pozerám video o Dunaji.","category":"core"}
+{"id":"w0148","en":"well","sk":"zdravý, v poriadku","pron":"wel","exEn":"I do not feel well today.","exSk":"Dnes sa necítim dobre.","category":"core"}
+{"id":"w0149","en":"well","sk":"dobre","pron":"wel","exEn":"She speaks English very well.","exSk":"Hovorí po anglicky veľmi dobre.","category":"core"}
+{"id":"w0150","en":"where","sk":"kde, kam","pron":"weer","exEn":"Where is the dining room?","exSk":"Kde je jedáleň?","category":"grammar"}
+{"id":"w0151","en":"where","sk":"kde (vedľajšia veta)","pron":"weer","exEn":"This is the city where I was born.","exSk":"Toto je mesto, kde som sa narodil.","category":"grammar"}
+{"id":"w0152","en":"high","sk":"vysoký, vysoko","pron":"haj","exEn":"The mountains here are very high.","exSk":"Hory tu sú veľmi vysoké.","category":"core","note":"Vysoký človek = tall; vysoká budova/hora = high."}
+{"id":"w0153","en":"school","sk":"škola","pron":"skúl","exEn":"My sister goes to school in Košice.","exSk":"Moja sestra chodí do školy v Košiciach.","category":"core"}
+{"id":"w0154","en":"through","sk":"cez, skrz","pron":"thrú","exEn":"The ship goes through a lock.","exSk":"Loď pláva cez plavebnú komoru.","category":"river"}
+{"id":"w0155","en":"each","sk":"každý (jednotlivý)","pron":"íč","exEn":"Each cabin has a small window.","exSk":"Každá kajuta má malé okno.","category":"grammar"}
+{"id":"w0156","en":"each","sk":"každý, každá (z nich)","pron":"íč","exEn":"Each of the guests has a key.","exSk":"Každý z hostí má kľúč.","category":"grammar"}
+{"id":"w0157","en":"she","sk":"ona","pron":"ší","exEn":"She is the chef on our ship.","exSk":"Je šéfkuchárkou na našej lodi.","category":"grammar"}
+{"id":"w0158","en":"review","sk":"recenzia, hodnotenie, preskúmanie","pron":"riviú","exEn":"The guest wrote a good review of the ship.","exSk":"Hosť napísal o lodi dobrú recenziu.","category":"core"}
+{"id":"w0159","en":"order","sk":"objednávka, poriadok","pron":"ódr","exEn":"I take the order at table five.","exSk":"Preberám objednávku pri stole číslo päť.","category":"restaurant"}
+{"id":"w0160","en":"very","sk":"veľmi","pron":"veri","exEn":"The river is very beautiful today.","exSk":"Rieka je dnes veľmi krásna.","category":"core"}
+{"id":"w0161","en":"book","sk":"kniha","pron":"buk","exEn":"I read a book in my free time.","exSk":"Vo voľnom čase čítam knihu.","category":"core"}
+{"id":"w0162","en":"read","sk":"čítať","pron":"ríd","exEn":"I read the menu before dinner.","exSk":"Pred večerou si čítam jedálny lístok.","category":"core","note":"Minulý čas read sa píše rovnako, ale vyslovuje sa red."}
+{"id":"w0163","en":"group","sk":"skupina","pron":"grúp","exEn":"A group of tourists is at the door.","exSk":"Pri dverách je skupina turistov.","category":"core"}
+{"id":"w0164","en":"need","sk":"potrebovať","pron":"níd","exEn":"I need a clean towel, please.","exSk":"Potrebujem čistú osušku, prosím.","category":"core"}
+{"id":"w0165","en":"many","sk":"veľa, mnoho","pron":"meni","exEn":"Many guests like the Danube.","exSk":"Veľa hostí má rado Dunaj.","category":"grammar","note":"Používa sa s počítateľnými vecami: many people."}
+{"id":"w0166","en":"many","sk":"mnohí, veľa","pron":"meni","exEn":"Many of them are from Germany.","exSk":"Mnohí z nich sú z Nemecka.","category":"grammar"}
+{"id":"w0167","en":"does","sk":"robí (pomocné sloveso pre he, she, it)","pron":"daz","exEn":"Does she work on this ship?","exSk":"Pracuje ona na tejto lodi?","category":"grammar"}
+{"id":"w0168","en":"set","sk":"nastaviť, položiť, prestrieť","pron":"set","exEn":"I set the tables for dinner.","exSk":"Prestieram stoly na večeru.","category":"restaurant","note":"Nepravidelné: set - set - set."}
+{"id":"w0169","en":"under","sk":"pod","pron":"andr","exEn":"The bag is under the bed.","exSk":"Taška je pod posteľou.","category":"core"}
+{"id":"w0170","en":"mail","sk":"pošta, listy","pron":"mejl","exEn":"The mail comes at ten o'clock.","exSk":"Pošta príde o desiatej.","category":"daily"}
+{"id":"w0171","en":"full","sk":"plný, obsadený","pron":"ful","exEn":"The restaurant is full tonight.","exSk":"Reštaurácia je dnes večer plná.","category":"core"}
+{"id":"w0172","en":"map","sk":"mapa","pron":"mäp","exEn":"I need a map of the city.","exSk":"Potrebujem mapu mesta.","category":"travel"}
+{"id":"w0173","en":"program","sk":"program, plán","pron":"prougräm","exEn":"The program for tomorrow is on the board.","exSk":"Program na zajtra je na tabuli.","category":"core"}
+{"id":"w0174","en":"life","sk":"život","pron":"lajf","exEn":"Life on a ship is very busy.","exSk":"Život na lodi je veľmi rušný.","category":"core","note":"Množné číslo: lives."}
+{"id":"w0175","en":"know","sk":"vedieť, poznať","pron":"nou","exEn":"I know the way to the port.","exSk":"Poznám cestu do prístavu.","category":"core","note":"Písmeno k sa nevyslovuje."}
+{"id":"w0176","en":"way","sk":"cesta, spôsob","pron":"wej","exEn":"Which way is the dining room?","exSk":"Ktorým smerom je jedáleň?","category":"core"}
+{"id":"w0177","en":"could","sk":"mohol by, vedel (minulosť), mohli by ste","pron":"kud","exEn":"Could you open the window, please?","exSk":"Mohli by ste otvoriť okno, prosím?","category":"grammar","note":"Zdvorilá žiadosť: Could you...?"}
+{"id":"w0178","en":"great","sk":"skvelý, veľký","pron":"grejt","exEn":"We have a great team on the ship.","exSk":"Na lodi máme skvelý tím.","category":"core"}
+{"id":"w0179","en":"hotel","sk":"hotel","pron":"houtel","exEn":"The guests sleep in a hotel in Vienna.","exSk":"Hostia spia v hoteli vo Viedni.","category":"travel"}
+{"id":"w0180","en":"real","sk":"skutočný, pravý","pron":"ríl","exEn":"This is a real gold ring.","exSk":"Toto je pravý zlatý prsteň.","category":"core"}
+{"id":"w0181","en":"real","sk":"naozaj, veľmi (hovorovo)","pron":"ríl","exEn":"That was real good, thank you.","exSk":"To bolo naozaj dobré, ďakujem.","category":"core","note":"Hovorová angličtina; v škole radšej používaj really."}
+{"id":"w0182","en":"item","sk":"vec, položka","pron":"ajtem","exEn":"Please check each item on the list.","exSk":"Skontrolujte, prosím, každú položku v zozname.","category":"core"}
+{"id":"w0183","en":"must","sk":"musieť","pron":"mast","exEn":"You must wear a safety vest on deck.","exSk":"Na palube musíte nosiť záchrannú vestu.","category":"grammar"}
+{"id":"w0184","en":"store","sk":"obchod, sklad","pron":"stór","exEn":"There is a small store near the port.","exSk":"V blízkosti prístavu je malý obchod.","category":"shopping"}
+{"id":"w0185","en":"travel","sk":"cestovať","pron":"trävl","exEn":"I travel to many cities on the river.","exSk":"Cestujem po rieke do mnohých miest.","category":"travel"}
+{"id":"w0186","en":"off","sk":"vypnutý, voľný (od práce)","pron":"of","exEn":"The light is off in my cabin.","exSk":"V mojej kajute je svetlo vypnuté.","category":"core"}
+{"id":"w0187","en":"line","sk":"čiara, rad, linka","pron":"lajn","exEn":"Please stand in line at the reception.","exSk":"Postavte sa, prosím, do radu na recepcii.","category":"core"}
+{"id":"w0188","en":"before","sk":"predtým, už skôr","pron":"bifór","exEn":"I have been to Vienna before.","exSk":"Vo Viedni som už bol.","category":"core"}
+{"id":"w0189","en":"before","sk":"pred","pron":"bifór","exEn":"We eat breakfast before work.","exSk":"Raňajkujeme pred prácou.","category":"core"}
+{"id":"w0190","en":"did","sk":"robil (minulý čas slovesa do)","pron":"did","exEn":"Did you sleep well last night?","exSk":"Spal si minulú noc dobre?","category":"grammar"}
+{"id":"w0191","en":"right","sk":"pravý, správny","pron":"rajt","exEn":"The bar is on the right side of the ship.","exSk":"Bar je na pravej strane lode.","category":"core"}
+{"id":"w0192","en":"right","sk":"správne, priamo, vpravo","pron":"rajt","exEn":"Turn right at the end of the corridor.","exSk":"Na konci chodby odbočte doprava.","category":"core"}
+{"id":"w0193","en":"type","sk":"druh, typ","pron":"tajp","exEn":"What type of room do you want?","exSk":"Aký typ izby si želáte?","category":"core"}
+{"id":"w0194","en":"because","sk":"pretože, lebo","pron":"bikoz","exEn":"I am tired because I work a lot.","exSk":"Som unavený, pretože veľa pracujem.","category":"grammar"}
+{"id":"w0195","en":"those","sk":"tamtie","pron":"dous","exEn":"Those guests are from Austria.","exSk":"Tamtí hostia sú z Rakúska.","category":"grammar"}
+{"id":"w0196","en":"those","sk":"tamtie, tie","pron":"dous","exEn":"Those are my bags over there.","exSk":"Tamto sú moje tašky.","category":"grammar"}
+{"id":"w0197","en":"office","sk":"kancelária, úrad","pron":"ofis","exEn":"The manager is in his office.","exSk":"Manažér je vo svojej kancelárii.","category":"core"}
+{"id":"w0198","en":"car","sk":"auto","pron":"kár","exEn":"My car is at the port.","exSk":"Moje auto je v prístave.","category":"travel"}
+{"id":"w0199","en":"design","sk":"návrh, dizajn","pron":"dizajn","exEn":"I like the design of this ship.","exSk":"Páči sa mi dizajn tejto lode.","category":"core"}
+{"id":"w0200","en":"take","sk":"vziať, brať, trvať","pron":"tejk","exEn":"The trip takes two hours.","exSk":"Cesta trvá dve hodiny.","category":"core","note":"Nepravidelné: take - took - taken."}
