@@ -113,9 +113,7 @@ export interface Settings {
   enabledCategories: CategoryId[]; // for introducing new cards
   newCardLevels: Level[];          // which levels to introduce
   placementDone: boolean;
-  onboardingDone: boolean;
   lastBackupAt: number | null;
-  haptics: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -138,9 +136,7 @@ export const DEFAULT_SETTINGS: Settings = {
   enabledCategories: ['core', 'daily', 'travel', 'ship', 'river', 'interview', 'shopping', 'restaurant', 'irregular', 'phrases', 'grammar'],
   newCardLevels: ['A1', 'A2', 'B1', 'B2'],
   placementDone: false,
-  onboardingDone: false,
   lastBackupAt: null,
-  haptics: true,
 };
 
 export const BUILTIN_CATEGORIES: { id: CategoryId; name: string; desc: string }[] = [

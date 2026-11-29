@@ -35,7 +35,11 @@ export function findInSentence(head: string, sentence: string): [number, number]
   const lower = sentence.toLowerCase();
   const phrase = head.toLowerCase().replace(/[.?!]$/, '');
   const pi = lower.indexOf(phrase);
-  if (phrase.length > 2 && pi >= 0) return [pi, pi + phrase.length];
+  if (phrase.length > 2 && pi >= 0 && (pi === 0 || !/[a-z]/.test(lower[pi - 1]))) {
+    let end = pi + phrase.length;
+    while (end < lower.length && /[a-z']/.test(lower[end])) end++; // extend to the inflected form (work -> works)
+    return [pi, end];
+  }
   const stem = h.length <= 4 ? h : h.slice(0, Math.max(3, h.length - 2));
   const re = new RegExp(`\\b${stem.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&')}[a-z']*`, 'i');
   const m = re.exec(sentence);
