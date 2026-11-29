@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, MemoryRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { ensureSeeded } from './db/seed';
 import { applySettingsToDocument, useSettings } from './store/settings';
@@ -38,6 +38,9 @@ function TabBar() {
   );
 }
 
+// Hosted previews (artifact build) cannot use real URLs, so routing stays in memory there.
+declare const __HASH_ROUTER__: boolean;
+
 function UpdatePrompt() {
   const { needRefresh: [needRefresh, setNeedRefresh], updateServiceWorker } = useRegisterSW();
   if (!needRefresh) return null;
@@ -70,8 +73,9 @@ export function App() {
 
   if (error) return <div className="page"><div className="notice danger">Chyba pri spustení: {error}</div></div>;
   if (!ready) return <div className="page"><div className="empty">Pripravujem kartičky…</div></div>;
+  const Router = __HASH_ROUTER__ ? MemoryRouter : BrowserRouter;
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+    <Router basename={__HASH_ROUTER__ ? undefined : import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <div className="app">
         <Routes>
           <Route path="/" element={<TodayPage />} />
@@ -92,6 +96,6 @@ export function App() {
         <ToastHost />
         <UpdatePrompt />
       </div>
-    </BrowserRouter>
+    </Router>
   );
 }

@@ -4,13 +4,17 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // BASE_PATH lets the same build be deployed to GitHub Pages (/english-cards/) or a root domain (/).
-const base = process.env.BASE_PATH ?? '/';
+// ARTIFACT_BUILD=1 produces a relative-path build without a service worker (for hosted previews).
+const artifact = process.env.ARTIFACT_BUILD === '1';
+const base = artifact ? './' : (process.env.BASE_PATH ?? '/');
 
 export default defineConfig({
   base,
+  define: { __HASH_ROUTER__: JSON.stringify(artifact) },
   plugins: [
     react(),
     VitePWA({
+      disable: artifact,
       registerType: 'prompt',
       includeAssets: ['icons/*.png', 'icons/*.svg', 'apple-touch-icon.png'],
       manifest: {
@@ -40,6 +44,7 @@ export default defineConfig({
     }),
   ],
   build: {
+    outDir: artifact ? 'dist-artifact' : 'dist',
     target: 'es2020',
     sourcemap: false,
     chunkSizeWarningLimit: 1600,
