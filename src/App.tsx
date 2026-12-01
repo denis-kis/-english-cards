@@ -9,6 +9,7 @@ import { TodayPage } from './features/today/TodayPage';
 import { LearnPage } from './features/review/LearnPage';
 import { SessionPage } from './features/review/SessionPage';
 import { PlacementPage } from './features/placement/PlacementPage';
+import { PairsPage } from './features/pairs/PairsPage';
 import { VocabPage } from './features/vocab/VocabPage';
 import { CardEditPage } from './features/vocab/CardEditPage';
 import { ImportPage } from './features/import/ImportPage';
@@ -19,7 +20,7 @@ import { GuidePage } from './features/settings/GuidePage';
 
 function TabBar() {
   const loc = useLocation();
-  if (/^\/(session|placement)/.test(loc.pathname)) return null;
+  if (/^\/(session|placement|pairs)/.test(loc.pathname)) return null;
   const tabs = [
     { to: '/', label: 'Dnes', icon: <IconToday /> },
     { to: '/learn', label: 'Učenie', icon: <IconLearn /> },
@@ -82,6 +83,7 @@ export function App() {
           <Route path="/learn" element={<LearnPage />} />
           <Route path="/session" element={<SessionPage />} />
           <Route path="/placement" element={<PlacementPage />} />
+          <Route path="/pairs" element={<PairsPage />} />
           <Route path="/vocab" element={<VocabPage />} />
           <Route path="/vocab/new" element={<CardEditPage />} />
           <Route path="/vocab/:id" element={<CardEditPage />} />

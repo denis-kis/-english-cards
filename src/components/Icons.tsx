@@ -15,3 +15,5 @@ export const IconEdit = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><path
 export const IconChevron = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><path d="M9 18l6-6-6-6" /></svg>);
 export const IconFlame = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><path d="M12 22c4.4 0 7-3 7-7 0-3.5-2-5.5-3.5-7.5C15 9 14 10 14 11c0-3-2-6-5-7 .5 3-1 4.5-2.5 6.5S5 13 5 15c0 4 2.6 7 7 7z" /></svg>);
 export const IconEye = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>);
+export const IconMic = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" /></svg>);
+export const IconPairs = (p: SVGProps<SVGSVGElement>) => (<svg {...base(p)}><rect x="3" y="5" width="7" height="5" rx="1.5" /><rect x="14" y="5" width="7" height="5" rx="1.5" /><rect x="3" y="14" width="7" height="5" rx="1.5" /><rect x="14" y="14" width="7" height="5" rx="1.5" /><path d="M10 7.5h4M10 16.5h4" /></svg>);

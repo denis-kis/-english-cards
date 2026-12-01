@@ -48,6 +48,12 @@ Vstavaný slovník sa pri prvom štarte (a pri zmene `version` v `vocab.json`) n
 
 Precvičovanie (kategória / úroveň / ťažké slová) používa rovnaký mechanizmus hodnotenia, ale nečerpá denný limit nových.
 
+## 4b. Dvojice (`features/pairs`)
+
+Hra na párovanie 5 dvojíc na kolo (ako v Duolingu). Výber kariet: učené karty podľa termínu, potom nové obsahové slová podľa frekvencie (bez determinantov/zámen/predložiek, bez dlhých položiek). Varianty: *počúvanie* (zvuk EN → text SK), *EN → SK*, *SK → EN*. Kolo nikdy neobsahuje dva rovnaké texty. Po hre: učené karty dostanú FSRS opakovanie v smere rozpoznania (bez chyby Good, inak Hard), nové karty sa nezavádzajú, len sa započítajú do dennej aktivity.
+
+Diktovanie: `lib/speech.ts` (SpeechRecognition / webkitSpeechRecognition), jazyk podľa smeru (en-GB/en-US alebo sk-SK); pri nedostupnosti ostáva mikrofón klávesnice.
+
 ## 5. Vstupný test (`features/placement/placement.ts`)
 
 - Kandidáti: vstavané jednoslovné heslá A1 → A2 podľa frekvencie (bez tematických fráz a trojíc nepravidelných slovies).

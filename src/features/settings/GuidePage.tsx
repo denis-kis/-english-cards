@@ -29,6 +29,8 @@ export function GuidePage() {
           <li>Najprv si urobte <strong>vstupný test</strong> – slová, ktoré poznáte, sa nebudú učiť odznova.</li>
           <li>Každý deň otvorte <strong>Dnes</strong> a dokončite tréning (≈ 15 minút).</li>
           <li>V <strong>Nastavenia → Spôsob odpovede</strong> si vyberte, či chcete odpoveď písať, vyberať zo 4 možností, striedať, alebo len odkryť.</li>
+          <li>Na rýchle opakovanie skúste <strong>Dvojice</strong> (Učenie → Precvičovanie → Dvojice): počúvate anglické slovo a ťuknete na jeho preklad, alebo naopak.</li>
+          <li>Pri písaní môžete odpoveď <strong>nadiktovať</strong> tlačidlom mikrofónu alebo mikrofónom na klávesnici iPhonu.</li>
           <li>Hodnoťte poctivo: <strong>Neviem</strong> – nevybavili ste si odpoveď; <strong>Ťažké</strong> – vybavili s námahou; <strong>Dobre</strong> – bez problémov; <strong>Ľahké</strong> – okamžite.</li>
           <li>Nové slová z lekcií Duolinga alebo ChatGPT pridajte cez <strong>Import</strong> (návod v CHATGPT_IMPORT.md).</li>
           <li>Raz za týždeň si urobte <strong>zálohu</strong>.</li>

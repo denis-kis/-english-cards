@@ -6,7 +6,8 @@ Osobná PWA aplikácia na učenie anglickej slovnej zásoby pomocou inteligentn�
 - slovenský preklad, približná výslovnosť, IPA, príklad vety s prekladom, slovný druh, kategória, úroveň
 - vstupný adaptívny test (A1 → A2) s možnosťou prerušiť a pokračovať
 - režimy: EN → SK, SK → EN, počúvanie, dopĺňanie slova vo vete
-- spôsob odpovede: odkryť, výber zo 4 možností, písanie alebo striedanie (platí aj pre vstupný test)
+- spôsob odpovede: odkryť, výber zo 4 možností, písanie alebo diktovanie (mikrofón), striedanie (platí aj pre vstupný test)
+- hra Dvojice ako v Duolingu: počúvaj a spáruj, EN → SK, SK → EN
 - FSRS (ts-fsrs) so samostatným stavom pre oba smery, 4 tlačidlá: Neviem / Ťažké / Dobre / Ľahké
 - výslovnosť cez systémové hlasy (britská / americká, normálna / pomalá, slovo aj veta)
 - štatistiky, import z CSV/JSON/schránky (ChatGPT), kompletná záloha a obnova

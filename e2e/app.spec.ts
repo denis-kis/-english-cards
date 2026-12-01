@@ -112,6 +112,27 @@ test.describe('English Cards', () => {
     await expect(page.getByTestId('placement-know')).toBeVisible();
   });
 
+  test('pairs game: match all pairs of a round, wrong pair is rejected', async ({ page }) => {
+    await freshApp(page);
+    await page.goto('/pairs?variant=read&count=5');
+    await expect(page.getByTestId('pair-left')).toHaveCount(5);
+    const lefts = page.getByTestId('pair-left');
+    // deliberately wrong pair first
+    const firstId = await lefts.first().getAttribute('data-card');
+    await lefts.first().click();
+    const otherRight = page.getByTestId('pair-right').filter({ hasNot: page.locator(`[data-card="${firstId}"]`) }).and(page.locator(`[data-card]:not([data-card="${firstId}"])`)).first();
+    await otherRight.click();
+    await expect(page.locator('.pair.wrong')).toHaveCount(2);
+    await page.waitForTimeout(800);
+    for (let i = 0; i < 5; i++) {
+      const id = await lefts.nth(i).getAttribute('data-card');
+      await lefts.nth(i).click();
+      await page.locator(`[data-testid="pair-right"][data-card="${id}"]`).click();
+    }
+    await expect(page.getByTestId('pairs-done')).toBeVisible();
+    await expect(page.getByTestId('pairs-done')).toContainText('5');
+  });
+
   test('backup export contains cards and history', async ({ page }) => {
     await freshApp(page);
     await page.goto('/settings/backup');

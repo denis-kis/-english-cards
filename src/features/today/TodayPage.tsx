@@ -60,6 +60,7 @@ export function TodayPage() {
         <button type="button" className="btn primary lg block" data-testid="start-session" disabled={!counts || total === 0} onClick={() => nav('/session?mode=daily')}>
           {total === 0 && counts ? 'Dnes máte všetko hotové 🎉' : 'Začať učenie'}
         </button>
+        <Link to="/pairs?variant=listen" className="btn outline block">Dvojice: počúvaj a spáruj (5 min)</Link>
         {counts && total === 0 && (
           <p className="small muted center">Chcete sa učiť viac? <Link to="/learn">Precvičte si kategóriu</Link> alebo zvýšte denný limit v nastaveniach.</p>
         )}

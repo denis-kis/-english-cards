@@ -12,14 +12,15 @@ Posledná aktualizácia: 2026-12-01
 | 5 Výslovnosť | ✅ hotovo | GB/US, pomaly, slovo/veta, upozornenia; kvalita závisí od hlasov v zariadení |
 | 6 Import/export/záloha | ✅ hotovo | CSV/JSON/text, náhľad, duplicity; záloha replace/merge; CSV export |
 | 7 PWA + nasadenie | ✅ hotovo | manifest, ikony, SW, lišta aktualizácie, GitHub Pages workflow, návod |
-| 8 Testy + dokumentácia | ✅ hotovo | 22 unit testov, 8 e2e testov; všetky dokumenty |
+| 8 Testy + dokumentácia | ✅ hotovo | 25 unit testov, 9 e2e testov; všetky dokumenty |
 | 9 Nasadenie | ✅ hotovo | GitHub Pages: https://denis-kis.github.io/-english-cards/ (automaticky pri pushi do main) |
 
 ## Čo je overené automaticky vs. manuálne
 - Automaticky (v tomto prostredí, Chromium, iPhone 13 viewport): pozri TEST_REPORT.md.
-- **Zatiaľ neoverené na skutočnom iPhone**: inštalácia cez „Pridať na plochu“, správanie Safari hlasov (Web Speech), stiahnutie zálohy do Súborov, dlhodobá perzistencia IndexedDB. Postup manuálneho testu je v TEST_REPORT.md.
+- **Zatiaľ neoverené na skutočnom iPhone**: diktovanie cez SpeechRecognition v Safari (fallback: mikrofón na klávesnici), inštalácia cez „Pridať na plochu“, správanie Safari hlasov (Web Speech), stiahnutie zálohy do Súborov, dlhodobá perzistencia IndexedDB. Postup manuálneho testu je v TEST_REPORT.md.
 
 ## História zmien
+- 2026-12-01: hra Dvojice (počúvanie / EN→SK / SK→EN) a diktovanie odpovede mikrofónom.
 - 2026-12-01: pridaný spôsob odpovede (výber zo 4 možností / písanie / striedať) pre tréning aj vstupný test; nasadenie na GitHub Pages.
 
 ## Známe obmedzenia / ďalšie kroky

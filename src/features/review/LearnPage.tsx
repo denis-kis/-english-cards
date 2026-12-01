@@ -13,6 +13,8 @@ export function LearnPage() {
   const [pl, setPl] = useState<PlacementProgress | null>(null);
   const [custom, setCustom] = useState<CustomCategory[]>([]);
   const [dir, setDir] = useState<Direction>('en-sk');
+  const [activity, setActivity] = useState<'cards' | 'pairs'>('cards');
+  const [variant, setVariant] = useState<'listen' | 'read' | 'reverse'>('listen');
   const [counts, setCounts] = useState<Record<string, number>>({});
   useEffect(() => {
     getProgress().then(setPl);
@@ -23,7 +25,9 @@ export function LearnPage() {
       setCounts(c);
     });
   }, []);
-  const go = (params: Record<string, string>) => nav('/session?' + new URLSearchParams({ mode: 'practice', dir, ...params }).toString());
+  const go = (params: Record<string, string>) => nav(activity === 'pairs'
+    ? '/pairs?' + new URLSearchParams({ variant, ...params }).toString()
+    : '/session?' + new URLSearchParams({ mode: 'practice', dir, ...params }).toString());
 
   return (
     <main className="page">
@@ -47,9 +51,21 @@ export function LearnPage() {
 
       <section className="card stack">
         <h2>Precvičovanie</h2>
-        <p className="small muted">Smer prekladu pre precvičovanie:</p>
-        <Segmented value={dir} onChange={setDir} ariaLabel="Smer" options={[{ value: 'en-sk', label: 'EN → SK' }, { value: 'sk-en', label: 'SK → EN' }]} />
-        <button type="button" className="btn outline block" onClick={() => go({ difficult: '1' })}>Najťažšie slová</button>
+        <Segmented value={activity} onChange={setActivity} ariaLabel="Typ cvičenia" options={[{ value: 'cards', label: 'Kartičky' }, { value: 'pairs', label: 'Dvojice' }]} />
+        {activity === 'cards' ? (
+          <>
+            <p className="small muted">Smer prekladu pre precvičovanie:</p>
+            <Segmented value={dir} onChange={setDir} ariaLabel="Smer" options={[{ value: 'en-sk', label: 'EN → SK' }, { value: 'sk-en', label: 'SK → EN' }]} />
+            <button type="button" className="btn outline block" onClick={() => go({ difficult: '1' })}>Najťažšie slová</button>
+          </>
+        ) : (
+          <>
+            <p className="small muted">Spárujte slová ako v Duolingu – ťuknite na slovo vľavo a jeho preklad vpravo.</p>
+            <Segmented value={variant} onChange={setVariant} ariaLabel="Variant dvojíc" options={[{ value: 'listen', label: 'Počúvanie' }, { value: 'read', label: 'EN → SK' }, { value: 'reverse', label: 'SK → EN' }]} />
+            <button type="button" className="btn primary block" data-testid="pairs-start" onClick={() => go({})}>Hrať s mojimi slovami</button>
+          </>
+        )}
+        <p className="small muted">…alebo vyberte úroveň či kategóriu nižšie.</p>
         <div className="row wrap">
           {LEVELS.map(l => <button key={l} type="button" className="btn sm outline" onClick={() => go({ level: l })}>{l} <span className="muted">({counts['L' + l] ?? 0})</span></button>)}
         </div>
