@@ -5,7 +5,8 @@ Osobná PWA aplikácia na učenie anglickej slovnej zásoby pomocou inteligentn�
 - **3 961 vstavaných kartičiek** (3 338 slov podľa CEFR-J A1–B2 + 623 fráz: práca na lodi, riečna plavba, pohovory, reštaurácie, cestovanie, nákupy, gramatické frázy, nepravidelné slovesá)
 - slovenský preklad, približná výslovnosť, IPA, príklad vety s prekladom, slovný druh, kategória, úroveň
 - vstupný adaptívny test (A1 → A2) s možnosťou prerušiť a pokračovať
-- režimy: EN → SK, SK → EN, počúvanie, dopĺňanie slova vo vete, voliteľné písanie
+- režimy: EN → SK, SK → EN, počúvanie, dopĺňanie slova vo vete
+- spôsob odpovede: odkryť, výber zo 4 možností, písanie alebo striedanie (platí aj pre vstupný test)
 - FSRS (ts-fsrs) so samostatným stavom pre oba smery, 4 tlačidlá: Neviem / Ťažké / Dobre / Ľahké
 - výslovnosť cez systémové hlasy (britská / americká, normálna / pomalá, slovo aj veta)
 - štatistiky, import z CSV/JSON/schránky (ChatGPT), kompletná záloha a obnova

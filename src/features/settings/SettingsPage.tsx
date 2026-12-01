@@ -26,7 +26,9 @@ export function SettingsPage() {
           </div></div>
         <Toggle checked={s.listeningMode} onChange={v => update({ listeningMode: v })} label="Počúvanie" hint="Časť kartičiek EN → SK sa najprv len prehrá" />
         <Toggle checked={s.clozeMode} onChange={v => update({ clozeMode: v })} label="Dopĺňanie slova vo vete" hint="Časť kartičiek SK → EN ako veta s medzerou" />
-        <Toggle checked={s.typingMode} onChange={v => update({ typingMode: v })} label="Písanie odpovede" hint="Voliteľné – odpoveď môžete vždy aj len odkryť" testId="toggle-typing" />
+        <div className="field"><label>Spôsob odpovede</label>
+          <Segmented value={s.answerMode} onChange={v => update({ answerMode: v })} ariaLabel="Spôsob odpovede" options={[{ value: 'reveal', label: 'Odkryť' }, { value: 'choice', label: 'Výber zo 4' }, { value: 'typing', label: 'Písanie' }, { value: 'mixed', label: 'Striedať' }]} />
+          <p className="small muted">Striedať = EN → SK výber zo 4 možností, SK → EN písanie. Odpoveď môžete vždy aj len odkryť. Platí aj pre vstupný test.</p></div>
         <div className="field"><label>Úrovne nových slov</label>
           <div className="row wrap">{LEVELS.map(l => <button key={l} type="button" className={`btn sm ${s.newCardLevels.includes(l) ? 'primary' : 'outline'}`} aria-pressed={s.newCardLevels.includes(l)} onClick={() => update({ newCardLevels: toggleIn(s.newCardLevels, l as Level) })}>{l}</button>)}</div></div>
         <div className="field"><label>Kategórie pre nové slová</label>

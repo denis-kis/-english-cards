@@ -1,29 +1,37 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Card, Grade, ReviewMode } from '../../db/types';
+import { useEffect, useMemo } from 'react';
+import type { AnswerMode, Card, ReviewMode } from '../../db/types';
 import { POS_LABELS } from '../../db/types';
 import { useSettings } from '../../store/settings';
 import { useTts } from '../../hooks/useTts';
 import { IconSlow, IconSpeaker } from '../../components/Icons';
-import { findInSentence } from './queue';
-import { checkAnswer } from './grade';
+import { AnswerInput, resultLabel, type AnswerResult } from '../../components/AnswerInput';
+import { buildChoices, findInSentence } from './queue';
+
+export interface TypedAnswer { answer: string; result: AnswerResult }
 
 export interface FlashcardProps {
   card: Card;
   mode: ReviewMode;
   dir: 'sk-en' | 'en-sk';
   revealed: boolean;
-  onReveal: (typed?: { answer: string; result: 'exact' | 'close' | 'wrong' }) => void;
+  onReveal: (typed?: TypedAnswer) => void;
   isNew?: boolean;
-  suggestedGrade?: Grade | null;
+  pool: Card[];            // cards used as wrong answers in multiple choice
+  typed?: TypedAnswer | null;
+}
+
+/** Which active-recall input a card gets for the configured answer mode. */
+export function inputKindFor(answerMode: AnswerMode, dir: 'sk-en' | 'en-sk'): 'choice' | 'typing' | null {
+  if (answerMode === 'reveal') return null;
+  if (answerMode === 'mixed') return dir === 'en-sk' ? 'choice' : 'typing';
+  return answerMode;
 }
 
 function Example({ card, highlight }: { card: Card; highlight: boolean }) {
   const range = highlight ? findInSentence(card.en, card.exEn) : null;
   return (
     <div className="example">
-      <div>
-        {range ? <>{card.exEn.slice(0, range[0])}<mark>{card.exEn.slice(range[0], range[1])}</mark>{card.exEn.slice(range[1])}</> : card.exEn}
-      </div>
+      <div>{range ? <>{card.exEn.slice(0, range[0])}<mark>{card.exEn.slice(range[0], range[1])}</mark>{card.exEn.slice(range[1])}</> : card.exEn}</div>
       <div className="sk">{card.exSk}</div>
     </div>
   );
@@ -39,16 +47,13 @@ function Cloze({ card }: { card: Card }) {
   );
 }
 
-export function Flashcard({ card, mode, dir, revealed, onReveal, isNew }: FlashcardProps) {
+export function Flashcard({ card, mode, dir, revealed, onReveal, isNew, pool, typed }: FlashcardProps) {
   const { settings } = useSettings();
   const { say, status } = useTts();
-  const [typed, setTyped] = useState('');
-  const [typedResult, setTypedResult] = useState<'exact' | 'close' | 'wrong' | null>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
   const expectEn = dir === 'sk-en';
-  const sentenceToSay = card.exEn;
+  const inputKind = inputKindFor(settings.answerMode, dir);
+  const choices = useMemo(() => (inputKind === 'choice' ? buildChoices(card, pool, expectEn ? 'en' : 'sk') : []), [card, pool, inputKind, expectEn]);
 
-  useEffect(() => { setTyped(''); setTypedResult(null); }, [card.id, mode]);
   useEffect(() => {
     if (!revealed && (mode === 'listen' || (settings.ttsAutoplay && mode === 'read'))) {
       const t = setTimeout(() => say(card.en), 150);
@@ -56,13 +61,7 @@ export function Flashcard({ card, mode, dir, revealed, onReveal, isNew }: Flashc
     }
     if (revealed && settings.ttsAutoplay && dir === 'sk-en') { const t = setTimeout(() => say(card.en), 150); return () => clearTimeout(t); }
     return undefined;
-  }, [card.id, mode, revealed, say, settings.ttsAutoplay, dir, card.en]);
-
-  const submitTyped = () => {
-    const res = checkAnswer(typed, expectEn ? card.en : card.sk);
-    setTypedResult(res);
-    onReveal({ answer: typed, result: res });
-  };
+  }, [card.id, card.en, mode, revealed, say, settings.ttsAutoplay, dir]);
 
   const ipa = settings.showIpa ? (settings.ttsAccent === 'en-US' && card.ipaUS ? card.ipaUS : card.ipaUK) : '';
   const longPrompt = card.en.length > 24;
@@ -76,10 +75,10 @@ export function Flashcard({ card, mode, dir, revealed, onReveal, isNew }: Flashc
     <div className="row" style={{ justifyContent: 'center' }}>
       <button type="button" className="btn icon outline" aria-label="Prehrať slovo" disabled={!status.supported} onClick={() => say(card.en)}><IconSpeaker /></button>
       <button type="button" className="btn icon outline" aria-label="Prehrať pomaly" disabled={!status.supported} onClick={() => say(card.en, { slow: true })}><IconSlow /></button>
-      {card.exEn && <button type="button" className="btn sm outline" aria-label="Prehrať vetu" disabled={!status.supported} onClick={() => say(sentenceToSay)}>Veta</button>}
+      {card.exEn && <button type="button" className="btn sm outline" aria-label="Prehrať vetu" disabled={!status.supported} onClick={() => say(card.exEn)}>Veta</button>}
     </div>
   );
-  const modeLabel = useMemo(() => ({ read: 'EN → SK', recall: 'SK → EN', listen: 'Počúvanie', cloze: 'Doplň slovo' })[mode], [mode]);
+  const modeLabel = { read: 'EN → SK', recall: 'SK → EN', listen: 'Počúvanie', cloze: 'Doplň slovo' }[mode];
 
   return (
     <div className="flashcard enter" key={card.id + mode} data-testid="flashcard">
@@ -100,19 +99,16 @@ export function Flashcard({ card, mode, dir, revealed, onReveal, isNew }: Flashc
               <p className="muted">Počúvajte a vybavte si význam.</p>
               <div className="row" style={{ justifyContent: 'center' }}>
                 <button type="button" className="btn sm outline" onClick={() => say(card.en, { slow: true })}>Pomaly</button>
-                {card.exEn && <button type="button" className="btn sm outline" onClick={() => say(sentenceToSay)}>Veta</button>}
+                {card.exEn && <button type="button" className="btn sm outline" onClick={() => say(card.exEn)}>Veta</button>}
               </div>
             </>
           )}
           {mode === 'recall' && (<><div className={`prompt${card.sk.length > 24 ? ' long' : ''}`} lang="sk" data-testid="prompt">{card.sk}</div><div className="muted small">{POS_LABELS[card.pos]}</div></>)}
           {mode === 'cloze' && (<><Cloze card={card} /><div className="example"><div className="sk">{card.exSk}</div></div><div className="muted small">Doplňte: {card.sk}</div></>)}
 
-          {settings.typingMode && mode !== 'listen' && (
-            <form className="typing" onSubmit={(e) => { e.preventDefault(); submitTyped(); }}>
-              <input ref={inputRef} className="input" data-testid="typing-input" autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false}
-                placeholder={expectEn ? 'Napíšte po anglicky…' : 'Napíšte po slovensky…'} value={typed} onChange={e => setTyped(e.target.value)} lang={expectEn ? 'en' : 'sk'} />
-              <button type="submit" className="btn primary">OK</button>
-            </form>
+          {inputKind && (
+            <AnswerInput kind={inputKind} expected={expectEn ? card.en : card.sk} choices={choices} lang={expectEn ? 'en' : 'sk'} resetKey={card.id + mode}
+              onAnswer={(answer, result) => onReveal({ answer, result })} />
           )}
         </>
       )}
@@ -123,9 +119,9 @@ export function Flashcard({ card, mode, dir, revealed, onReveal, isNew }: Flashc
           {pronBlock}
           <hr />
           <div className="answer" lang="sk" data-testid="answer">{card.sk}</div>
-          {typedResult && (
-            <div className={`chip ${typedResult === 'exact' ? 'good' : typedResult === 'close' ? 'hard' : 'again'}`} data-testid="typed-result">
-              {typedResult === 'exact' ? 'Správne' : typedResult === 'close' ? 'Takmer – skontrolujte pravopis' : 'Nesprávne'}{typed ? `: „${typed}“` : ''}
+          {typed && (
+            <div className={`chip ${typed.result === 'exact' ? 'good' : typed.result === 'close' ? 'hard' : 'again'}`} data-testid="typed-result">
+              {resultLabel(typed.result, typed.answer)}
             </div>
           )}
           {card.exEn && <Example card={card} highlight />}

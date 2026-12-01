@@ -76,7 +76,7 @@ test.describe('English Cards', () => {
     await freshApp(page);
     await page.getByRole('button', { name: 'Preskočiť' }).click();
     await page.getByRole('link', { name: 'Nastavenia' }).click();
-    await page.getByTestId('toggle-typing').click();
+    await page.getByRole('radio', { name: 'Písanie' }).click();
     await page.getByRole('radio', { name: 'Tmavý' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await page.waitForTimeout(500); // let IndexedDB commit before reloading
@@ -87,6 +87,29 @@ test.describe('English Cards', () => {
     await page.getByTestId('typing-input').fill('xyz');
     await page.getByTestId('typing-input').press('Enter');
     await expect(page.getByTestId('typed-result')).toContainText('Nesprávne');
+  });
+
+  test('multiple-choice answer highlights the result and suggests a grade', async ({ page }) => {
+    await freshApp(page);
+    await page.getByRole('button', { name: 'Preskočiť' }).click();
+    await page.getByRole('link', { name: 'Nastavenia' }).click();
+    await page.getByRole('radio', { name: 'Výber zo 4' }).click();
+    await page.waitForTimeout(300);
+    await page.goto('/');
+    await page.getByTestId('start-session').click();
+    await expect(page.getByTestId('choice')).toHaveCount(4);
+    const answer = await page.getByTestId('choices').locator('button').first().textContent();
+    await page.getByTestId('choice').first().click();
+    await expect(page.getByTestId('typed-result')).toContainText(answer!.trim());
+    await expect(page.getByTestId('grade-3')).toBeVisible();
+    await page.getByTestId('grade-3').click();
+    await expect(page.getByTestId('progress-label')).toHaveText(/2 \//);
+    // placement test uses the same mode
+    await page.goto('/placement');
+    await expect(page.getByTestId('choice')).toHaveCount(4);
+    await page.getByTestId('choice').first().click();
+    await expect(page.getByTestId('typed-result')).toBeVisible();
+    await expect(page.getByTestId('placement-know')).toBeVisible();
   });
 
   test('backup export contains cards and history', async ({ page }) => {

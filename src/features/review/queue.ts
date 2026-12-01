@@ -138,3 +138,40 @@ export async function buildPracticeQueue(s: Settings, filter: { category?: strin
   return items;
 }
 function maxLapses(l?: CardState[]) { return Math.max(0, ...(l ?? []).map(s => s.fsrs.lapses)); }
+
+export function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+const norm = (s: string) => s.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
+
+/**
+ * Picks `n` wrong answers for a multiple-choice question. Prefers cards with the same part of speech
+ * and level (plausible distractors), never repeats the correct answer or each other.
+ */
+export function pickDistractors(card: Card, pool: Card[], field: 'en' | 'sk', n = 3): string[] {
+  const correct = norm(card[field]);
+  const seen = new Set<string>([correct]);
+  const out: string[] = [];
+  const take = (cands: Card[]) => {
+    for (const c of shuffle(cands)) {
+      if (out.length >= n) return;
+      const v = c[field].trim();
+      const k = norm(v);
+      if (!v || seen.has(k) || c.id === card.id) continue;
+      seen.add(k); out.push(v);
+    }
+  };
+  const others = pool.filter(c => c.id !== card.id);
+  take(others.filter(c => c.pos === card.pos && c.level === card.level));
+  take(others.filter(c => c.pos === card.pos));
+  take(others);
+  return out;
+}
+
+/** Correct answer + distractors in random order. */
+export function buildChoices(card: Card, pool: Card[], field: 'en' | 'sk'): string[] {
+  return shuffle([card[field], ...pickDistractors(card, pool, field)]);
+}

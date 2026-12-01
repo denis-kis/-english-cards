@@ -44,6 +44,7 @@ Vstavaný slovník sa pri prvom štarte (a pri zmene `version` v `vocab.json`) n
 2. Nové kartičky: ešte nezavedené v žiadnom smere, filtrované podľa povolených kategórií a úrovní, zoradené **úroveň → frekvenčné poradie**; počet = denný limit − dnes už zavedené (`daily.newCards`).
 3. Nové sa zavádzajú najprv v smere EN → SK (rozpoznanie), potom SK → EN (produkcia).
 4. Režim karty: EN → SK striedavo *čítanie* / *počúvanie*; SK → EN striedavo *vybavenie* / *doplnenie do vety* (iba ak príklad obsahuje heslo – `findInSentence`).
+5. Spôsob odpovede (`settings.answerMode`): `reveal` (otočiť), `choice` (4 možnosti – distraktory z kariet s rovnakým slovným druhom a úrovňou, `pickDistractors`), `typing` (kontrola s toleranciou preklepov) alebo `mixed` (EN → SK výber, SK → EN písanie). Výsledok iba navrhne hodnotenie; FSRS hodnotenie potvrdzuje používateľ.
 
 Precvičovanie (kategória / úroveň / ťažké slová) používa rovnaký mechanizmus hodnotenia, ale nečerpá denný limit nových.
 

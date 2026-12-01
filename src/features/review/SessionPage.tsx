@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import type { Direction, Grade } from '../../db/types';
+import type { Card, Direction, Grade } from '../../db/types';
+import { db } from '../../db/db';
 import { useSettings } from '../../store/settings';
 import { buildPracticeQueue, buildQueue, type QueueItem } from './queue';
 import { gradeCard } from './grade';
-import { Flashcard } from './Flashcard';
+import { Flashcard, inputKindFor, type TypedAnswer } from './Flashcard';
 import { GradeBar } from './GradeBar';
 import { Progress } from '../../components/ui';
 import { IconClose } from '../../components/Icons';
@@ -21,7 +22,8 @@ export function SessionPage() {
   const [queue, setQueue] = useState<QueueItem[] | null>(null);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
-  const [typed, setTyped] = useState<{ answer: string; result: 'exact' | 'close' | 'wrong' } | null>(null);
+  const [typed, setTyped] = useState<TypedAnswer | null>(null);
+  const [pool, setPool] = useState<Card[]>([]);
   const [done, setDone] = useState<{ reviews: number; again: number; timeMs: number } | null>(null);
   const [busy, setBusy] = useState(false);
   const shownAt = useRef<number>(Date.now());
@@ -38,7 +40,8 @@ export function SessionPage() {
             category: params.get('category') ?? undefined, level: params.get('level') ?? undefined,
             onlyDifficult: params.get('difficult') === '1', dir: (params.get('dir') as Direction) ?? 'en-sk', limit: 20,
           });
-      if (alive) { setQueue(q); shownAt.current = Date.now(); }
+      const all = await db.cards.toArray();
+      if (alive) { setPool(all); setQueue(q); shownAt.current = Date.now(); }
     })();
     return () => { alive = false; stopTts(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -116,10 +119,12 @@ export function SessionPage() {
         <span className="chip" data-testid="progress-label">{index + 1} / {total}</span>
       </div>
       <div className="session">
-        <Flashcard card={current.card} mode={current.mode} dir={current.dir} revealed={revealed} isNew={current.isNew}
+        <Flashcard card={current.card} mode={current.mode} dir={current.dir} revealed={revealed} isNew={current.isNew} pool={pool} typed={typed}
           onReveal={(t) => { setTyped(t ?? null); setRevealed(true); }} />
         {!revealed ? (
-          <button type="button" className="btn primary lg block" data-testid="reveal" onClick={() => setRevealed(true)}>Zobraziť odpoveď</button>
+          <button type="button" className={`btn lg block ${inputKindFor(settings.answerMode, current.dir) ? 'outline' : 'primary'}`} data-testid="reveal" onClick={() => setRevealed(true)}>
+            {inputKindFor(settings.answerMode, current.dir) ? 'Neviem – zobraziť odpoveď' : 'Zobraziť odpoveď'}
+          </button>
         ) : (
           <GradeBar fsrs={current.state.fsrs} onGrade={onGrade} suggested={suggested} disabled={busy} />
         )}

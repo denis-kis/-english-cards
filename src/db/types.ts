@@ -11,6 +11,8 @@ export type CategoryId =
 
 export type Direction = 'sk-en' | 'en-sk';
 export type ReviewMode = 'read' | 'recall' | 'listen' | 'cloze';
+/** How the learner answers before the card flips: just reveal, choose from 4 options, type, or alternate. */
+export type AnswerMode = 'reveal' | 'choice' | 'typing' | 'mixed';
 
 export interface Card {
   id: string;
@@ -104,7 +106,7 @@ export interface Settings {
   directions: Direction[];     // which directions to learn
   listeningMode: boolean;      // use audio-first cards for en-sk
   clozeMode: boolean;          // use fill-the-gap cards for sk-en
-  typingMode: boolean;         // show input box
+  answerMode: AnswerMode;      // reveal | choice | typing | mixed
   ttsAccent: 'en-GB' | 'en-US';
   ttsRate: number;             // 1 = normal
   ttsAutoplay: boolean;
@@ -127,7 +129,7 @@ export const DEFAULT_SETTINGS: Settings = {
   directions: ['en-sk', 'sk-en'],
   listeningMode: true,
   clozeMode: true,
-  typingMode: false,
+  answerMode: 'mixed',
   ttsAccent: 'en-GB',
   ttsRate: 1,
   ttsAutoplay: false,

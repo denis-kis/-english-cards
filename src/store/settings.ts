@@ -14,7 +14,10 @@ export const useSettings = create<SettingsStore>((set, get) => ({
   loaded: false,
   load: async () => {
     const row = await db.meta.get('settings');
-    const stored = (row?.value ?? {}) as Partial<Settings>;
+    const stored = (row?.value ?? {}) as Partial<Settings> & { typingMode?: boolean };
+    // migration: the old boolean `typingMode` became `answerMode`
+    if (!stored.answerMode && stored.typingMode) stored.answerMode = 'typing';
+    delete stored.typingMode;
     set({ settings: { ...DEFAULT_SETTINGS, ...stored }, loaded: true });
   },
   update: async (patch) => {

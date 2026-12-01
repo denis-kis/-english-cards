@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { db } from '../../db/db';
 import { DEFAULT_SETTINGS, type Card } from '../../db/types';
-import { buildQueue, countToday, findInSentence, clozeable, newCandidates } from './queue';
+import { buildQueue, countToday, findInSentence, clozeable, newCandidates, pickDistractors, buildChoices } from './queue';
 import { gradeCard, checkAnswer, normalizeAnswer } from './grade';
 import { State } from 'ts-fsrs';
 
@@ -91,5 +91,24 @@ describe('queue building', () => {
     const logs = await db.logs.toArray();
     expect(logs).toHaveLength(1);
     expect(logs[0].dir).toBe('en-sk');
+  });
+});
+
+describe('multiple choice', () => {
+  it('prefers same pos/level, never repeats the correct answer, and shuffles 4 options', () => {
+    const pool = [
+      mk('ship', 1, 'A1', { sk: 'loď', pos: 'noun' }), mk('boat', 2, 'A1', { sk: 'čln', pos: 'noun' }), mk('vessel', 3, 'B1', { sk: 'plavidlo', pos: 'noun' }),
+      mk('sail', 4, 'A1', { sk: 'plachtiť', pos: 'verb' }), mk('swim', 5, 'A1', { sk: 'plávať', pos: 'verb' }), mk('ship2', 6, 'A1', { sk: 'loď', pos: 'noun' }),
+      mk('port', 7, 'A1', { sk: 'prístav', pos: 'noun' }),
+    ];
+    const d = pickDistractors(pool[0], pool, 'sk');
+    expect(d).toHaveLength(3);
+    expect(d).not.toContain('loď');
+    expect(new Set(d).size).toBe(3);
+    expect(d).toContain('čln'); expect(d).toContain('prístav'); // same pos + level first
+    const choices = buildChoices(pool[0], pool, 'en');
+    expect(choices).toHaveLength(4);
+    expect(choices).toContain('ship');
+    expect(pickDistractors(pool[0], pool.slice(0, 2), 'sk')).toEqual(['čln']); // small pool: as many as possible
   });
 });
